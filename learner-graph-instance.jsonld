@@ -1,0 +1,1648 @@
+{
+  "@context": {
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "schema": "https://schema.org/",
+    "lg": "https://example.org/learner-graph#",
+    "ex": "https://example.org/instance#",
+    "label": "rdfs:label",
+    "name": "schema:name",
+    "heldBy": {
+      "@id": "lg:heldBy",
+      "@type": "@id"
+    },
+    "aboutConcept": {
+      "@id": "lg:aboutConcept",
+      "@type": "@id"
+    },
+    "prerequisiteOf": {
+      "@id": "lg:prerequisiteOf",
+      "@type": "@id"
+    },
+    "relatedTo": {
+      "@id": "lg:relatedTo",
+      "@type": "@id"
+    },
+    "hasGoal": {
+      "@id": "lg:hasGoal",
+      "@type": "@id"
+    },
+    "targetConcept": {
+      "@id": "lg:targetConcept",
+      "@type": "@id"
+    },
+    "hasConstraint": {
+      "@id": "lg:hasConstraint",
+      "@type": "@id"
+    },
+    "participatedIn": {
+      "@id": "lg:participatedIn",
+      "@type": "@id"
+    },
+    "partOf": {
+      "@id": "lg:partOf",
+      "@type": "@id"
+    },
+    "occursIn": {
+      "@id": "lg:occursIn",
+      "@type": "@id"
+    },
+    "fromUtterance": {
+      "@id": "lg:fromUtterance",
+      "@type": "@id"
+    },
+    "evidenceFor": {
+      "@id": "lg:evidenceFor",
+      "@type": "@id"
+    },
+    "hasMotivationState": {
+      "@id": "lg:hasMotivationState",
+      "@type": "@id"
+    },
+    "hasDialogueStyleObservation": {
+      "@id": "lg:hasDialogueStyleObservation",
+      "@type": "@id"
+    },
+    "usedBy": {
+      "@id": "lg:usedBy",
+      "@type": "@id"
+    },
+    "employsStrategy": {
+      "@id": "lg:employsStrategy",
+      "@type": "@id"
+    },
+    "basedOnUtterance": {
+      "@id": "lg:basedOnUtterance",
+      "@type": "@id"
+    },
+    "level": {
+      "@id": "lg:level",
+      "@type": "xsd:float"
+    },
+    "confidence": {
+      "@id": "lg:confidence",
+      "@type": "xsd:float"
+    },
+    "frequency": {
+      "@id": "lg:frequency",
+      "@type": "xsd:float"
+    },
+    "frequencyPerWeek": {
+      "@id": "lg:frequencyPerWeek",
+      "@type": "xsd:integer"
+    },
+    "deadline": {
+      "@id": "lg:deadline",
+      "@type": "xsd:date"
+    },
+    "updatedAt": {
+      "@id": "lg:updatedAt",
+      "@type": "xsd:dateTime"
+    },
+    "timestamp": {
+      "@id": "lg:timestamp",
+      "@type": "xsd:dateTime"
+    },
+    "inDomain": "lg:inDomain",
+    "timePerSession": "lg:timePerSession",
+    "trend": "lg:trend",
+    "text": "lg:text",
+    "direction": "lg:direction",
+    "rationale": "lg:rationale",
+    "changeTalkStrength": "lg:changeTalkStrength",
+    "commitmentLevel": "lg:commitmentLevel",
+    "styleValue": "lg:styleValue",
+    "loadLevel": "lg:loadLevel",
+    "diagnosticAxis": "lg:diagnosticAxis",
+    "selectedStrategy": "lg:selectedStrategy",
+    "verificationStatus": "lg:verificationStatus",
+    "stateValue": "lg:stateValue"
+  },
+  "metadata": {
+    "learner": "ex:Learner_けんすけ",
+    "session": "ex:Session_20260727_142248"
+  },
+  "@graph": [
+    {
+      "@id": "ex:Learner_けんすけ",
+      "@type": [
+        "lg:Learner",
+        "schema:Person"
+      ],
+      "name": "けんすけ",
+      "hasGoal": "ex:Goal_1",
+      "hasConstraint": "ex:Constraint_1",
+      "participatedIn": "ex:Session_20260727_142248"
+    },
+    {
+      "@id": "ex:Goal_1",
+      "@type": "lg:Goal",
+      "inDomain": "情報ネットワーク",
+      "targetDescription": "定期テストに合格できるレベル",
+      "deadline": "1週間後"
+    },
+    {
+      "@id": "ex:Constraint_1",
+      "@type": "lg:SessionConstraint",
+      "timePerSession": "3時間",
+      "frequencyPerWeek": 5
+    },
+    {
+      "@id": "ex:Session_20260727_142248",
+      "@type": "lg:Session"
+    },
+    {
+      "@id": "ex:Utterance_1",
+      "@type": "lg:Utterance",
+      "partOf": "ex:Session_20260727_142248",
+      "occursIn": "lg:OpeningPhase",
+      "prompt": "まずは、あなたのことを何とお呼びすればよいか、お名前やニックネームを教えていただけますか？",
+      "text": "けんすけ",
+      "diagnosticAxis": "PROFILE_NAME",
+      "timestamp": "2026-07-27T14:22:48+09:00"
+    },
+    {
+      "@id": "ex:Utterance_2",
+      "@type": "lg:Utterance",
+      "partOf": "ex:Session_20260727_142248",
+      "occursIn": "lg:OpeningPhase",
+      "prompt": "まずは、今回どのような分野やテーマについて学びたいと考えているか、教えていただけますか？",
+      "text": "情報ネットワーク",
+      "diagnosticAxis": "PROFILE_DOMAIN",
+      "timestamp": "2026-07-27T14:22:48+09:00"
+    },
+    {
+      "@id": "ex:Utterance_3",
+      "@type": "lg:Utterance",
+      "partOf": "ex:Session_20260727_142248",
+      "occursIn": "lg:OpeningPhase",
+      "prompt": "まずはこれまでの学習経験について伺いたいのですが、情報ネットワーク（またはIT全般）について、これまでにどのくらいの期間勉強されたことがありますか？また、すでに学んだ内容などがあれば教えてください。",
+      "text": "３か月間ぐらい、今伝送制御などの勉強をしている",
+      "diagnosticAxis": "PROFILE_PRIOR_EXPERIENCE",
+      "timestamp": "2026-07-27T14:22:48+09:00"
+    },
+    {
+      "@id": "ex:Utterance_4",
+      "@type": "lg:Utterance",
+      "partOf": "ex:Session_20260727_142248",
+      "occursIn": "lg:OpeningPhase",
+      "prompt": "今回は、この情報ネットワークの学習を通じて、最終的にどのような目標（例えば、いつまでに、どのようなレベルや状態を目指したいかなど）をお持ちですか？",
+      "text": "もうすぐ定期テストがあるのでテストに合格できるように",
+      "diagnosticAxis": "PROFILE_GOAL",
+      "timestamp": "2026-07-27T14:22:48+09:00"
+    },
+    {
+      "@id": "ex:Utterance_5",
+      "@type": "lg:Utterance",
+      "partOf": "ex:Session_20260727_142248",
+      "occursIn": "lg:OpeningPhase",
+      "prompt": "現在勉強されている「伝送制御」などの範囲で、特に難しいと感じている部分や、これまでに少しつまずいてしまったなと思うポイントはありますか？",
+      "text": "覚えるところが多いと感じた",
+      "diagnosticAxis": "PROFILE_STUMBLING_BLOCKS",
+      "timestamp": "2026-07-27T14:22:48+09:00"
+    },
+    {
+      "@id": "ex:Utterance_6",
+      "@type": "lg:Utterance",
+      "partOf": "ex:Session_20260727_142248",
+      "occursIn": "lg:OpeningPhase",
+      "prompt": "その定期テストですが、具体的におおよそいつ頃（何日後、あるいは何月何日頃）に予定されているか、教えていただけますか？",
+      "text": "１週間後",
+      "diagnosticAxis": "PROFILE_DEADLINE",
+      "timestamp": "2026-07-27T14:22:48+09:00"
+    },
+    {
+      "@id": "ex:Utterance_7",
+      "@type": "lg:Utterance",
+      "partOf": "ex:Session_20260727_142248",
+      "occursIn": "lg:OpeningPhase",
+      "prompt": "限られた時間で効率よく対策するために、今お手元に使える教材（学校のプリント、教科書、過去問など）や、テスト範囲がわかる資料などはありますか？",
+      "text": "学校の授業スライドがある",
+      "diagnosticAxis": "PROFILE_RESOURCES",
+      "timestamp": "2026-07-27T14:22:48+09:00"
+    },
+    {
+      "@id": "ex:Utterance_8",
+      "@type": "lg:Utterance",
+      "partOf": "ex:Session_20260727_142248",
+      "occursIn": "lg:OpeningPhase",
+      "prompt": "授業スライドやこれまでの勉強の中で、「この部分は比較的スムーズに理解できたな」と感じるテーマや、自力で解けそうな問題は何かありますか？",
+      "text": "セグメントの流れを図示することは理解できた",
+      "diagnosticAxis": "PROFILE_KNOWN_TOPICS",
+      "timestamp": "2026-07-27T14:22:48+09:00"
+    },
+    {
+      "@id": "ex:Utterance_9",
+      "@type": "lg:Utterance",
+      "partOf": "ex:Session_20260727_142248",
+      "occursIn": "lg:OpeningPhase",
+      "prompt": "テストまであと1週間とのことですが、1回あたりの学習でどれくらいの時間（例えば30分、1時間など）を確保できそうでしょうか？",
+      "text": "３時間",
+      "diagnosticAxis": "PROFILE_TIME_PER_SESSION",
+      "timestamp": "2026-07-27T14:22:48+09:00"
+    },
+    {
+      "@id": "ex:Utterance_10",
+      "@type": "lg:Utterance",
+      "partOf": "ex:Session_20260727_142248",
+      "occursIn": "lg:OpeningPhase",
+      "prompt": "テストまでのこの1週間の間で、その3時間の学習は「週に何回（または毎日）」くらい取り組めそうでしょうか？",
+      "text": "５回",
+      "diagnosticAxis": "PROFILE_FREQUENCY_PER_WEEK",
+      "timestamp": "2026-07-27T14:22:48+09:00"
+    },
+    {
+      "@id": "ex:Utterance_11",
+      "@type": "lg:Utterance",
+      "partOf": "ex:Session_20260727_142248",
+      "occursIn": "lg:BodyPhase",
+      "prompt": "1回3時間の学習を5回確保されていますが、この暗記量の多さに対して、現在はどのくらい焦りや不安を感じていらっしゃいますか？",
+      "text": "全て暗記するのは不可能なので時間内にどこまで暗記をしていればよいのか困っている。焦ってはいないが、もしテスト当日に暗記問題が大量にでたらと思うと不安ではある",
+      "diagnosticAxis": "COGNITIVE_LOAD",
+      "timestamp": "2026-07-27T14:36:06+09:00"
+    },
+    {
+      "@id": "ex:CoachingDecision_1",
+      "@type": "lg:CoachingDecision",
+      "basedOnUtterance": "ex:Utterance_11",
+      "selectedStrategy": "VERIFY_INFERENCE",
+      "rationale": "「覚えるところの多さ」に対する焦りや不安（認知負荷）の程度、および週15時間の学習時間との兼ね合いにおける具体的な負担感が不確かであるため、この推定を検証して今後の学習支援方針を確定させる必要がある。",
+      "stateSnapshot": {
+        "states": {
+          "PRIOR_KNOWLEDGE": {
+            "value": "基礎",
+            "confidence": 0.8,
+            "evidence": "「３か月間ぐらい、今伝送制御などの勉強をしている」「セグメントの流れを図示することは理解できた」という記述から、完全に未学習ではなく基礎的な理解が進んでいると判断できるため。"
+          },
+          "MOTIVATION": {
+            "value": "不明",
+            "change_talk": "不明",
+            "commitment": "不明",
+            "confidence": 0.0,
+            "evidence": "対話履歴が存在しないため、変化準備性や動機づけの強さを測る発話が確認できないため。"
+          },
+          "DIALOGUE_AGENCY": {
+            "value": "不明",
+            "confidence": 0.0,
+            "evidence": "対話履歴が存在しないため、質問生成や能動的な探索の傾向が判断できないため。"
+          },
+          "COGNITIVE_LOAD": {
+            "value": "中",
+            "confidence": 0.6,
+            "evidence": "「覚えるところが多いと感じた」という暗記量に対する負担感と、1週間後という期限による時間圧が示唆されるため。"
+          },
+          "CONSTRAINTS": {
+            "value": "制約あり",
+            "confidence": 0.9,
+            "evidence": "「1週間後」という短い期限がある一方、週15時間（3時間×5回）の学習時間が確保可能であり、「学校の授業スライド」という利用可能な教材が特定されているため。"
+          }
+        },
+        "coverage": {
+          "PRIOR_KNOWLEDGE": 0.8,
+          "MOTIVATION": 0.1,
+          "DIALOGUE_AGENCY": 0.0,
+          "COGNITIVE_LOAD": 0.5,
+          "CONSTRAINTS": 0.9
+        },
+        "uncertain_inference": "1週間後の定期テストに向けて、確保している週15時間の学習時間の中で、具体的に「覚えるところの多さ」に対してどの程度の焦りや不安（認知負荷）を感じているか。"
+      },
+      "updatedAt": "2026-07-27T14:36:06+09:00"
+    },
+    {
+      "@id": "ex:Utterance_12",
+      "@type": "lg:Utterance",
+      "partOf": "ex:Session_20260727_142248",
+      "occursIn": "lg:BodyPhase",
+      "prompt": "効率よく暗記範囲を絞り込むために、スライド以外に、過去問や「先生が授業で強調していた箇所」など、テストに出やすいポイントが分かる情報は何かお手元にありますか？",
+      "text": "レポートから少しでることぐらいしかわからない",
+      "diagnosticAxis": "CONSTRAINTS",
+      "timestamp": "2026-07-27T14:37:17+09:00"
+    },
+    {
+      "@id": "ex:CoachingDecision_2",
+      "@type": "lg:CoachingDecision",
+      "basedOnUtterance": "ex:Utterance_12",
+      "selectedStrategy": "VERIFY_INFERENCE",
+      "rationale": "認知負荷が高く、1週間後という厳しい時間制約がある中で、暗記範囲を効率的に絞り込むための手がかり（過去問や授業中の強調ポイントなど）が手元にあるかという不確かな推定を本人に確認し、今後の具体的な対策方針を定めるため。",
+      "stateSnapshot": {
+        "states": {
+          "PRIOR_KNOWLEDGE": {
+            "value": "基礎",
+            "confidence": 0.7,
+            "evidence": "3か月間伝送制御などの勉強をしており、セグメントの流れの図示は理解できているが、テストに合格できるレベルに対しては暗記すべき範囲に迷っている。"
+          },
+          "MOTIVATION": {
+            "value": "中",
+            "change_talk": "中",
+            "commitment": "高",
+            "confidence": 0.8,
+            "evidence": "1週間後のテストに向けて計15時間の学習時間を確保し、現実的な対策を模索しているが、暗記量の多さに困惑と不安を抱えている。"
+          },
+          "DIALOGUE_AGENCY": {
+            "value": "受動的",
+            "confidence": 0.7,
+            "evidence": "現時点ではシステムからの質問に対して自身の状況を率直に回答する段階であり、自発的な質問や学習方法の提案などは見られない。"
+          },
+          "COGNITIVE_LOAD": {
+            "value": "高",
+            "confidence": 0.9,
+            "evidence": "「全て暗記するのは不可能」「時間内にどこまで暗記をしていればよいのか困っている」「不安ではある」という発言から、暗記量に対する認知的・感情的な負荷が高い状態。"
+          },
+          "CONSTRAINTS": {
+            "value": "制約あり",
+            "confidence": 0.9,
+            "evidence": "「1週間後」という差し迫った期限の制約がある一方で、学習時間（3時間×5回）と教材（学校の授業スライド）は確保されている。"
+          }
+        },
+        "coverage": {
+          "PRIOR_KNOWLEDGE": 0.7,
+          "MOTIVATION": 0.8,
+          "DIALOGUE_AGENCY": 0.6,
+          "COGNITIVE_LOAD": 0.9,
+          "CONSTRAINTS": 0.9
+        },
+        "uncertain_inference": "効率的に暗記範囲を絞り込むために、授業スライド以外に「過去問」や「先生が強調していたポイント」など、出題傾向を予測できる情報が手元にあるか。"
+      },
+      "updatedAt": "2026-07-27T14:37:17+09:00"
+    },
+    {
+      "@id": "ex:Utterance_13",
+      "@type": "lg:Utterance",
+      "partOf": "ex:Session_20260727_142248",
+      "occursIn": "lg:BodyPhase",
+      "prompt": "授業スライドの中に、例えば「太字や赤字で書かれた言葉」や「章ごとのまとめ・練習問題」など、重要そうな箇所を絞り込めそうな目印は何かありますでしょうか？",
+      "text": "スライドには赤文字や太文字はある。章ごとにレポートで問題がある",
+      "diagnosticAxis": "CONSTRAINTS",
+      "timestamp": "2026-07-27T14:44:58+09:00"
+    },
+    {
+      "@id": "ex:CoachingDecision_3",
+      "@type": "lg:CoachingDecision",
+      "basedOnUtterance": "ex:Utterance_13",
+      "selectedStrategy": "VERIFY_INFERENCE",
+      "rationale": "テストまで1週間という強い制約があり認知負荷も高い状況において、唯一の手がかりである『授業スライド』に重要度を絞り込む手がかり（太字や章末問題等）が本当にないのかを確認し、今後の具体的な負荷軽減策を決定するため。",
+      "stateSnapshot": {
+        "states": {
+          "PRIOR_KNOWLEDGE": {
+            "value": "基礎",
+            "confidence": 0.8,
+            "evidence": "3ヶ月間伝送制御の勉強をしており、「セグメントの流れを図示すること」は理解できているが、暗記量が多くつまずきを感じているため。"
+          },
+          "MOTIVATION": {
+            "value": "中",
+            "change_talk": "中",
+            "commitment": "高",
+            "confidence": 0.8,
+            "evidence": "1週間後の定期テスト合格に向けて週15時間の学習時間を確保する強いコミットメントがある一方、暗記範囲の広さに困惑と不安を抱えているため。"
+          },
+          "DIALOGUE_AGENCY": {
+            "value": "受動的",
+            "confidence": 0.7,
+            "evidence": "問いかけに対して簡潔に事実を回答するのみであり、現時点では自発的な質問や能動的な提案は見られないため。"
+          },
+          "COGNITIVE_LOAD": {
+            "value": "高",
+            "confidence": 0.9,
+            "evidence": "「全て暗記するのは不可能」「どこまで暗記すればよいか困っている」「大量に出たらと思うと不安」と、時間圧と暗記量に対する高い心理的負荷を明言しているため。"
+          },
+          "CONSTRAINTS": {
+            "value": "強い制約",
+            "confidence": 0.9,
+            "evidence": "テストまで1週間という短い期限に対し、手がかりとなるリソースが授業スライドと「少し出題されるレポート」のみで、効率的な絞り込みが困難な状況であるため。"
+          }
+        },
+        "coverage": {
+          "PRIOR_KNOWLEDGE": 0.7,
+          "MOTIVATION": 0.8,
+          "DIALOGUE_AGENCY": 0.6,
+          "COGNITIVE_LOAD": 0.9,
+          "CONSTRAINTS": 0.9
+        },
+        "uncertain_inference": "手元にある「授業スライド」の中に、太字強調や章末問題など、暗記すべき重要語句を絞り込むための手がかりが本当に一切含まれていないか。"
+      },
+      "updatedAt": "2026-07-27T14:44:58+09:00"
+    },
+    {
+      "@id": "ex:Utterance_14",
+      "@type": "lg:Utterance",
+      "partOf": "ex:Session_20260727_142248",
+      "occursIn": "lg:BodyPhase",
+      "prompt": "1週間で計15時間の勉強時間があれば、今回絞り込んだ赤文字やレポートの問題を繰り返し解いて、テストまでに何とか間に合いそうという見通しは立っていますでしょうか？",
+      "text": "とりあえず、レポートの問題は全部解けるようにした。しかし、赤文字を全部暗記できるかはわからない",
+      "diagnosticAxis": "CONSTRAINTS",
+      "timestamp": "2026-07-27T14:46:41+09:00"
+    },
+    {
+      "@id": "ex:CoachingDecision_4",
+      "@type": "lg:CoachingDecision",
+      "basedOnUtterance": "ex:Utterance_14",
+      "selectedStrategy": "VERIFY_INFERENCE",
+      "rationale": "「焦ってはいない」としつつも、テストが1週間後に迫る強い制約の中で、週15時間の学習で現実的に間に合うと見込めているのかという「時間的制約への切迫感（見通し）」が不確実であるため、この認識を本人に確認する必要がある。",
+      "stateSnapshot": {
+        "states": {
+          "PRIOR_KNOWLEDGE": {
+            "value": "基礎",
+            "confidence": 0.8,
+            "evidence": "「３か月間ぐらい、今伝送制御などの勉強をしている」「セグメントの流れを図示することは理解できた」との記述から、初学ではないが応用レベルには至っていない基礎段階と推定される。"
+          },
+          "MOTIVATION": {
+            "value": "高",
+            "change_talk": "中",
+            "commitment": "高",
+            "confidence": 0.8,
+            "evidence": "定期テスト合格を目標に「1回3時間の学習を週5回」確保しており、学習継続へのコミットメントは非常に高い。"
+          },
+          "DIALOGUE_AGENCY": {
+            "value": "受動的",
+            "confidence": 0.8,
+            "evidence": "質問に対して簡潔な事実のみを回答しており（「レポートから少しでることぐらいしかわからない」など）、自発的な問いかけや能動的な提案は見られない。"
+          },
+          "COGNITIVE_LOAD": {
+            "value": "中",
+            "confidence": 0.9,
+            "evidence": "「焦ってはない」としつつも、「全て暗記するのは不可能なので時間内にどこまで暗記をしていればよいのか困っている」「テスト当日に暗記問題が大量にでたらと思うと不安」と述べており、暗記量に対する明確な困り感と不安が存在する。"
+          },
+          "CONSTRAINTS": {
+            "value": "強い制約",
+            "confidence": 0.9,
+            "evidence": "テスト本番が「1週間後」と直前に迫っており、利用できるリソースも「学校の授業スライド」と「レポート」に限定されている。"
+          }
+        },
+        "coverage": {
+          "PRIOR_KNOWLEDGE": 0.8,
+          "MOTIVATION": 0.8,
+          "DIALOGUE_AGENCY": 0.8,
+          "COGNITIVE_LOAD": 0.9,
+          "CONSTRAINTS": 0.9
+        },
+        "uncertain_inference": "「焦ってはいない」と本人は述べているが、1週間後に迫るテストと膨大な暗記量に対し、週15時間の学習時間で現実的に間に合うと見込めているのか、時間的制約への切迫感の強さ。"
+      },
+      "updatedAt": "2026-07-27T14:46:41+09:00"
+    },
+    {
+      "@id": "ex:Utterance_15",
+      "@type": "lg:Utterance",
+      "partOf": "ex:Session_20260727_142248",
+      "occursIn": "lg:BodyPhase",
+      "prompt": "ちなみにそのレポート問題は、今はスライドなどを見ずに「自力でスラスラ解ける状態」まで身についている、という理解で合っていますか？",
+      "text": "はい",
+      "diagnosticAxis": "PRIOR_KNOWLEDGE",
+      "timestamp": "2026-07-27T14:50:01+09:00"
+    },
+    {
+      "@id": "ex:CoachingDecision_5",
+      "@type": "lg:CoachingDecision",
+      "basedOnUtterance": "ex:Utterance_15",
+      "selectedStrategy": "VERIFY_INFERENCE",
+      "rationale": "「レポートの問題は全部解けるようにした」という発話が、自力で（何も見ずに）解ける再現性のあるレベルに達しているのかを確認し、既有知識（PRIOR_KNOWLEDGE）の確信度を高める必要があるため。",
+      "stateSnapshot": {
+        "states": {
+          "PRIOR_KNOWLEDGE": {
+            "value": "基礎",
+            "confidence": 0.8,
+            "evidence": "プロフィールで「３か月間勉強している」「セグメントの流れを図示することは理解できた」とあり、発話では「レポートの問題は全部解けるようにした」と述べているため。"
+          },
+          "MOTIVATION": {
+            "value": "中",
+            "change_talk": "中",
+            "commitment": "高",
+            "confidence": 0.8,
+            "evidence": "週15時間の確保や「レポートの問題を全部解けるようにした」という高い実行力・コミットメントが見られる一方で、暗記量に対する自信のなさが揺れとして見られるため。"
+          },
+          "DIALOGUE_AGENCY": {
+            "value": "受動的",
+            "confidence": 0.8,
+            "evidence": "質問に対して事実のみを簡潔に回答しており、自ら質問を生成したり能動的に話題を展開する様子が見られないため。"
+          },
+          "COGNITIVE_LOAD": {
+            "value": "中",
+            "confidence": 0.8,
+            "evidence": "「焦ってはいない」としながらも、「もしテスト当日に暗記問題が大量にでたらと思うと不安」「全部暗記できるかはわからない」と不安を吐露しているため。"
+          },
+          "CONSTRAINTS": {
+            "value": "制約あり",
+            "confidence": 0.9,
+            "evidence": "「期限まで1週間」という時間的な制約がある。ただし、週15時間の学習時間は確保されており、教材は授業スライドとレポートに特定されているため。"
+          }
+        },
+        "coverage": {
+          "PRIOR_KNOWLEDGE": 0.8,
+          "MOTIVATION": 0.8,
+          "DIALOGUE_AGENCY": 0.8,
+          "COGNITIVE_LOAD": 0.8,
+          "CONSTRAINTS": 0.9
+        },
+        "uncertain_inference": "「レポートの問題は全部解けるようにした」という状態が、自力で（何も見ずに）解ける再現性のあるレベルに達しているのかを本人に確認すべきである。"
+      },
+      "updatedAt": "2026-07-27T14:50:01+09:00"
+    },
+    {
+      "@id": "ex:Utterance_16",
+      "@type": "lg:Utterance",
+      "partOf": "ex:Session_20260727_142248",
+      "occursIn": "lg:BodyPhase",
+      "prompt": "スライドの「赤文字」の量はかなり多いでしょうか？また、その赤文字はすでに解けるようになっているレポート問題の内容と少し重なっていたりしますか？",
+      "text": "レポート内容は計算問題などなので、赤文字の重要用語とはかさならない",
+      "diagnosticAxis": "COGNITIVE_LOAD",
+      "timestamp": "2026-07-27T14:53:49+09:00"
+    },
+    {
+      "@id": "ex:CoachingDecision_6",
+      "@type": "lg:CoachingDecision",
+      "basedOnUtterance": "ex:Utterance_16",
+      "selectedStrategy": "VERIFY_INFERENCE",
+      "rationale": "学習者は「赤文字の全暗記」に対する不安を抱えているが、スライド内の赤文字の量やレポート問題との重複度が不明であり、これが今後の認知負荷（COGNITIVE_LOAD）や時間的制約（CONSTRAINTS）に大きく影響するため、この不確かな前提をまず確認する必要がある。",
+      "stateSnapshot": {
+        "states": {
+          "PRIOR_KNOWLEDGE": {
+            "value": "基礎",
+            "confidence": 0.8,
+            "evidence": "3ヶ月ほどの学習経験があり、セグメントの流れの図示を理解できている。また、現状でレポート問題はスライドを見ずに自力でスラスラ解ける状態に達しているため。"
+          },
+          "MOTIVATION": {
+            "value": "高",
+            "change_talk": "中",
+            "commitment": "高",
+            "confidence": 0.8,
+            "evidence": "1週間後のテストに向けてすでにレポート問題をすべて自力で解ける状態まで仕上げており、自発的な学習行動（コミットメント）が強く見られるため。"
+          },
+          "DIALOGUE_AGENCY": {
+            "value": "受動的",
+            "confidence": 0.8,
+            "evidence": "問いかけに対して簡潔に事実を回答するのみであり、自発的な質問や学習方法に関する能動的な提案などは見られないため。"
+          },
+          "COGNITIVE_LOAD": {
+            "value": "中",
+            "confidence": 0.8,
+            "evidence": "「焦ってはいない」としつつも、全て暗記するのは不可能であると感じており、テスト当日に暗記問題が大量に出た場合の不安や、赤文字を全て暗記できるか分からないという不安を抱えているため。"
+          },
+          "CONSTRAINTS": {
+            "value": "制約あり",
+            "confidence": 0.9,
+            "evidence": "1週間後という直近の期限があり、利用可能な時間は計15時間（3時間×5回）。教材は授業スライドとレポートに限定されているため。"
+          }
+        },
+        "coverage": {
+          "PRIOR_KNOWLEDGE": 0.8,
+          "MOTIVATION": 0.8,
+          "DIALOGUE_AGENCY": 0.8,
+          "COGNITIVE_LOAD": 0.8,
+          "CONSTRAINTS": 0.9
+        },
+        "uncertain_inference": "スライド内の「赤文字」の量がどの程度あり、レポート問題の範囲とどの程度重複しているのか（あるいは全くの別物なのか）"
+      },
+      "updatedAt": "2026-07-27T14:53:49+09:00"
+    },
+    {
+      "@id": "ex:Utterance_17",
+      "@type": "lg:Utterance",
+      "partOf": "ex:Session_20260727_142248",
+      "occursIn": "lg:BodyPhase",
+      "prompt": "赤文字の用語がテストでどの程度の配点を占めるか分からないために、どこまで暗記すれば合格点に届くのかが見えず不安を感じていらっしゃる、という理解で合っていますか？",
+      "text": "はい",
+      "diagnosticAxis": "COGNITIVE_LOAD",
+      "timestamp": "2026-07-27T14:56:01+09:00"
+    },
+    {
+      "@id": "ex:CoachingDecision_7",
+      "@type": "lg:CoachingDecision",
+      "basedOnUtterance": "ex:Utterance_17",
+      "selectedStrategy": "VERIFY_INFERENCE",
+      "rationale": "完璧にしたレポート問題に比べ、不安視している『赤文字の重要用語』がテストでどの程度の割合を占めるか分からず、合格基準が見えないために困惑しているという不確かな推定を本人に確認するため。",
+      "stateSnapshot": {
+        "states": {
+          "PRIOR_KNOWLEDGE": {
+            "value": "基礎",
+            "confidence": 0.8,
+            "evidence": "3ヶ月の学習歴があり、セグメントの図示の理解や計算問題中心のレポート問題をスラスラ解けるレベルにあるが、重要用語（赤文字）の暗記はこれから取り組む段階であるため。"
+          },
+          "MOTIVATION": {
+            "value": "中",
+            "change_talk": "中",
+            "commitment": "高",
+            "confidence": 0.7,
+            "evidence": "「レポートの問題は全部解けるようにした」と合格に向けて着実に準備を進める高いコミットメントが見られる一方、暗記に対する不安も吐露しているため。"
+          },
+          "DIALOGUE_AGENCY": {
+            "value": "受動的",
+            "confidence": 0.8,
+            "evidence": "質問に対して正確かつ素直に状況を回答しているが、主体的な質問や学習方法の提案などを自発的に行う様子は見られないため。"
+          },
+          "COGNITIVE_LOAD": {
+            "value": "中",
+            "confidence": 0.8,
+            "evidence": "焦りはないと述べているものの、「全て暗記するのは不可能」「当日大量に出たらと考えると不安」「赤文字を全部暗記できるか分からない」と、未着手の暗記量に対して心理的負担を感じているため。"
+          },
+          "CONSTRAINTS": {
+            "value": "制約あり",
+            "confidence": 0.9,
+            "evidence": "1週間後という明確な期限があり、学習時間は15時間確保されているものの、レポート内容と重複しない大量の赤文字（重要用語）を暗記する必要があるため。"
+          }
+        },
+        "coverage": {
+          "PRIOR_KNOWLEDGE": 0.8,
+          "MOTIVATION": 0.6,
+          "DIALOGUE_AGENCY": 0.8,
+          "COGNITIVE_LOAD": 0.8,
+          "CONSTRAINTS": 0.9
+        },
+        "uncertain_inference": "すでに完璧にしたレポート問題（計算等）に比べて、不安視している「赤文字の重要用語」がテストでどの程度の割合（配点）を占めるのか情報がなく、それゆえにどこまで覚えれば合格できるかの基準が分からず困惑しているという推定。"
+      },
+      "updatedAt": "2026-07-27T14:56:01+09:00"
+    },
+    {
+      "@id": "ex:Utterance_18",
+      "@type": "lg:Utterance",
+      "partOf": "ex:Session_20260727_142248",
+      "occursIn": "lg:BodyPhase",
+      "prompt": "そのスライドの赤文字の用語ですが、言葉の意味自体は授業などで聞いてなんとなく理解できていますか？それとも、意味も一から理解して丸暗記しなければならない状態でしょうか？",
+      "text": "意味は理解できるけど多すぎてすべて覚えられない",
+      "diagnosticAxis": "PRIOR_KNOWLEDGE",
+      "timestamp": "2026-07-27T14:57:13+09:00"
+    },
+    {
+      "@id": "ex:CoachingDecision_8",
+      "@type": "lg:CoachingDecision",
+      "basedOnUtterance": "ex:Utterance_18",
+      "selectedStrategy": "VERIFY_INFERENCE",
+      "rationale": "「赤文字を全部暗記できるかはわからない」という認知負荷の高さに対し、前提知識（赤文字用語の概念理解度）がどの程度あるのかという不確かな推定を検証し、適切な負荷軽減や暗記戦略を立てるため。",
+      "stateSnapshot": {
+        "states": {
+          "PRIOR_KNOWLEDGE": {
+            "value": "基礎",
+            "confidence": 0.8,
+            "evidence": "「セグメントの流れを図示することは理解できた」という既習内容があり、また「レポートの問題は、今はスライドなどを見ずに『自力でスラスラ解ける状態』」と、一部の基礎的な計算問題等は自力で解ける状態にある。"
+          },
+          "MOTIVATION": {
+            "value": "中",
+            "change_talk": "中",
+            "commitment": "高",
+            "confidence": 0.8,
+            "evidence": "「テスト当日に暗記問題が大量にでたらと思うと不安」というsustain talk（不安）はあるが、「レポートの問題は全部解けるようにした」という行動実績があり、1週間で15時間の学習時間を確保するコミットメントは高い。"
+          },
+          "DIALOGUE_AGENCY": {
+            "value": "受動的",
+            "confidence": 0.9,
+            "evidence": "問いかけに対して「はい」や簡潔な一問一答で回答しており、自発的な質問、代替案の提示、積極的な探索行動は見られない。"
+          },
+          "COGNITIVE_LOAD": {
+            "value": "高",
+            "confidence": 0.8,
+            "evidence": "「全て暗記するのは不可能なので時間内にどこまで暗記をしていればよいのか困っている」「テスト当日に暗記問題が大量に出たらと思うと不安」「赤文字を全部暗記できるかはわからない」と、暗記量に対する不安や時間圧による負荷が高い。"
+          },
+          "CONSTRAINTS": {
+            "value": "制約あり",
+            "confidence": 0.9,
+            "evidence": "「期限は1週間後」という時間的制約があり、利用可能時間は「1回3時間を5回（計15時間）」と限られている。教材は「学校の授業スライド」と「レポート問題」に限定されている。"
+          }
+        },
+        "coverage": {
+          "PRIOR_KNOWLEDGE": 0.8,
+          "MOTIVATION": 0.7,
+          "DIALOGUE_AGENCY": 0.9,
+          "COGNITIVE_LOAD": 0.9,
+          "CONSTRAINTS": 0.9
+        },
+        "uncertain_inference": "赤文字の重要用語について、それらの言葉の意味（概念）自体は授業等で聞いてなんとなく理解できているのか、それとも全くの初見で一から丸暗記しなければならない状態なのか。"
+      },
+      "updatedAt": "2026-07-27T14:57:13+09:00"
+    },
+    {
+      "@id": "ex:Utterance_19",
+      "@type": "lg:Utterance",
+      "partOf": "ex:Session_20260727_142248",
+      "occursIn": "lg:BodyPhase",
+      "prompt": "ちなみに、けんすけさんが普段「この方法だと覚えやすい」と感じる暗記のスタイル（書いて覚える、目で見る、アプリを使うなど）は何かありますでしょうか？",
+      "text": "書いた方が覚えやすい",
+      "diagnosticAxis": "COGNITIVE_LOAD",
+      "timestamp": "2026-07-27T14:58:51+09:00"
+    },
+    {
+      "@id": "ex:CoachingDecision_9",
+      "@type": "lg:CoachingDecision",
+      "basedOnUtterance": "ex:Utterance_19",
+      "selectedStrategy": "VERIFY_INFERENCE",
+      "rationale": "意味は理解できるものの暗記量が多くて覚えられないという高い認知負荷（COGNITIVE_LOAD）に対して、効果的な対策を立てるため、本人が普段行っている暗記スタイルや過去に効果があった工夫という不確かな情報を本人に確認する必要があるため。",
+      "stateSnapshot": {
+        "states": {
+          "PRIOR_KNOWLEDGE": {
+            "value": "基礎",
+            "confidence": 0.9,
+            "evidence": "レポートの計算問題などはスライドを見ずに自力でスラスラ解ける状態にあり、スライドの赤文字用語の意味についても「一から理解する」必要はなく、内容は理解できていると回答しているため。"
+          },
+          "MOTIVATION": {
+            "value": "高",
+            "change_talk": "中",
+            "commitment": "高",
+            "confidence": 0.8,
+            "evidence": "1週間後のテストに向けて、すでに「レポートの問題は全部解けるようにした」と語っており、自主的かつ着実に準備を進めている高いコミットメントが示されているため。"
+          },
+          "DIALOGUE_AGENCY": {
+            "value": "受動的",
+            "confidence": 0.8,
+            "evidence": "質問に対して正確かつ素直に回答しているものの、自身から疑問を提示したり、対話の流れを先導するような自発的な発話は見られないため。"
+          },
+          "COGNITIVE_LOAD": {
+            "value": "高",
+            "confidence": 0.9,
+            "evidence": "赤文字の暗記量が多すぎて時間内にすべてを覚えられないこと、またテストにおける配点が分からず合格点に届くか見えないことに対して、明確な不安を吐露しているため。"
+          },
+          "CONSTRAINTS": {
+            "value": "強い制約",
+            "confidence": 0.9,
+            "evidence": "定期テストが1週間後に迫っており、確保可能な学習時間が「1回3時間を5回（計15時間）」と限られているため。"
+          }
+        },
+        "coverage": {
+          "PRIOR_KNOWLEDGE": 0.9,
+          "MOTIVATION": 0.8,
+          "DIALOGUE_AGENCY": 0.8,
+          "COGNITIVE_LOAD": 0.9,
+          "CONSTRAINTS": 0.9
+        },
+        "uncertain_inference": "意味は理解できるものの多すぎて覚えられない赤文字用語に対して、本人が普段行っている暗記のスタイル（書いて覚える、声に出す、暗記カードを使うなど）や、過去に効果があった暗記の工夫があるかを確認すべきです。"
+      },
+      "updatedAt": "2026-07-27T14:58:51+09:00"
+    },
+    {
+      "@id": "ex:Utterance_20",
+      "@type": "lg:Utterance",
+      "partOf": "ex:Session_20260727_142248",
+      "occursIn": "lg:BodyPhase",
+      "prompt": "合格ライン（例えば6割以上など）や、テストにおける「計算問題」と「暗記問題」の配点バランスについて、何か予想や目安はありますでしょうか？",
+      "text": "暗記と計算１対１予想",
+      "diagnosticAxis": "COGNITIVE_LOAD",
+      "timestamp": "2026-07-27T15:04:21+09:00"
+    },
+    {
+      "@id": "ex:CoachingDecision_10",
+      "@type": "lg:CoachingDecision",
+      "basedOnUtterance": "ex:Utterance_20",
+      "selectedStrategy": "VERIFY_INFERENCE",
+      "rationale": "「暗記すべき赤文字の優先順位が分からない不安に対し、テストの合格ライン（目標点数）や想定される配点バランスを本人がどのように捉えているか」という不確かな推定を解消し、残り1週間という制約の中で適切な負荷軽減や具体的な学習計画を提案するため。",
+      "stateSnapshot": {
+        "states": {
+          "PRIOR_KNOWLEDGE": {
+            "value": "基礎",
+            "confidence": 0.8,
+            "evidence": "レポートの計算問題などは自力でスラスラ解ける状態にあり、スライドの赤文字（重要用語）の意味自体は理解できているが、暗記は完了していない状態であるため。"
+          },
+          "MOTIVATION": {
+            "value": "高",
+            "change_talk": "中",
+            "commitment": "高",
+            "confidence": 0.8,
+            "evidence": "週15時間の学習時間を確保し、既にレポート問題を全て解けるようにする行動を起こしているため。焦りはないものの、合格に向けて主体的に対策を進めている。"
+          },
+          "DIALOGUE_AGENCY": {
+            "value": "受動的",
+            "confidence": 0.9,
+            "evidence": "質問に対して一貫して的確かつ率直に回答しているが、自発的な質問や、こちらが提示した枠組みを超える提案などは見られないため。"
+          },
+          "COGNITIVE_LOAD": {
+            "value": "中",
+            "confidence": 0.8,
+            "evidence": "暗記量が多すぎて時間内にどこまで覚えれば良いか困惑しており、テスト当日の出題内容に対する不安を吐露しているものの、焦りまではないと自認しているため。"
+          },
+          "CONSTRAINTS": {
+            "value": "制約あり",
+            "confidence": 0.9,
+            "evidence": "期限が1週間後と迫っており、教材が授業スライドとレポートに限定されている。一方で、週に15時間（3時間×5回）というまとまった学習時間は確保できているため。"
+          }
+        },
+        "coverage": {
+          "PRIOR_KNOWLEDGE": 0.8,
+          "MOTIVATION": 0.8,
+          "DIALOGUE_AGENCY": 0.9,
+          "COGNITIVE_LOAD": 0.8,
+          "CONSTRAINTS": 0.9
+        },
+        "uncertain_inference": "暗記すべき赤文字の優先順位が分からない不安に対し、テストの合格ライン（目標点数）や想定される配点バランスを本人がどのように捉えているかという点"
+      },
+      "updatedAt": "2026-07-27T15:04:21+09:00"
+    },
+    {
+      "@id": "ex:Utterance_21",
+      "@type": "lg:Utterance",
+      "partOf": "ex:Session_20260727_142248",
+      "occursIn": "lg:ClosingPhase",
+      "prompt": "残り1週間で、少しでも不安を減らして暗記を進めるために、まずはどのようなアプローチから始めてみたいですか？例えば『レポートに出てきた用語を優先して覚える』『赤文字の中から特に重要そうなもの（レポートの周辺知識など）を絞って書く』など、けんすけさんが取り組みやすいと感じる「次の一歩」を教えていただけますか？",
+      "text": "自分で特に重要そうだと思うところから順に暗記していく",
+      "diagnosticAxis": "ACTION_COMMITMENT",
+      "timestamp": "2026-07-27T15:07:24+09:00"
+    },
+    {
+      "@id": "ex:Motivation_11",
+      "@type": "lg:MotivationState",
+      "changeTalkStrength": "中",
+      "commitmentLevel": "中",
+      "confidence": 0.3,
+      "updatedAt": "2026-07-27T15:07:53+09:00"
+    },
+    {
+      "@id": "ex:Evidence_1",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_11",
+      "evidenceFor": "ex:Motivation_11",
+      "direction": "観測",
+      "rationale": "時間内での現実的な学習範囲を模索する姿勢（change talk:中）が見られる一方で、「全て暗記するのは不可能」「不安」という言葉から自己効力感（confidence）は低下している様子が伺えるため。"
+    },
+    {
+      "@id": "ex:DialogueAgency_11",
+      "@type": "lg:DialogueStyleObservation",
+      "styleValue": "混合",
+      "confidence": 0.8,
+      "updatedAt": "2026-07-27T15:07:53+09:00"
+    },
+    {
+      "@id": "ex:Evidence_2",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_11",
+      "evidenceFor": "ex:DialogueAgency_11",
+      "direction": "観測",
+      "rationale": "質問に答えるだけでなく、「どこまで暗記すればよいか困っている」と、自身の抱える学習上の課題を能動的に開示して相談しているため。"
+    },
+    {
+      "@id": "ex:CognitiveLoad_11",
+      "@type": "lg:CognitiveLoadState",
+      "loadLevel": "中",
+      "confidence": 0.8,
+      "updatedAt": "2026-07-27T15:07:53+09:00"
+    },
+    {
+      "@id": "ex:Evidence_3",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_11",
+      "evidenceFor": "ex:CognitiveLoad_11",
+      "direction": "観測",
+      "rationale": "焦りは否定しているものの、限られた時間（15時間）に対する時間圧（困惑）と、本番での大量出題に対する予測的な不安が表出しているため。"
+    },
+    {
+      "@id": "ex:StrategyUsage_11",
+      "@type": "lg:StrategyUsage",
+      "usedBy": "ex:Learner_けんすけ",
+      "employsStrategy": "lg:Planning",
+      "frequency": 0.0,
+      "confidence": 0.7,
+      "updatedAt": "2026-07-27T15:07:53+09:00"
+    },
+    {
+      "@id": "ex:Evidence_4",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_11",
+      "evidenceFor": "ex:StrategyUsage_11",
+      "direction": "観測",
+      "rationale": "「時間内にどこまで暗記をしていればよいか」という、学習の優先順位付けや範囲の決定（プランニング方略）に課題を感じ、指針を求めているため。"
+    },
+    {
+      "@id": "ex:VerificationNeed_11",
+      "@type": "lg:VerificationNeed",
+      "fromUtterance": "ex:Utterance_11",
+      "verificationStatus": "未確認",
+      "question": "今回のテストで目標としている点数や合格ラインなど、具体的に目指したい到達点は決まっていますか？"
+    },
+    {
+      "@id": "ex:Concept_テストの出題傾向・情報に関する既有知識",
+      "@type": "lg:Concept",
+      "label": "テストの出題傾向・情報に関する既有知識"
+    },
+    {
+      "@id": "ex:Mastery_12",
+      "@type": "lg:MasteryRecord",
+      "heldBy": "ex:Learner_けんすけ",
+      "aboutConcept": "ex:Concept_テストの出題傾向・情報に関する既有知識",
+      "level": 0.2,
+      "confidence": 0.8,
+      "trend": "不明",
+      "updatedAt": "2026-07-27T15:08:04+09:00"
+    },
+    {
+      "@id": "ex:Evidence_5",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_12",
+      "evidenceFor": "ex:Mastery_12",
+      "direction": "不明",
+      "rationale": "「レポートから少しでることぐらいしかわからない」という発話から、スライド以外のテスト対策に役立つ情報（過去問、教員の強調点など）をほとんど把握できていない状態が伺えるため。"
+    },
+    {
+      "@id": "ex:Motivation_12",
+      "@type": "lg:MotivationState",
+      "changeTalkStrength": "低",
+      "commitmentLevel": "不明",
+      "confidence": 0.6,
+      "updatedAt": "2026-07-27T15:08:04+09:00"
+    },
+    {
+      "@id": "ex:Evidence_6",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_12",
+      "evidenceFor": "ex:Motivation_12",
+      "direction": "観測",
+      "rationale": "手持ちの情報が極めて限定的である現状に対し、自ら追加の情報を探そうとする発言や、状況を打開しようとするChange Talkは見られない。"
+    },
+    {
+      "@id": "ex:DialogueAgency_12",
+      "@type": "lg:DialogueStyleObservation",
+      "styleValue": "受動的",
+      "confidence": 0.8,
+      "updatedAt": "2026-07-27T15:08:04+09:00"
+    },
+    {
+      "@id": "ex:Evidence_7",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_12",
+      "evidenceFor": "ex:DialogueAgency_12",
+      "direction": "観測",
+      "rationale": "質問に対する回答が短文の一言のみであり、自発的な質問や代替案の提案、能動的な情報探索の姿勢は示されていない。"
+    },
+    {
+      "@id": "ex:CognitiveLoad_12",
+      "@type": "lg:CognitiveLoadState",
+      "loadLevel": "中",
+      "confidence": 0.7,
+      "updatedAt": "2026-07-27T15:08:04+09:00"
+    },
+    {
+      "@id": "ex:Evidence_8",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_12",
+      "evidenceFor": "ex:CognitiveLoad_12",
+      "direction": "観測",
+      "rationale": "前回の「焦りはないが不安」という発話に加え、対策のヒントが「レポートから少し出る」程度しかなく、絞り込みの方針が立たないことによる不安や混乱（精神的負荷）が継続していると推測されるため。"
+    },
+    {
+      "@id": "ex:VerificationNeed_12",
+      "@type": "lg:VerificationNeed",
+      "fromUtterance": "ex:Utterance_12",
+      "verificationStatus": "未確認",
+      "question": "その少し出題されるという「レポート」の問題や解答は、今手元で見直せる状態にありますか？また、スライドのどの部分を優先して覚えるべきか、一緒にあたりをつけていくような進め方はいかがでしょうか？"
+    },
+    {
+      "@id": "ex:DialogueAgency_13",
+      "@type": "lg:DialogueStyleObservation",
+      "styleValue": "受動的",
+      "confidence": 0.8,
+      "updatedAt": "2026-07-27T15:08:17+09:00"
+    },
+    {
+      "@id": "ex:Evidence_9",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_13",
+      "evidenceFor": "ex:DialogueAgency_13",
+      "direction": "観測",
+      "rationale": "システムからの問いかけに対して「〜はある」と事実を答えるのみにとどまり、自発的な質問や独自の学習提案などの能動的な関与は見られないため。"
+    },
+    {
+      "@id": "ex:VerificationNeed_13",
+      "@type": "lg:VerificationNeed",
+      "fromUtterance": "ex:Utterance_13",
+      "verificationStatus": "未確認",
+      "question": "章ごとのレポート問題について、すでに解答や解説はお手元にあり、今からテスト対策の復習として自力で解き直せる状態でしょうか？"
+    },
+    {
+      "@id": "ex:Concept_レポート課題の習得とスライド赤文字の暗記",
+      "@type": "lg:Concept",
+      "label": "レポート課題の習得とスライド赤文字の暗記"
+    },
+    {
+      "@id": "ex:Mastery_14",
+      "@type": "lg:MasteryRecord",
+      "heldBy": "ex:Learner_けんすけ",
+      "aboutConcept": "ex:Concept_レポート課題の習得とスライド赤文字の暗記",
+      "level": 0.5,
+      "confidence": 0.8,
+      "trend": "上昇",
+      "updatedAt": "2026-07-27T15:08:31+09:00"
+    },
+    {
+      "@id": "ex:Evidence_10",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_14",
+      "evidenceFor": "ex:Mastery_14",
+      "direction": "上昇",
+      "rationale": "「レポートの問題は全部解けるようにした」と述べて一部の学習を完了させている一方、「赤文字を全部暗記できるかはわからない」としており、全体の習得には課題が残るため。"
+    },
+    {
+      "@id": "ex:Motivation_14",
+      "@type": "lg:MotivationState",
+      "changeTalkStrength": "中",
+      "commitmentLevel": "中",
+      "confidence": 0.8,
+      "updatedAt": "2026-07-27T15:08:31+09:00"
+    },
+    {
+      "@id": "ex:Evidence_11",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_14",
+      "evidenceFor": "ex:Motivation_14",
+      "direction": "観測",
+      "rationale": "「とりあえず〜した」と自発的にレポート学習を完了させる行動力を示す一方、暗記の不確実性に対して「わからない」と自信の揺らぎ（sustain talk寄りの不安）が見られるため。"
+    },
+    {
+      "@id": "ex:DialogueAgency_14",
+      "@type": "lg:DialogueStyleObservation",
+      "styleValue": "混合",
+      "confidence": 0.7,
+      "updatedAt": "2026-07-27T15:08:31+09:00"
+    },
+    {
+      "@id": "ex:Evidence_12",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_14",
+      "evidenceFor": "ex:DialogueAgency_14",
+      "direction": "観測",
+      "rationale": "システムからの問いかけに回答する受動的な面が強いが、自らの学習状況（できたこと・不確かなこと）を客観的かつ率直に言語化して開示しているため。"
+    },
+    {
+      "@id": "ex:CognitiveLoad_14",
+      "@type": "lg:CognitiveLoadState",
+      "loadLevel": "中",
+      "confidence": 0.8,
+      "updatedAt": "2026-07-27T15:08:31+09:00"
+    },
+    {
+      "@id": "ex:Evidence_13",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_14",
+      "evidenceFor": "ex:CognitiveLoad_14",
+      "direction": "観測",
+      "rationale": "レポートの完了により一定の安心感はあるものの、赤文字の暗記という未完了のタスクに対し、期間内（1週間）に終えられるかという時間圧と不安が残っているため。"
+    },
+    {
+      "@id": "ex:StrategyUsage_14",
+      "@type": "lg:StrategyUsage",
+      "usedBy": "ex:Learner_けんすけ",
+      "employsStrategy": "lg:Monitoring",
+      "frequency": 0.6,
+      "confidence": 0.8,
+      "updatedAt": "2026-07-27T15:08:31+09:00"
+    },
+    {
+      "@id": "ex:Evidence_14",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_14",
+      "evidenceFor": "ex:StrategyUsage_14",
+      "direction": "観測",
+      "rationale": "「できるようになった部分（レポート）」と「見通しが立たない部分（赤文字）」を切り分け、自分の学習進捗を客観的にメタ認知（モニタリング）できているため。"
+    },
+    {
+      "@id": "ex:VerificationNeed_14",
+      "@type": "lg:VerificationNeed",
+      "fromUtterance": "ex:Utterance_14",
+      "verificationStatus": "未確認",
+      "question": "レポートを完璧に解けるようにしたのは素晴らしいですね！ちなみに、不安に感じている赤文字の暗記について、どのような覚え方を予定していますか？また、どの程度覚えられれば安心できそうか、何か目安はありますか？"
+    },
+    {
+      "@id": "ex:Concept_レポート問題の習得度",
+      "@type": "lg:Concept",
+      "label": "レポート問題の習得度"
+    },
+    {
+      "@id": "ex:Mastery_15",
+      "@type": "lg:MasteryRecord",
+      "heldBy": "ex:Learner_けんすけ",
+      "aboutConcept": "ex:Concept_レポート問題の習得度",
+      "level": 0.8,
+      "confidence": 0.8,
+      "trend": "上昇",
+      "updatedAt": "2026-07-27T15:08:43+09:00"
+    },
+    {
+      "@id": "ex:Evidence_15",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_15",
+      "evidenceFor": "ex:Mastery_15",
+      "direction": "上昇",
+      "rationale": "「スライドを見ずに自力でスラスラ解ける状態」という確認に対して「はい」と明確に肯定したため、該当部分の習得度は高いと判断できる。"
+    },
+    {
+      "@id": "ex:Motivation_15",
+      "@type": "lg:MotivationState",
+      "changeTalkStrength": "中",
+      "commitmentLevel": "高",
+      "confidence": 0.7,
+      "updatedAt": "2026-07-27T15:08:43+09:00"
+    },
+    {
+      "@id": "ex:Evidence_16",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_15",
+      "evidenceFor": "ex:Motivation_15",
+      "direction": "観測",
+      "rationale": "不安を抱えつつも、事前に「レポート問題は全部解けるようにした」と行動に移しており、学習時間（15時間）を有効に活用して目標を達成しようとする強い意志（コミットメント）がうかがえる。"
+    },
+    {
+      "@id": "ex:DialogueAgency_15",
+      "@type": "lg:DialogueStyleObservation",
+      "styleValue": "受動的",
+      "confidence": 0.8,
+      "updatedAt": "2026-07-27T15:08:43+09:00"
+    },
+    {
+      "@id": "ex:Evidence_17",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_15",
+      "evidenceFor": "ex:DialogueAgency_15",
+      "direction": "観測",
+      "rationale": "システムからのクローズドな確認質問に対して「はい」とのみ回答しており、自発的な説明や新たな提案などの能動的なアクションは見られない。"
+    },
+    {
+      "@id": "ex:CognitiveLoad_15",
+      "@type": "lg:CognitiveLoadState",
+      "loadLevel": "中",
+      "confidence": 0.7,
+      "updatedAt": "2026-07-27T15:08:43+09:00"
+    },
+    {
+      "@id": "ex:Evidence_18",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_15",
+      "evidenceFor": "ex:CognitiveLoad_15",
+      "direction": "観測",
+      "rationale": "レポート問題を完璧にしたことで当面の課題は一つクリアされたものの、前発話で「赤文字を全部暗記できるかはわからない」という見通しの立たなさ（不安）が残っているため、負荷は中程度残存している。"
+    },
+    {
+      "@id": "ex:StrategyUsage_15",
+      "@type": "lg:StrategyUsage",
+      "usedBy": "ex:Learner_けんすけ",
+      "employsStrategy": "lg:Rehearsal",
+      "frequency": 0.8,
+      "confidence": 0.7,
+      "updatedAt": "2026-07-27T15:08:43+09:00"
+    },
+    {
+      "@id": "ex:Evidence_19",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_15",
+      "evidenceFor": "ex:StrategyUsage_15",
+      "direction": "観測",
+      "rationale": "スライド等を見ずに自力でスラスラ解けるレベルに達するまで、問題を繰り返し解き直すというリハーサル（反復・練習）方略を徹底して実行したことが示されている。"
+    },
+    {
+      "@id": "ex:VerificationNeed_15",
+      "@type": "lg:VerificationNeed",
+      "fromUtterance": "ex:Utterance_15",
+      "verificationStatus": "未確認",
+      "question": "レポート問題が完璧に身についているのは素晴らしいですね！次は不安が残っている「赤文字の暗記」に移ると思いますが、どのような方法で暗記を進めていこうと考えていますか？"
+    },
+    {
+      "@id": "ex:Concept_試験範囲の把握とタスク分離",
+      "@type": "lg:Concept",
+      "label": "試験範囲の把握とタスク分離"
+    },
+    {
+      "@id": "ex:Mastery_16",
+      "@type": "lg:MasteryRecord",
+      "heldBy": "ex:Learner_けんすけ",
+      "aboutConcept": "ex:Concept_試験範囲の把握とタスク分離",
+      "level": 0.5,
+      "confidence": 0.8,
+      "trend": "維持",
+      "updatedAt": "2026-07-27T15:08:57+09:00"
+    },
+    {
+      "@id": "ex:Evidence_20",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_16",
+      "evidenceFor": "ex:Mastery_16",
+      "direction": "維持",
+      "rationale": "習得済みの「レポート（計算問題）」と、未着手の「スライド（赤文字の重要用語）」が重複していないことを正しく認識しており、学習タスクが別個に存在することを把握できている。"
+    },
+    {
+      "@id": "ex:Motivation_16",
+      "@type": "lg:MotivationState",
+      "changeTalkStrength": "中",
+      "commitmentLevel": "中",
+      "confidence": 0.7,
+      "updatedAt": "2026-07-27T15:08:57+09:00"
+    },
+    {
+      "@id": "ex:Evidence_21",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_16",
+      "evidenceFor": "ex:Motivation_16",
+      "direction": "観測",
+      "rationale": "計算問題の習得を完了させた実績はあるものの、重複のない重要用語の暗記という新たな課題に対し、現時点では淡々と事実を述べるに留まっており、主体的・積極的なアプローチへの言及はまだ見られないため。"
+    },
+    {
+      "@id": "ex:DialogueAgency_16",
+      "@type": "lg:DialogueStyleObservation",
+      "styleValue": "受動的",
+      "confidence": 0.8,
+      "updatedAt": "2026-07-27T15:08:57+09:00"
+    },
+    {
+      "@id": "ex:Evidence_22",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_16",
+      "evidenceFor": "ex:DialogueAgency_16",
+      "direction": "観測",
+      "rationale": "システムの質問に対して正確かつ簡潔に回答しているが、自発的な質問や今後の学習計画に対する提案などは含まれていないため。"
+    },
+    {
+      "@id": "ex:CognitiveLoad_16",
+      "@type": "lg:CognitiveLoadState",
+      "loadLevel": "中",
+      "confidence": 0.7,
+      "updatedAt": "2026-07-27T15:08:57+09:00"
+    },
+    {
+      "@id": "ex:Evidence_23",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_16",
+      "evidenceFor": "ex:CognitiveLoad_16",
+      "direction": "観測",
+      "rationale": "すでに習得した計算問題の知識を暗記に使い回せない（重複がない）ことが判明したため、今後の暗記作業量に対する潜在的な負担感や時間的焦り（認知負荷）が中程度かそれ以上生じていると推測されるため。"
+    },
+    {
+      "@id": "ex:StrategyUsage_16",
+      "@type": "lg:StrategyUsage",
+      "usedBy": "ex:Learner_けんすけ",
+      "employsStrategy": "lg:Monitoring",
+      "frequency": 0.6,
+      "confidence": 0.8,
+      "updatedAt": "2026-07-27T15:08:57+09:00"
+    },
+    {
+      "@id": "ex:Evidence_24",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_16",
+      "evidenceFor": "ex:StrategyUsage_16",
+      "direction": "観測",
+      "rationale": "教材ごとの特性（計算問題 vs 重要用語）と、自分の既習範囲との重複度合いを冷静に分析・モニタリングできているため。"
+    },
+    {
+      "@id": "ex:VerificationNeed_16",
+      "@type": "lg:VerificationNeed",
+      "fromUtterance": "ex:Utterance_16",
+      "verificationStatus": "未確認",
+      "question": "計算問題が完璧なのは素晴らしい強みですね。重なりがないとなると、その赤文字の「重要用語」は、全体でどのくらいの量（スライド何枚分など）があるか把握できていますでしょうか？"
+    },
+    {
+      "@id": "ex:Concept_テスト合格に必要な暗記範囲の見通し",
+      "@type": "lg:Concept",
+      "label": "テスト合格に必要な暗記範囲の見通し"
+    },
+    {
+      "@id": "ex:Mastery_17",
+      "@type": "lg:MasteryRecord",
+      "heldBy": "ex:Learner_けんすけ",
+      "aboutConcept": "ex:Concept_テスト合格に必要な暗記範囲の見通し",
+      "level": 0.1,
+      "confidence": 0.8,
+      "trend": "不明",
+      "updatedAt": "2026-07-27T15:09:08+09:00"
+    },
+    {
+      "@id": "ex:Evidence_25",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_17",
+      "evidenceFor": "ex:Mastery_17",
+      "direction": "不明",
+      "rationale": "配点や合格ラインに必要な暗記量が分からず見通しが立っていないという指摘に対して、「はい」と強く同意しているため。"
+    },
+    {
+      "@id": "ex:Motivation_17",
+      "@type": "lg:MotivationState",
+      "changeTalkStrength": "不明",
+      "commitmentLevel": "中",
+      "confidence": 0.7,
+      "updatedAt": "2026-07-27T15:09:08+09:00"
+    },
+    {
+      "@id": "ex:Evidence_26",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_17",
+      "evidenceFor": "ex:Motivation_17",
+      "direction": "観測",
+      "rationale": "レポート問題をすべて解けるようにするなど合格への意欲（コミットメント）はベースとして存在するが、暗記の範囲が見えない不安から積極的な変化への言及は今回は見られないため。"
+    },
+    {
+      "@id": "ex:DialogueAgency_17",
+      "@type": "lg:DialogueStyleObservation",
+      "styleValue": "受動的",
+      "confidence": 0.9,
+      "updatedAt": "2026-07-27T15:09:08+09:00"
+    },
+    {
+      "@id": "ex:Evidence_27",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_17",
+      "evidenceFor": "ex:DialogueAgency_17",
+      "direction": "観測",
+      "rationale": "システムからの「～という理解で合っていますか？」という確認質問に対して、自発的な情報追加や質問をすることなく「はい」のみで答えているため。"
+    },
+    {
+      "@id": "ex:CognitiveLoad_17",
+      "@type": "lg:CognitiveLoadState",
+      "loadLevel": "高",
+      "confidence": 0.8,
+      "updatedAt": "2026-07-27T15:09:08+09:00"
+    },
+    {
+      "@id": "ex:Evidence_28",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_17",
+      "evidenceFor": "ex:CognitiveLoad_17",
+      "direction": "観測",
+      "rationale": "合格基準やテストの配点が不透明なことで、どの程度努力を傾ければよいか判断できず、精神的な不安（感情的な認知負荷）が高まっていることが確認できたため。"
+    },
+    {
+      "@id": "ex:StrategyUsage_17",
+      "@type": "lg:StrategyUsage",
+      "usedBy": "ex:Learner_けんすけ",
+      "employsStrategy": "lg:Monitoring",
+      "frequency": 0.3,
+      "confidence": 0.7,
+      "updatedAt": "2026-07-27T15:09:08+09:00"
+    },
+    {
+      "@id": "ex:Evidence_29",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_17",
+      "evidenceFor": "ex:StrategyUsage_17",
+      "direction": "観測",
+      "rationale": "自分が何が分からないのか、なぜ不安なのか（配点が分からないから）という課題の状況把握（メタ認知的モニタリング）はできているが、自発的な学習調整行動には至っていないため。"
+    },
+    {
+      "@id": "ex:VerificationNeed_17",
+      "@type": "lg:VerificationNeed",
+      "fromUtterance": "ex:Utterance_17",
+      "verificationStatus": "未確認",
+      "question": "赤文字の暗記を少しでも進めやすくするために、例えば『スライド内での出現頻度が高い重要語句から順に覚える』や『章ごとの要約に関わる用語に絞る』といった、具体的な優先順位の付け方を一緒に整理していくアプローチは有効でしょうか？"
+    },
+    {
+      "@id": "ex:Concept_スライドの赤文字の用語の意味",
+      "@type": "lg:Concept",
+      "label": "スライドの赤文字の用語の意味"
+    },
+    {
+      "@id": "ex:Mastery_18",
+      "@type": "lg:MasteryRecord",
+      "heldBy": "ex:Learner_けんすけ",
+      "aboutConcept": "ex:Concept_スライドの赤文字の用語の意味",
+      "level": 0.6,
+      "confidence": 0.8,
+      "trend": "維持",
+      "updatedAt": "2026-07-27T15:09:22+09:00"
+    },
+    {
+      "@id": "ex:Evidence_30",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_18",
+      "evidenceFor": "ex:Mastery_18",
+      "direction": "維持",
+      "rationale": "「意味は理解できる」と発言しており、個々の用語の概念的な意味自体は頭に入っていると推測されるため。"
+    },
+    {
+      "@id": "ex:Motivation_18",
+      "@type": "lg:MotivationState",
+      "changeTalkStrength": "中",
+      "commitmentLevel": "中",
+      "confidence": 0.7,
+      "updatedAt": "2026-07-27T15:09:22+09:00"
+    },
+    {
+      "@id": "ex:Evidence_31",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_18",
+      "evidenceFor": "ex:Motivation_18",
+      "direction": "観測",
+      "rationale": "「すべて覚えられない」という不安や限界を感じつつも、現状の学習状況を率直に開示しているため。"
+    },
+    {
+      "@id": "ex:DialogueAgency_18",
+      "@type": "lg:DialogueStyleObservation",
+      "styleValue": "受動的",
+      "confidence": 0.8,
+      "updatedAt": "2026-07-27T15:09:22+09:00"
+    },
+    {
+      "@id": "ex:Evidence_32",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_18",
+      "evidenceFor": "ex:DialogueAgency_18",
+      "direction": "観測",
+      "rationale": "問いかけに対して簡潔に自己の現状を回答するのみで、自発的な質問や新たな提案などは見られないため。"
+    },
+    {
+      "@id": "ex:CognitiveLoad_18",
+      "@type": "lg:CognitiveLoadState",
+      "loadLevel": "高",
+      "confidence": 0.9,
+      "updatedAt": "2026-07-27T15:09:22+09:00"
+    },
+    {
+      "@id": "ex:Evidence_33",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_18",
+      "evidenceFor": "ex:CognitiveLoad_18",
+      "direction": "観測",
+      "rationale": "「多すぎてすべて覚えられない」という発言から、暗記すべき情報量の多さに対して高い心理的負担や認知的負荷を感じていることが窺えるため。"
+    },
+    {
+      "@id": "ex:StrategyUsage_18",
+      "@type": "lg:StrategyUsage",
+      "usedBy": "ex:Learner_けんすけ",
+      "employsStrategy": "lg:Rehearsal",
+      "frequency": 0.3,
+      "confidence": 0.7,
+      "updatedAt": "2026-07-27T15:09:22+09:00"
+    },
+    {
+      "@id": "ex:Evidence_34",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_18",
+      "evidenceFor": "ex:StrategyUsage_18",
+      "direction": "観測",
+      "rationale": "「覚える（暗記）」というリハーサル戦略を念頭に置いているが、その戦略だけでは処理しきれない量の多さに直面しているため。"
+    },
+    {
+      "@id": "ex:VerificationNeed_18",
+      "@type": "lg:VerificationNeed",
+      "fromUtterance": "ex:Utterance_18",
+      "verificationStatus": "未確認",
+      "question": "その赤文字の用語は全部で何語ほどありますか？また、すべてを完璧に覚えるのではなく、出題されやすい重要用語をいくつか絞り込んで覚える形でも良さそうでしょうか？"
+    },
+    {
+      "@id": "ex:DialogueAgency_19",
+      "@type": "lg:DialogueStyleObservation",
+      "styleValue": "受動的",
+      "confidence": 0.8,
+      "updatedAt": "2026-07-27T15:09:35+09:00"
+    },
+    {
+      "@id": "ex:Evidence_35",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_19",
+      "evidenceFor": "ex:DialogueAgency_19",
+      "direction": "観測",
+      "rationale": "システム側の具体的な質問に対し、一言のみで簡潔に回答しており、自ら話題を広げたり追加の質問を行ったりする能動性は見られないため。"
+    },
+    {
+      "@id": "ex:StrategyUsage_19",
+      "@type": "lg:StrategyUsage",
+      "usedBy": "ex:Learner_けんすけ",
+      "employsStrategy": "lg:Rehearsal",
+      "frequency": 0.6,
+      "confidence": 0.8,
+      "updatedAt": "2026-07-27T15:09:35+09:00"
+    },
+    {
+      "@id": "ex:Evidence_36",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_19",
+      "evidenceFor": "ex:StrategyUsage_19",
+      "direction": "観測",
+      "rationale": "「書いた方が覚えやすい」という表現から、手を動かして反復するリハーサル方略（rehearsal）を有効な学習手段として自覚し、普段から好んで用いていることが推測されるため。"
+    },
+    {
+      "@id": "ex:VerificationNeed_19",
+      "@type": "lg:VerificationNeed",
+      "fromUtterance": "ex:Utterance_19",
+      "verificationStatus": "未確認",
+      "question": "書いて覚える方法が合っているのですね。赤文字の用語が多すぎて覚えられないとのことでしたが、テストまでにそれらをすべて書いて覚えるだけの時間的な余裕はありそうでしょうか？"
+    },
+    {
+      "@id": "ex:Motivation_20",
+      "@type": "lg:MotivationState",
+      "changeTalkStrength": "不明",
+      "commitmentLevel": "中",
+      "confidence": 0.7,
+      "updatedAt": "2026-07-27T15:09:47+09:00"
+    },
+    {
+      "@id": "ex:Evidence_37",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_20",
+      "evidenceFor": "ex:Motivation_20",
+      "direction": "観測",
+      "rationale": "システムからの問いかけに対して自身の中での予想を簡潔かつ明確に回答しており、対話への協力的姿勢は維持されている。"
+    },
+    {
+      "@id": "ex:DialogueAgency_20",
+      "@type": "lg:DialogueStyleObservation",
+      "styleValue": "受動的",
+      "confidence": 0.8,
+      "updatedAt": "2026-07-27T15:09:47+09:00"
+    },
+    {
+      "@id": "ex:Evidence_38",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_20",
+      "evidenceFor": "ex:DialogueAgency_20",
+      "direction": "観測",
+      "rationale": "質問に対する一問一答の回答にとどまっており、自発的な質問や話題の拡張は見られない。"
+    },
+    {
+      "@id": "ex:CognitiveLoad_20",
+      "@type": "lg:CognitiveLoadState",
+      "loadLevel": "中",
+      "confidence": 0.7,
+      "updatedAt": "2026-07-27T15:09:47+09:00"
+    },
+    {
+      "@id": "ex:Evidence_39",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_20",
+      "evidenceFor": "ex:CognitiveLoad_20",
+      "direction": "観測",
+      "rationale": "「暗記と計算が1対1」と冷静な見通しを立てられているが、依然として半分を占める暗記の分量の多さに対する不安（負担感）は残っていると推測される。"
+    },
+    {
+      "@id": "ex:StrategyUsage_20",
+      "@type": "lg:StrategyUsage",
+      "usedBy": "ex:Learner_けんすけ",
+      "employsStrategy": "lg:Monitoring",
+      "frequency": 0.5,
+      "confidence": 0.6,
+      "updatedAt": "2026-07-27T15:09:47+09:00"
+    },
+    {
+      "@id": "ex:Evidence_40",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_20",
+      "evidenceFor": "ex:StrategyUsage_20",
+      "direction": "観測",
+      "rationale": "テストの配点バランスを予測することで、合格に必要な学習範囲や自身の立ち位置を測ろうとするモニタリング（タスク分析）の姿勢が見られる。"
+    },
+    {
+      "@id": "ex:VerificationNeed_20",
+      "@type": "lg:VerificationNeed",
+      "fromUtterance": "ex:Utterance_20",
+      "verificationStatus": "未確認",
+      "question": "計算問題（レポート内容）については、本番のテストでも安定して高得点が狙えそうな手応え（自信）はありますでしょうか？"
+    },
+    {
+      "@id": "ex:Motivation_21",
+      "@type": "lg:MotivationState",
+      "changeTalkStrength": "中",
+      "commitmentLevel": "中",
+      "confidence": 0.8,
+      "updatedAt": "2026-07-27T15:10:02+09:00"
+    },
+    {
+      "@id": "ex:Evidence_41",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_21",
+      "evidenceFor": "ex:Motivation_21",
+      "direction": "観測",
+      "rationale": "提示された選択肢をただ選ぶのではなく、自分で重要度を判断して順に暗記していくという肯定的な意思（change talk）を示しており、実行に向けたコミットメントが感じられるため。"
+    },
+    {
+      "@id": "ex:DialogueAgency_21",
+      "@type": "lg:DialogueStyleObservation",
+      "styleValue": "混合",
+      "confidence": 0.75,
+      "updatedAt": "2026-07-27T15:10:02+09:00"
+    },
+    {
+      "@id": "ex:Evidence_42",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_21",
+      "evidenceFor": "ex:DialogueAgency_21",
+      "direction": "観測",
+      "rationale": "質問に答える受動的な側面はあるものの、提案された選択肢に依存せず、自身の判断軸（「自分で特に重要そうだと思うところから」）を取り入れて主体的に「次の一歩」を定義しているため。"
+    },
+    {
+      "@id": "ex:CognitiveLoad_21",
+      "@type": "lg:CognitiveLoadState",
+      "loadLevel": "中",
+      "confidence": 0.7,
+      "updatedAt": "2026-07-27T15:10:02+09:00"
+    },
+    {
+      "@id": "ex:Evidence_43",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_21",
+      "evidenceFor": "ex:CognitiveLoad_21",
+      "direction": "観測",
+      "rationale": "「多すぎて覚えられない」という前段の混乱状態から、優先順位をつけて取り組むという具体的な対処行動を自ら決定できており、一時的なパニック状態や過度な認知負荷からは脱しつつあると推測されるため。"
+    },
+    {
+      "@id": "ex:StrategyUsage_21",
+      "@type": "lg:StrategyUsage",
+      "usedBy": "ex:Learner_けんすけ",
+      "employsStrategy": "lg:Planning",
+      "frequency": 0.6,
+      "confidence": 0.8,
+      "updatedAt": "2026-07-27T15:10:02+09:00"
+    },
+    {
+      "@id": "ex:Evidence_44",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_21",
+      "evidenceFor": "ex:StrategyUsage_21",
+      "direction": "観測",
+      "rationale": "残り1週間という制約に対し、重要度に基づいて学習対象を順序立てて整理・実行しようとする、計画・優先順位づけ（Planning）の方略が見られるため。"
+    },
+    {
+      "@id": "ex:VerificationNeed_21",
+      "@type": "lg:VerificationNeed",
+      "fromUtterance": "ex:Utterance_21",
+      "verificationStatus": "未確認",
+      "question": "「自分で特に重要そうだと思うところ」を判断するにあたって、例えば「授業で先生が強調していたこと」や「レポートに関連する部分」など、何か具体的な目印や基準はありますか？"
+    }
+  ]
+}

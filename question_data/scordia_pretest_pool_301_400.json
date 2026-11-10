@@ -1,0 +1,2743 @@
+{
+  "source_name": "Scordia",
+  "permission_note": "研究実験での利用許可を取得済み",
+  "purpose": "既有知識事前テスト候補",
+  "number_range": "301-400",
+  "sets": [
+    {
+      "set_id": "grammar-7",
+      "category": "文法",
+      "part": "Part 5",
+      "source_url": "https://scordia.net/quiz/grammar/7",
+      "file": "C:\\Users\\中村謙佑\\OneDrive - NITech\\デスクトップ\\sotuken\\question_data\\source_html\\scordia_grammar_7.html"
+    },
+    {
+      "set_id": "grammar-8",
+      "category": "文法",
+      "part": "Part 5",
+      "source_url": "https://scordia.net/quiz/grammar/8",
+      "file": "C:\\Users\\中村謙佑\\OneDrive - NITech\\デスクトップ\\sotuken\\question_data\\source_html\\scordia_grammar_8.html"
+    },
+    {
+      "set_id": "vocabulary-7",
+      "category": "語彙",
+      "part": "Part 5",
+      "source_url": "https://scordia.net/quiz/vocabulary/7",
+      "file": "C:\\Users\\中村謙佑\\OneDrive - NITech\\デスクトップ\\sotuken\\question_data\\source_html\\scordia_vocabulary_7.html"
+    },
+    {
+      "set_id": "vocabulary-8",
+      "category": "語彙",
+      "part": "Part 5",
+      "source_url": "https://scordia.net/quiz/vocabulary/8",
+      "file": "C:\\Users\\中村謙佑\\OneDrive - NITech\\デスクトップ\\sotuken\\question_data\\source_html\\scordia_vocabulary_8.html"
+    }
+  ],
+  "question_count": 100,
+  "form_design": {
+    "question_count": 20,
+    "category_counts": {
+      "文法": 10,
+      "語彙": 10
+    },
+    "difficulty_counts_per_category": {
+      "基礎": 4,
+      "標準": 4,
+      "応用": 2
+    }
+  },
+  "forms": {
+    "pretest": [
+      "grammar-7-009",
+      "grammar-7-021",
+      "grammar-8-008",
+      "grammar-8-016",
+      "grammar-7-005",
+      "grammar-7-015",
+      "grammar-8-003",
+      "grammar-8-021",
+      "grammar-7-025",
+      "grammar-8-022",
+      "vocabulary-7-008",
+      "vocabulary-7-022",
+      "vocabulary-8-005",
+      "vocabulary-8-017",
+      "vocabulary-7-007",
+      "vocabulary-7-020",
+      "vocabulary-8-010",
+      "vocabulary-8-021",
+      "vocabulary-7-011",
+      "vocabulary-8-011"
+    ]
+  },
+  "questions": [
+    {
+      "id": "grammar-7-001",
+      "set_id": "grammar-7",
+      "set_number": 1,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-7-001",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/7",
+      "question": "The new regulation, ______ was introduced last month, has already had a significant impact.",
+      "choices": [
+        "who",
+        "that",
+        "which",
+        "what"
+      ],
+      "answer": 3,
+      "explanation": "正解 C コンマ付きの非制限的関係詞節ではwhichを使う。先月導入された新しい規制はすでに大きな影響を与えている。 詳しい解説 コンマで挟まれた関係詞節は非制限用法（非制限的関係詞節）と呼ばれ、先行詞に関する補足情報を追加します。非制限用法では that は使えず、物の先行詞には which を使います。選択肢Bの that はコンマなしの制限用法（先行詞の範囲を限定する用法）でのみ使います。選択肢Dの what は先行詞を含む関係代名詞（the thing(s) that という意味）で、先行詞 the new regulation が明示されているため使えません。選択肢Aの who は人を先行詞とする関係代名詞で、物（regulation）には使えません。 選択肢ごとの検討 ( A ) who は人を先行詞とする関係代名詞。the new regulation（物）の先行詞には which を使います。 ( B ) that は制限的関係詞節でのみ使います。コンマが付いた非制限用法では that は使えないというルールが適用されます。 ( C ) 正解。which は非制限用法で物の先行詞（regulation）に使う関係代名詞。コンマ付きで「ちなみに〜された」という補足情報を表します。 ( D ) what は先行詞を含む関係代名詞（what we need = the thing we need）。先行詞が明示されている場合には使えません。 覚え方のコツ 非制限用法（コンマ付き）の関係代名詞は which（物）か who（人）に限られます。that / what は非制限用法では使えません。コンマが見えたら that を消去することが正解への最短ルートです。 例文 The annual report, which was published last week, showed record-breaking revenue. 先週公表された年次報告書は記録的な収益を示しました。 The new branch office, which opened in March, has already attracted several major clients. 3月にオープンした新しい支社はすでに複数の主要クライアントを獲得しています。 The software update, which was released without prior notice, caused confusion among users. 事前通知なしにリリースされたソフトウェアアップデートは、ユーザーに混乱をもたらしました。",
+      "tags": [
+        "文法",
+        "法務・契約"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 301,
+      "number": 301
+    },
+    {
+      "id": "grammar-7-002",
+      "set_id": "grammar-7",
+      "set_number": 2,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-7-002",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/7",
+      "question": "______ the instructions carefully before operating the machinery.",
+      "choices": [
+        "Reads",
+        "To read",
+        "Read",
+        "Reading"
+      ],
+      "answer": 3,
+      "explanation": "正解 C 命令文なので動詞の原形で始まる。機械を操作する前に説明書をよく読んでください。 詳しい解説 英語の命令文は動詞の原形で始まります。主語（you）は省略されており、Read the instructions で「説明書を読んでください」という指示・命令を表します。TOEIC では製品マニュアル・社内通知・案内文でよく登場する形です。選択肢Dの Reading は現在分詞または動名詞で、文頭に来ると分詞構文（Reading the instructions, ...）や動名詞主語（Reading is ...）になりますが、この文はそれだと主節の動詞がなくなるため成立しません。選択肢Bの To read は to 不定詞で「〜するために」という目的を表すことが多く、命令文の動詞としては機能しません。選択肢Aの Reads は三人称単数現在形で、命令文には使いません。 選択肢ごとの検討 ( A ) Reads は三人称単数現在形。He reads ... のように主語がある文で使います。命令文には使えません。 ( B ) To read は to 不定詞。目的・結果を表しますが、命令文の述語動詞としての機能はありません。To read the instructions carefully, you should ... のように使います。 ( C ) 正解。命令文は動詞の原形で始まります。Read + 目的語 + 副詞 + 前置詞句という構造が完成しています。 ( D ) Reading は現在分詞または動名詞。文頭に現在分詞が来ると分詞構文として機能しますが、この文では命令の意味が成立しません。 覚え方のコツ 命令文は動詞の原形で始まるという基本を押さえましょう。否定命令文は Don't + 動詞の原形、丁寧な命令文は Please + 動詞の原形です。TOEIC の案内・通知文でよく出題されるパターンです。 例文 Submit the completed form to the front desk by 5 p.m. 午後5時までに記入済みのフォームをフロントデスクに提出してください。 Please review the attached document and provide your feedback by Friday. 添付の書類を確認し、金曜日までにフィードバックをお送りください。 Wear protective gear at all times when working in the production area. 生産エリアでの作業中は常に保護具を着用してください。",
+      "tags": [
+        "文法"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 302,
+      "number": 302
+    },
+    {
+      "id": "grammar-7-003",
+      "set_id": "grammar-7",
+      "set_number": 3,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-7-003",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/7",
+      "question": "If the weather ______ tomorrow, the company picnic will be held outdoors.",
+      "choices": [
+        "permits",
+        "will permit",
+        "would permit",
+        "permitted"
+      ],
+      "answer": 1,
+      "explanation": "正解 A 条件節（if節）では未来のことでも現在形を使う。明日天気が許せば、会社のピクニックは屋外で行われる。 詳しい解説 英語では、条件を表す if 節（副詞節）の中では、未来のことを述べる場合でも現在形を使うのが原則です。「If it rains tomorrow」のように、主節で will を使っていても if 節内は rains と現在形にします。本問の空欄は if 節の中にあり、「明日天気が許すなら」という未来の条件を表しているため、現在形 permits が正解です。will permit は if 節では使えず、permitted は過去形なので時制が合いません。would permit は仮定法で非現実の仮定を表すため、現実的な条件を述べる本文には不適切です。 選択肢ごとの検討 ( A ) 正解。if 節内では未来の条件でも現在形を使うルールに従い、三人称単数現在形 permits が正しい形です。 ( B ) 不正解。will permit は未来を表す形ですが、if / when / before などの時間・条件を表す副詞節の中では will を使わず現在形にします。 ( C ) 不正解。would permit は仮定法の帰結節（If the weather permitted, the picnic would be held outdoors. の主節側）で使う形です。条件を表す if 節の動詞には原則使わず、現実に起こりうる条件を述べるこの文にも合いません。 ( D ) 不正解。permitted は過去形です。if 節で過去形を使うと仮定法過去（非現実の仮定）になり、主節の will be held とも噛み合いません。 覚え方のコツ 時間・条件を表す副詞節（if / when / once / as soon as / until / before / after）の中では、未来のことでも現在形を使います。主節には will / would が来ることが多いので、節の種類を見極めてください。 例文 If the client approves the proposal, we will start the project next week. 顧客が提案を承認すれば、来週プロジェクトを開始する予定です。 Once the new system is installed, all staff will receive training. 新システムが導入されたら、全スタッフが研修を受けます。 Please notify us as soon as the shipment arrives at the warehouse. 出荷品が倉庫に到着したらすぐにお知らせください。",
+      "tags": [
+        "文法",
+        "仮定法・条件節"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 303,
+      "number": 303
+    },
+    {
+      "id": "grammar-7-004",
+      "set_id": "grammar-7",
+      "set_number": 4,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-7-004",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/7",
+      "question": "The sales figures for this quarter are ______ higher than those of last quarter.",
+      "choices": [
+        "significant",
+        "significance",
+        "significantly",
+        "most significant"
+      ],
+      "answer": 3,
+      "explanation": "正解 C 比較級higherを修飾するのは副詞significantly。今四半期の売上数字は前四半期よりも大幅に高い。 詳しい解説 空欄の直後に比較級 higher があります。比較級を強調・修飾するのは副詞の役割であり、「大幅に」を意味する significantly（副詞）が正解です。significant は形容詞なので比較級の修飾には使えません。significance は名詞、most significant は最上級の形容詞句であり、いずれも比較級 higher を修飾する位置には来られません。副詞が比較級の前に置かれ「〜よりずっと／大幅に高い」という意味を作るパターンは TOEIC Part 5 頻出です。 選択肢ごとの検討 ( A ) significant は形容詞。形容詞は比較級 higher（形容詞）を修飾できない。副詞が必要。 ( B ) significance は名詞。名詞は比較級を修飾できない。 ( C ) 正解。副詞 significantly が比較級 higher を修飾する。「大幅に高い」という意味。 ( D ) most significant は最上級の形容詞。比較級 higher を修飾する用法はない。 覚え方のコツ 比較級を強調する副詞には significantly / considerably / substantially / far / much / even / still などがあります。空欄が比較級の直前にある場合は副詞を探しましょう。 例文 Revenue this year is considerably higher than projected. 今年の収益は予測よりもかなり高い結果となっています。 The new model is substantially lighter than its predecessor. 新モデルは旧モデルよりも大幅に軽量です。 Customer satisfaction scores are far better than last quarter. 顧客満足度スコアは前四半期よりもはるかに良好です。",
+      "tags": [
+        "文法",
+        "品詞・語形",
+        "比較"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 304,
+      "number": 304
+    },
+    {
+      "id": "grammar-7-005",
+      "set_id": "grammar-7",
+      "set_number": 5,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-7-005",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/7",
+      "question": "The company is looking for a candidate ______ communication skills are exceptional.",
+      "choices": [
+        "whose",
+        "which",
+        "whom",
+        "who"
+      ],
+      "answer": 1,
+      "explanation": "正解 A 所有を表す関係代名詞whoseが正解。「whose communication skills = その人のコミュニケーションスキル」。会社はコミュニケーションスキルが優れた候補者を探している。 詳しい解説 空欄の後ろが「communication skills are exceptional」と名詞句 + 動詞の構造になっています。これは「その候補者の communication skills」という所有関係を表しており、所有格の関係代名詞 whose が必要です。who は主格なので後ろは主語が欠けた節（a candidate who has exceptional communication skills のように動詞が直接続く形）、whom は目的格なので後ろは目的語が欠けた節（a candidate whom we interviewed のような形）になります。whose は後ろに「名詞 + 動詞」が続き、主語も目的語も欠けていない節を導いて「その先行詞の〜」という所有の意味を添えます。which は先行詞が物の場合に使うため、人を表す candidate には不適切です。 選択肢ごとの検討 ( A ) 正解。後ろに名詞 communication skills が続いているので所有を表す関係代名詞 whose が適切。 ( B ) which は物・事を先行詞とする関係代名詞。人（candidate）の所有を表す場合には使えない。 ( C ) whom は目的格の関係代名詞。後ろに名詞が続く所有の場面には使えない。 ( D ) who は主格または目的格の関係代名詞。後ろに名詞が続く所有の場面には使えない。 覚え方のコツ 関係代名詞の選択は「先行詞が人か物か」と「節内での役割（主格/目的格/所有格）」で決まります。空欄の直後が「名詞 + 動詞」の語順なら所有格 whose を疑いましょう。 例文 We are seeking engineers whose expertise in data analysis is well established. データ分析の専門知識が確立しているエンジニアを募集しています。 The manager hired an assistant whose organizational skills are outstanding. マネージャーは段取り力の優れたアシスタントを採用しました。 Candidates whose applications are complete will be contacted within two weeks. 申請書類が揃っている候補者には2週間以内にご連絡します。",
+      "tags": [
+        "文法",
+        "関係詞",
+        "代名詞・限定詞"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 305,
+      "number": 305
+    },
+    {
+      "id": "grammar-7-006",
+      "set_id": "grammar-7",
+      "set_number": 6,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-7-006",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/7",
+      "question": "By the time the manager arrives, the team ______ the presentation.",
+      "choices": [
+        "finished",
+        "finishes",
+        "will finish",
+        "will have finished"
+      ],
+      "answer": 4,
+      "explanation": "正解 D 「By the time + 現在形」の文では、主節に未来完了形を使う。マネージャーが到着する頃には、チームはプレゼンを終えているだろう。 詳しい解説 「By the time + 現在形の節」は「〜する頃には」という意味で、主節では未来完了形（will have + 過去分詞）を使います。これは「ある未来の時点までに動作が完了している」ことを表す構文です。本問では「マネージャーが到着する（未来）」よりも前にプレゼンが終わることを示すため will have finished が適切です。finishes は現在形、will finish は単純未来形で「完了している」という継続・完了のニュアンスがなく、finished は過去形で時制が合いません。 選択肢ごとの検討 ( A ) finished は過去形。未来のある時点までの完了を表す文には使えない。 ( B ) finishes は現在形。未来の完了した状態を表すには不適切。 ( C ) will finish は単純未来形。「by the time + 現在形」の主節には未来完了形が適切。 ( D ) 正解。by the time + 現在形の文では主節に未来完了形 will have finished を使う。 覚え方のコツ 「By the time S + 現在形」「By + 未来の時点」が見えたら主節は未来完了形（will have p.p.）を使います。TOEIC では比較的難度の高い構文ですが、パターンとして覚えると安定します。 例文 By the time the guests arrive, the catering team will have set up the banquet hall. 来賓が到着する頃には、ケータリングチームが宴会場を準備し終えているでしょう。 By the end of this fiscal year, the company will have expanded into three new markets. 今会計年度末までに、会社は3つの新市場に進出しているでしょう。 By the time you read this memo, the decision will have already been finalized. このメモを読む頃には、決定はすでに確定しているでしょう。",
+      "tags": [
+        "文法",
+        "時制"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 306,
+      "number": 306
+    },
+    {
+      "id": "grammar-7-007",
+      "set_id": "grammar-7",
+      "set_number": 7,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-7-007",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/7",
+      "question": "The research findings ______ in the journal last month were widely discussed at the conference.",
+      "choices": [
+        "publishing",
+        "to publish",
+        "publish",
+        "published"
+      ],
+      "answer": 4,
+      "explanation": "正解 D 「findings published in ...」は縮小関係詞節で過去分詞。先月ジャーナルに掲載された研究結果は会議で広く議論された。 詳しい解説 「The research findings ______ in the journal last month」の空欄は、findings（研究結果）を後置修飾する部分にあります。findings は「発表される」側（受動の関係）であり、かつ「先月掲載された」という完了・事実を表すため、過去分詞 published が正解です。過去分詞による縮小関係詞節は「which were published」を省略した形で、名詞を後置修飾します。publishing（現在分詞）は能動の意味になり不適切、to publish（不定詞）は目的や意図を表し意味が合いません、publish（原形）は文法的に単独で置けません。 選択肢ごとの検討 ( A ) publishing は現在分詞。findings は掲載される側なので受動の意味を持つ過去分詞が適切。 ( B ) to publish は to 不定詞。後置修飾として名詞を修飾する用法はあるが、ここでは受動の意味が必要。 ( C ) publish は原形。名詞の後置修飾に原形は使えない。 ( D ) 正解。findings（研究結果）は掲載される側なので受動を表す過去分詞 published が適切。 覚え方のコツ 名詞の直後に来る分詞の選択は「名詞と分詞の意味関係」で決まります。名詞が「〜される」側なら過去分詞、「〜する」側なら現在分詞です。 例文 The documents submitted by the deadline will be reviewed first. 締切までに提出された書類が最初に審査されます。 Items listed in the catalog are available for immediate delivery. カタログに掲載されている商品はすぐに配送可能です。 The budget approved by the board will take effect next quarter. 取締役会に承認された予算は次の四半期から有効になります。",
+      "tags": [
+        "文法",
+        "分詞"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 307,
+      "number": 307
+    },
+    {
+      "id": "grammar-7-008",
+      "set_id": "grammar-7",
+      "set_number": 8,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-7-008",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/7",
+      "question": "The event organizer ______ the venue checked before the guests arrived.",
+      "choices": [
+        "getting",
+        "had",
+        "let",
+        "made"
+      ],
+      "answer": 2,
+      "explanation": "正解 B 「had + 目的語 + 過去分詞」で使役の受動（〜してもらった）。イベント主催者はゲストが到着する前に会場を確認してもらった。 詳しい解説 「have + 目的語 + 過去分詞」は「（人や業者に）〜してもらう」という使役を表す構文です。本問では「会場を確認してもらった」という意味が必要で、had が正解です。let は「let + 目的語 + 動詞の原形」（許可）の形で使い、過去分詞は続かないため、let the venue checked とは言えません。make も原則「make + 目的語 + 動詞の原形」で、過去分詞が続くのは make oneself understood（自分の言うことを分からせる）のような決まった言い方に限られ、made the venue checked は成立しません。getting は -ing 形で、単独では述語動詞になれません。この文には過去形の述語動詞が必要です。 選択肢ごとの検討 ( A ) getting は -ing 形で、単独では文の述語動詞になれません。この文には過去形の動詞が必要です。 ( B ) 正解。had + 目的語 + 過去分詞で「〜してもらった」という使役受動を表す。 ( C ) let は let + 目的語 + 原形動詞の形をとる。let ... checked とはならない。 ( D ) made は made + 目的語 + 原形動詞の形をとる。made ... checked は不可。 覚え方のコツ 使役構文の3パターンを押さえましょう。make/let/have + O + 原形（能動）、have/get + O + 過去分詞（受動・依頼）。空欄後に過去分詞があれば have または get を選ぶサインです。 例文 The project manager had the contract reviewed by legal counsel. プロジェクトマネージャーは法務顧問に契約書を確認してもらいました。 We had the equipment serviced before the busy season began. 繁忙期が始まる前に機器の点検をしてもらいました。 The CEO had the presentation slides revised before the board meeting. CEOは取締役会の前にプレゼンスライドを修正してもらいました。",
+      "tags": [
+        "文法",
+        "分詞"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 308,
+      "number": 308
+    },
+    {
+      "id": "grammar-7-009",
+      "set_id": "grammar-7",
+      "set_number": 9,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-7-009",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/7",
+      "question": "The product launch was postponed ______ unforeseen manufacturing delays.",
+      "choices": [
+        "due to",
+        "because",
+        "in spite of",
+        "although"
+      ],
+      "answer": 1,
+      "explanation": "正解 A 後に名詞句が続くので前置詞句「due to」が正解。becauseの後には節（S+V）が必要。予期しない製造の遅延のため、製品発売が延期された。 詳しい解説 空欄の直後に「unforeseen manufacturing delays」という名詞句が続いています。空欄には「名詞句を目的語にとれる前置詞句」が必要です。due to は「〜が原因で/〜のせいで」という原因・理由を表す前置詞句で、名詞句を直接続けられます。because は接続詞で後ろには「主語 + 動詞」を含む節が必要であり、名詞句だけを続けることはできません。although と in spite of はどちらも「〜にもかかわらず」という譲歩を表しますが、意味が逆になるため不適切です。 選択肢ごとの検討 ( A ) 正解。due to は前置詞句で後に名詞句が続く。unforeseen manufacturing delays（名詞句）を導く。 ( B ) because は接続詞で後に節（S + V）が必要。名詞句の前には使えない。 ( C ) in spite of は「〜にもかかわらず」という逆接の意味。文意（遅延のため延期）に合わない。 ( D ) although は接続詞で後に節（S + V）が必要。また逆接の意味で文意に合わない。 覚え方のコツ 空欄直後が名詞句なら前置詞（句）を、節（S + V）なら接続詞を選びます。原因を表す選択肢には due to / because of / owing to（前置詞句）と because / since / as（接続詞）があり、後続の形で区別します。 例文 The shipment was delayed due to a severe storm in the region. その地域での激しい嵐のため、出荷が遅れました。 The event was canceled because the venue was unavailable. 会場が使用できなかったため、イベントはキャンセルされました。 Owing to high demand, the product will not be restocked until next month. 需要の高さから、来月まで商品の再入荷はありません。",
+      "tags": [
+        "文法",
+        "前置詞"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 309,
+      "number": 309
+    },
+    {
+      "id": "grammar-7-010",
+      "set_id": "grammar-7",
+      "set_number": 10,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-7-010",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/7",
+      "question": "The HR department is ______ interviews with potential candidates this week.",
+      "choices": [
+        "conduct",
+        "conducting",
+        "to conducting",
+        "conducted"
+      ],
+      "answer": 2,
+      "explanation": "正解 B 「is conducting」で現在進行形。人事部は今週、候補者との面接を行っている。 詳しい解説 文の主語は「The HR department」で述語動詞が空欄です。直前に is があり、空欄には現在進行形（is + -ing）を完成させる現在分詞が来ます。「this week（今週）」という時間表現も現在進行形と自然に呼応します。conduct（原形）は is に続けて原形を置く文法的な用法がなく、conducted（過去分詞）は受動態 is conducted になり「面接が行われる」という意味が変わります。to conducting は不定詞の形が誤りです（to の後は原形）。 選択肢ごとの検討 ( A ) 動詞原形。is の直後に原形を置く文法構造はありません。 ( B ) 正解。is conducting で現在進行形が完成し「今週、面接を行っている」という進行中の動作を表します。 ( C ) to conducting は is の後に置いても進行形にも受動態にもならず、述語として成立しません。to 不定詞にするなら to conduct（不定詞の to の後は原形）です。なお to + -ing は look forward to conducting のように to が前置詞のときには正しい形なので、「to + -ing は常に誤り」とは覚えないでください。 ( D ) 過去分詞。is conducted とすれば受動態になりますが、HR department が能動的に面接を行う文脈では不自然です。 覚え方のコツ 進行形は「be + -ing」が基本です。「this week / right now / currently / at the moment」など現在の一時的動作を示す表現があれば現在進行形の合図です。 例文 The team is currently reviewing the contract terms with legal counsel. チームは現在、法務顧問と契約条件を確認しています。 The marketing department is running a new advertising campaign this month. マーケティング部は今月、新しい広告キャンペーンを展開しています。 Our engineers are working on a solution to the connectivity issue. 技術者がネットワーク接続の問題の解決に取り組んでいます。",
+      "tags": [
+        "文法",
+        "人事"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 310,
+      "number": 310
+    },
+    {
+      "id": "grammar-7-011",
+      "set_id": "grammar-7",
+      "set_number": 11,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-7-011",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/7",
+      "question": "The proposal was rejected ______ it did not meet the budget requirements.",
+      "choices": [
+        "although",
+        "despite",
+        "because",
+        "unless"
+      ],
+      "answer": 3,
+      "explanation": "正解 C 理由を表す接続詞because。後に節（S+V）が続く。提案は予算要件を満たさなかったため却下された。 詳しい解説 空欄の後ろに「it did not meet the budget requirements」という完全な節（S + V + O）があります。節を導ける接続詞が必要です。because は理由・原因を表す接続詞で「〜なので」という意味になり、「提案は予算要件を満たさなかったので却下された」という文意と自然に一致します。despite の後ろには名詞句が続き節は取れません。although は逆接で文意と矛盾します。unless は「〜でない限り」という条件を表し文意と合いません。 選択肢ごとの検討 ( A ) 接続詞。although は「〜にもかかわらず」という逆接です。却下の理由を述べる本文の意味と矛盾します。 ( B ) 前置詞。despite の後ろには名詞句が続きます。後ろに節が来る本文には使えません。 ( C ) 正解。接続詞 because が節を導き「〜だったため」という理由を表します。文意とも一致しています。 ( D ) 条件の接続詞 unless「〜でない限り」。理由を述べる文脈には合いません。 覚え方のコツ 理由を表す接続詞 because / since / as はいずれも節を続けます。前置詞句の due to / because of / owing to は名詞句を続けます。後続が節か句かを確認する習慣をつけましょう。 例文 The meeting was rescheduled because the conference room was already booked. 会議室がすでに予約されていたため、会議は日程変更されました。 Since the deadline was extended, the team could finalize the report properly. 締切が延長されたため、チームは報告書を適切にまとめることができました。 The application was rejected as it lacked the required documentation. 必要な書類が不足していたため、申請は却下されました。",
+      "tags": [
+        "文法",
+        "接続詞",
+        "財務・会計"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 311,
+      "number": 311
+    },
+    {
+      "id": "grammar-7-012",
+      "set_id": "grammar-7",
+      "set_number": 12,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-7-012",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/7",
+      "question": "Employees are encouraged to ______ any concerns to their immediate supervisors.",
+      "choices": [
+        "report",
+        "reported",
+        "reporting",
+        "reports"
+      ],
+      "answer": 1,
+      "explanation": "正解 A to不定詞の後には動詞の原形。従業員は懸念事項を直属の上司に報告するよう奨励されている。 詳しい解説 「are encouraged to ______」の空欄は to 不定詞に続く動詞の形です。to の後ろには必ず動詞の原形が来ます。report（原形）が正解です。reported は過去形・過去分詞、reporting は現在分詞・動名詞、reports は三人称単数現在形であり、いずれも to 不定詞の後の形としては不適切です。encourage は「encourage + 人 + to do」という構文を持ちますが、本文は受動態になっており「are encouraged to do」の形で「〜するよう奨励されている」を表します。 選択肢ごとの検討 ( A ) 正解。to の後は動詞原形が必須。report が「報告する」という意味で文意にも合います。 ( B ) 過去形・過去分詞。to の後に過去形は置けません。 ( C ) 現在分詞・動名詞。are encouraged to の to は不定詞の to なので、後ろには原形が来ます（to reporting とは言えません）。ただし look forward to reporting のように to が前置詞のときは -ing が続くため、「to + -ing は常に間違い」ではありません。 ( D ) 三人称単数現在形。to の後は原形が必須で、活用した形は置けません。 覚え方のコツ to 不定詞（to + 動詞の原形）の後は原形なので、-s / -ed / -ing の形は入りません。ただし look forward to / be committed to のように to が前置詞のときは -ing が続きます。空所の前の to が不定詞の to か前置詞の to かを見分けてから、語尾で判断しましょう。 例文 Staff are encouraged to submit suggestions through the internal portal. 社員は社内ポータルを通じて提案を提出するよう奨励されています。 Customers are asked to provide feedback after each service interaction. 顧客はサービスのたびにフィードバックを提供するよう求められています。 All personnel are required to attend the annual safety briefing. 全従業員は年次安全説明会への参加が義務付けられています。",
+      "tags": [
+        "文法",
+        "不定詞・動名詞",
+        "人事"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 312,
+      "number": 312
+    },
+    {
+      "id": "grammar-7-013",
+      "set_id": "grammar-7",
+      "set_number": 13,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-7-013",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/7",
+      "question": "______ having extensive experience, the applicant was not selected for the position.",
+      "choices": [
+        "Since",
+        "Because of",
+        "Despite",
+        "Whereas"
+      ],
+      "answer": 3,
+      "explanation": "正解 C 「Despite + 動名詞」で「〜にもかかわらず」。豊富な経験があるにもかかわらず、その応募者はそのポジションに選ばれなかった。 詳しい解説 空欄の直後に「having extensive experience」という動名詞句があります。動名詞句を目的語にとりながら「〜にもかかわらず」という逆接の意味を持つ前置詞は despite です。Whereas は「〜である一方」という対比の接続詞で、節（S + V）を導きます。Because of も前置詞句ですが「〜のせいで」という理由を表すため、選ばれなかったという結果と矛盾します。Since は接続詞で理由または時を表します。文意は「豊富な経験があるにもかかわらず選ばれなかった」という逆接なので despite が最適です。 選択肢ごとの検討 ( A ) Since は「〜なので」という理由、または「〜して以来」という時を表す。since joining the firm のように動名詞を続ける形自体はあるが、本文で必要なのは「経験が豊富なのに」という逆接であり、理由にも時にもならず文意に合わない。 ( B ) Because of は「〜のために」という理由を表す前置詞句。後に動名詞が続くが、文意（経験があるのに不採用）に合わない。 ( C ) 正解。Despite + 動名詞で「〜にもかかわらず」という譲歩を表す。経験豊富なのに選ばれなかったという逆接に適切。 ( D ) Whereas は「〜である一方」という対比の接続詞で、後に節（S + V）が必要。動名詞句の前には使えない。 覚え方のコツ 「〜にもかかわらず」を表す表現を整理しましょう。前置詞（名詞句・動名詞句が続く）: despite / in spite of。接続詞（節が続く）: although / even though / though。後続の形で使い分けます。 例文 Despite the tight deadline, the team delivered a high-quality report. 厳しい締切にもかかわらず、チームは高品質な報告書を仕上げました。 In spite of rising costs, the company maintained its profit margin. コスト上昇にもかかわらず、会社は利益率を維持しました。 Although the negotiations were difficult, both parties reached an agreement. 交渉は困難でしたが、双方は合意に達しました。",
+      "tags": [
+        "文法",
+        "不定詞・動名詞",
+        "人事"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 313,
+      "number": 313
+    },
+    {
+      "id": "grammar-7-014",
+      "set_id": "grammar-7",
+      "set_number": 14,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-7-014",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/7",
+      "question": "The company ______ a new branch in London since January.",
+      "choices": [
+        "is operating",
+        "operated",
+        "operates",
+        "has been operating"
+      ],
+      "answer": 4,
+      "explanation": "正解 D 「since + 過去の時点」は現在完了（進行）形と共に使う。動作の継続なので現在完了進行形が最適。会社は1月からロンドンで新しい支店を運営している。 詳しい解説 「since January（1月から）」という起点を示す表現があります。since は継続を表す現在完了（進行）形と組み合わせて使います。さらに operate は動作動詞（進行形にできる動詞）であり、1月からずっと継続している動作なので現在完了進行形 has been operating が最適です。operates は単純現在形で since との相性がありません。operated は過去形なので継続の意味が出ません。is operating は現在進行形で現在の動作は表せますが since と組み合わせた継続の意味は不完全です。 選択肢ごとの検討 ( A ) is operating は現在進行形。since January という始点を示す表現があるので現在完了進行形が適切。 ( B ) operated は過去形。since January と共に使う場合は現在完了形が必要。 ( C ) operates は現在形。since January の継続を表す表現と組み合わせるには不自然。 ( D ) 正解。since + 過去時点は現在完了進行形（has been operating）と共に使い、過去から現在まで継続している動作を表す。 覚え方のコツ since（〜以来）や for（〜の間）を見たら、まず現在完了形（または現在完了進行形）を疑いましょう。動作動詞 + 継続の文脈では現在完了進行形（has/have been -ing）が自然です。 例文 The company has been expanding its operations in Asia since 2020. 同社は2020年からアジアでの事業を拡大し続けています。 Our team has been working on the software update for three months. チームは3か月間、ソフトウェアのアップデートに取り組んでいます。 She has been managing the client accounts since she joined the firm. 彼女は入社以来、顧客アカウントの管理を担当しています。",
+      "tags": [
+        "文法",
+        "時制"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 314,
+      "number": 314
+    },
+    {
+      "id": "grammar-7-015",
+      "set_id": "grammar-7",
+      "set_number": 15,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-7-015",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/7",
+      "question": "It is essential that all safety protocols ______ followed during the inspection.",
+      "choices": [
+        "are",
+        "will be",
+        "be",
+        "being"
+      ],
+      "answer": 3,
+      "explanation": "正解 C 「It is essential that S + 原形動詞」（仮定法現在）。検査中にすべての安全プロトコルが守られることが不可欠である。 詳しい解説 「It is essential that S + ______」の構文は「仮定法現在（= should + 原形の省略）」と呼ばれるパターンです。essential / important / necessary / vital / imperative などの形容詞に続く that 節では、動詞は「原形（仮定法現在）」または「should + 原形」を使います。本問では受動態が必要なので「be + 過去分詞」の be が正解です。are（直説法現在）や will be（未来形）、being（現在分詞）はいずれも仮定法現在の用法に合いません。 選択肢ごとの検討 ( A ) 直説法の現在形 are。仮定法現在の構文では原形 be を使うため不正解です。 ( B ) will be は未来形。that 節内に will を使う仮定法現在の用法はありません。 ( C ) 正解。仮定法現在で動詞は原形を使います。受動態なので be followed が正しい形です。 ( D ) being は現在分詞。節の動詞として単独では使えません。 覚え方のコツ It is + 重要性を表す形容詞（essential / crucial / necessary / vital）+ that節 のパターンでは、that節の動詞は「原形（仮定法現在）」または「should + 原形」。受動態なら be + p.p. の形になります。 例文 It is necessary that every team member be informed of the policy changes. すべてのチームメンバーが方針変更について知らされることが必要です。 It is vital that the data be backed up before the system upgrade. システムアップグレード前にデータがバックアップされることが重要です。 It is important that the terms be reviewed by both parties before signing. 署名前に双方が条件を確認することが重要です。",
+      "tags": [
+        "文法",
+        "仮定法・条件節"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 315,
+      "number": 315
+    },
+    {
+      "id": "grammar-7-016",
+      "set_id": "grammar-7",
+      "set_number": 16,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-7-016",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/7",
+      "question": "The supervisor asked the employees ______ they had completed the assigned tasks.",
+      "choices": [
+        "which",
+        "that",
+        "whether",
+        "what"
+      ],
+      "answer": 3,
+      "explanation": "正解 C yes/noで答えられる間接疑問にはwhetherを使う。上司は従業員に割り当てられたタスクを完了したかどうか尋ねた。 詳しい解説 「asked the employees ______ they had completed」という間接疑問の構造を確認します。この文は「従業員がタスクを完了したかどうか尋ねた」という意味であり、yes/no で答えられる疑問の内容を間接的に表しています。このような yes/no 疑問の間接疑問には whether（〜かどうか）を使います。that は事実・内容を伝える接続詞で意味が異なります。what は「何を」という疑問詞で内容疑問を導きます。which は「どちらを」という選択疑問に使います。 選択肢ごとの検討 ( A ) which は「どれ/どちら」という選択肢がある疑問に使います。本文の状況には合いません。 ( B ) that 節は「〜ということ」を表す名詞節。「彼らがタスクを完了したということを尋ねた」となり意味が不自然です。 ( C ) 正解。whether は「〜かどうか」という yes/no 疑問の間接疑問を導きます。 ( D ) what は「何を」という疑問詞で、後ろの節に空所（ここでは目的語の欠け）があって初めて使えます。本文は completed の目的語が the assigned tasks で埋まっているため what が入る余地がなく、文として成立しません。 覚え方のコツ 間接疑問は「whether（yes/no の疑問）」か「疑問詞（who / what / when / where / why / how）」で始まります。間接疑問内の語順は「疑問詞 + S + V」の平叙文語順になることも確認しましょう。 例文 The manager asked whether the invoice had been sent to the client. マネージャーは請求書が顧客に送られたかどうか確認しました。 Please let us know whether you will attend the conference next month. 来月の会議に参加されるかどうかお知らせください。 The HR team inquired whether the applicant had prior industry experience. 人事チームは応募者に業界での経験があるかどうか確認しました。",
+      "tags": [
+        "文法",
+        "人事"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 316,
+      "number": 316
+    },
+    {
+      "id": "grammar-7-017",
+      "set_id": "grammar-7",
+      "set_number": 17,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-7-017",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/7",
+      "question": "The number of complaints ______ decreased significantly since the new policy was implemented.",
+      "choices": [
+        "are",
+        "has",
+        "have",
+        "were"
+      ],
+      "answer": 2,
+      "explanation": "正解 B 「The number of + 複数名詞」は単数扱い。新しい方針が実施されて以来、苦情の数は大幅に減少している。 詳しい解説 「The number of complaints」が主語です。「The number of + 複数名詞」は「〜の数」という意味の単数扱いの表現であり、動詞は単数形にします。したがって has（現在完了単数）が正解です。have は複数扱いの助動詞で、「A number of + 複数名詞（= 多くの〜）」の場合に使います。are / were は be 動詞で、この文では現在完了の助動詞が必要なため不適切です。「The number of 〜」vs「A number of 〜」の区別は TOEIC 頻出の主語-動詞の一致問題です。 選択肢ごとの検討 ( A ) are は現在形の be 動詞。現在完了形を作る助動詞ではありません。 ( B ) 正解。The number of complaints は単数扱いのため has が正しい助動詞です。 ( C ) have は複数の主語に使う助動詞。A number of complaints（多くの苦情）なら have が正解ですが、The number of complaints（苦情の数）は単数です。 ( D ) were は過去形の be 動詞。文脈は現在完了を要求しており不適切です。 覚え方のコツ 「The number of + 複数名詞」→ 単数扱い（has / is / was）。「A number of + 複数名詞」→ 複数扱い（have / are / were）。この対比は TOEIC で繰り返し出題される超頻出ポイントです。 例文 The number of online orders has increased dramatically this year. オンライン注文の数は今年劇的に増加しています。 A number of employees have expressed interest in the remote work policy. 多くの従業員がリモートワーク方針に関心を示しています。 The number of applicants for the position was higher than expected. そのポジションへの応募者数は予想以上でした。",
+      "tags": [
+        "文法"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 317,
+      "number": 317
+    },
+    {
+      "id": "grammar-7-018",
+      "set_id": "grammar-7",
+      "set_number": 18,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-7-018",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/7",
+      "question": "The report should be ______ to the regional office no later than Friday.",
+      "choices": [
+        "sending",
+        "sends",
+        "send",
+        "sent"
+      ],
+      "answer": 4,
+      "explanation": "正解 D 「should be + 過去分詞」で受動態。報告書は遅くとも金曜日までに地域事務所に送付されるべきだ。 詳しい解説 「should be ______」の空欄には、受動態を完成させる過去分詞が入ります。主語は The report で「報告書は（担当者によって）送られるべきだ」という受動の意味になるため、send の過去分詞 sent が正解です。send（原形）や sends（三人称単数現在形）は should be のあとに続けることができません。sending については、should be sending（助動詞 + be + -ing）という進行形自体は正しい形です。ただし、その場合は「報告書が（何かを）送っている」という能動の意味になります。送られる側である報告書を主語とする本文には、この能動の意味は合いません。 選択肢ごとの検討 ( A ) sending は現在分詞。should be sending という進行形自体は正しい形だが、「報告書が送っている」という能動の意味になり、送られる側である報告書を主語とする本文には合わない。ここは受動の should be sent が必要。 ( B ) sends は三人称単数現在形の能動態。should be の後には使えない。 ( C ) send は原形。should be の後には過去分詞が必要。 ( D ) 正解。should be + 過去分詞で受動態の助動詞文。報告書は「送られるべきだ」という受動の意味。 覚え方のコツ 助動詞 + be + 過去分詞で受動態が完成します。should be sent / must be submitted / will be reviewed など、助動詞の受動態パターンは TOEIC 頻出形式です。 例文 All expense reports should be submitted to the finance team by the fifth of each month. 経費報告書は毎月5日までに経理チームに提出されるべきです。 The revised schedule must be approved by the project director before distribution. 修正されたスケジュールは配布前にプロジェクトディレクターの承認を得なければなりません。 Customer inquiries should be responded to within 24 hours. 顧客からの問い合わせには24時間以内に対応すべきです。",
+      "tags": [
+        "文法",
+        "受動態",
+        "分詞"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 318,
+      "number": 318
+    },
+    {
+      "id": "grammar-7-019",
+      "set_id": "grammar-7",
+      "set_number": 19,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-7-019",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/7",
+      "question": "The CEO emphasized the importance of ______ customer feedback seriously.",
+      "choices": [
+        "to take",
+        "taking",
+        "taken",
+        "take"
+      ],
+      "answer": 2,
+      "explanation": "正解 B 前置詞ofの後には動名詞が来る。CEOは顧客フィードバックを真剣に受け止めることの重要性を強調した。 詳しい解説 「the importance of ______」の空欄は前置詞 of の直後にあります。前置詞の目的語になれるのは名詞か動名詞（-ing 形）です。take（原形）は前置詞の目的語になれません。taking（動名詞）が正解で、「顧客の意見を真剣に受け止めること」という行為を名詞のかたちで表します。taken は過去分詞で、単独では前置詞の目的語になれません（受け身の意味を出したいなら the importance of customer feedback being taken seriously のように動名詞 being を使います）。to take は to 不定詞で、これも前置詞 of の目的語にはなれません。 選択肢ごとの検討 ( A ) 動詞原形。前置詞の後に原形動詞は置けません。 ( B ) 正解。動名詞 taking が前置詞 of の目的語になり「〜を真剣に受け止めることの重要性」を表します。 ( C ) 過去分詞。受動の意味になり文脈に合いません。 ( D ) to 不定詞。前置詞 of の後には名詞か動名詞が来るので、to 不定詞は置けません。 覚え方のコツ 前置詞の後は名詞か動名詞（-ing）です。空欄前が of / in / for / about / on / without などの前置詞なら、選択肢から -ing 形を選ぶのが基本戦略です。 例文 The consultant stressed the importance of maintaining accurate financial records. コンサルタントは正確な財務記録を維持することの重要性を強調しました。 The team discussed the benefits of adopting a flexible work schedule. チームはフレキシブルな勤務スケジュールを採用することの利点について話し合いました。 Management is interested in implementing a new performance evaluation system. 経営陣は新しい業績評価システムの導入に関心を持っています。",
+      "tags": [
+        "文法",
+        "前置詞",
+        "不定詞・動名詞"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 319,
+      "number": 319
+    },
+    {
+      "id": "grammar-7-020",
+      "set_id": "grammar-7",
+      "set_number": 20,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-7-020",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/7",
+      "question": "Were the budget to be approved, the project ______ immediately.",
+      "choices": [
+        "will start",
+        "has started",
+        "would start",
+        "started"
+      ],
+      "answer": 3,
+      "explanation": "正解 C 倒置の仮定法過去。「Were S to不定詞」= 「If S were to不定詞」。予算が承認されれば、プロジェクトはすぐに開始されるだろう。 詳しい解説 「Were the budget to be approved」は「If the budget were to be approved」の倒置形で、仮定法過去を表します。If を省略して were を文頭に出した倒置構文です。仮定法過去の主節は「would + 動詞原形」になります。したがって would start が正解です。will start は直説法未来で仮定法と呼応しません。started は過去形で主節の動詞として単独では仮定法の帰結を表せません。has started は現在完了で時制が合いません。 選択肢ごとの検討 ( A ) will start は単純未来。倒置仮定法過去（Were S to不定詞）の主節には would + 原形が必要。 ( B ) has started は現在完了形。仮定法の帰結節には使えない。 ( C ) 正解。Were S to 不定詞（仮定法過去の倒置）の帰結節は would + 原形動詞。 ( D ) started は過去形単独。仮定法の帰結節としては would start が必要。 覚え方のコツ 仮定法倒置のパターン: Were S to do / Had S p.p. / Should S do。これらが文頭に来たら If の省略と気づき、主節の動詞形（would / would have p.p.）で応答します。 例文 Were the proposal accepted, the team would begin implementation immediately. 提案が受け入れられれば、チームはすぐに実施に移るでしょう。 Had the merger been finalized earlier, we would have entered the market by now. 合併が早期に完了していれば、今頃は市場参入していたでしょう。 Should any issues arise, please contact the support team directly. 問題が発生した場合は、サポートチームに直接ご連絡ください。",
+      "tags": [
+        "文法",
+        "不定詞・動名詞",
+        "仮定法・条件節",
+        "財務・会計"
+      ],
+      "difficulty": 3,
+      "difficulty_label": "応用",
+      "global_number": 320,
+      "number": 320
+    },
+    {
+      "id": "grammar-7-021",
+      "set_id": "grammar-7",
+      "set_number": 21,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-7-021",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/7",
+      "question": "The receptionist asked the visitor to take a seat and wait ______ his name was called.",
+      "choices": [
+        "while",
+        "during",
+        "since",
+        "until"
+      ],
+      "answer": 4,
+      "explanation": "正解 D 「until + 節」で「〜するまで」。受付は訪問者に座って名前が呼ばれるまで待つよう頼んだ。 詳しい解説 「wait ______ his name was called」という構造で、「名前が呼ばれるまで待つ」という意味が自然です。until は「〜するまで（ずっと）」という継続を表す接続詞で、後ろに節を続けられます。since は「〜以来／〜なので」で、「名前が呼ばれて以来待つ」では文意が通りません。while は「〜している間」という同時進行を表す接続詞で、Please wait while I check. のように wait と結び付くこと自体はありますが、ここでは「名前が呼ばれている間だけ待つ」となり文意が通りません。during は前置詞なので後ろに節（S + V）を置けません。until が「名前が呼ばれる時点まで待機する」という意味をいちばん自然に伝えます。 選択肢ごとの検討 ( A ) while は「〜している間（同時進行）」。「名前が呼ばれている間待つ」は意味として自然ではありません。 ( B ) during は前置詞。後ろに節（S + V）を続けることはできません。 ( C ) since は「〜以来」または理由の「〜なので」。「名前が呼ばれて以来待つ」は文意が成立しません。 ( D ) 正解。until + 節で「〜するまで（ずっと）」という継続を表します。 覚え方のコツ 時を表す接続詞の使い分けを整理しましょう。until「〜するまで」/ while「〜している間」/ when「〜するとき」/ as soon as「〜するとすぐに」/ once「いったん〜すると」。意味と後続する節の動詞の形で判断します。 例文 Please wait at the reception desk until you are called for your appointment. 予約の呼び出しがあるまで受付でお待ちください。 The system will remain in maintenance mode until the update is complete. アップデートが完了するまで、システムはメンテナンスモードのままです。 Staff should keep all documents confidential until the announcement is made. アナウンスが行われるまで、スタッフは全ての書類を秘密に保つべきです。",
+      "tags": [
+        "文法"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 321,
+      "number": 321
+    },
+    {
+      "id": "grammar-7-022",
+      "set_id": "grammar-7",
+      "set_number": 22,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-7-022",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/7",
+      "question": "A number of employees ______ expressed interest in the wellness program.",
+      "choices": [
+        "has",
+        "was",
+        "have",
+        "is"
+      ],
+      "answer": 3,
+      "explanation": "正解 C 「A number of + 複数名詞」は複数扱い（多くの〜）。多くの従業員がウェルネスプログラムに関心を示している。 詳しい解説 「A number of employees」が主語です。「A number of + 複数名詞」は「多くの〜」という意味で、複数扱いとなり動詞も複数形にします。have が正解です。has は単数形の助動詞で「The number of + 複数名詞（〜の数）」の場合に使います。is と was は be 動詞で、この文では現在完了の助動詞が必要であり不適切です。「A number of」と「The number of」の主語-動詞の一致は TOEIC の最頻出ポイントのひとつです。 選択肢ごとの検討 ( A ) has は単数の助動詞。A number of employees（多くの従業員）は複数扱いのため不正解です。 ( B ) was は過去形の be 動詞。文脈は現在完了を要求しており不適切です。 ( C ) 正解。A number of employees は複数扱い。have が正しい助動詞です。 ( D ) is は現在形の be 動詞。現在完了の助動詞としては使えません。 覚え方のコツ 「The number of + 名詞」→ 単数（数を表す）、「A number of + 名詞」→ 複数（多くの〜）。冠詞が The か A かで動詞の数が変わります。TOEIC で繰り返し問われる識別ポイントです。 例文 A number of clients have requested an extension of the payment deadline. 多くのクライアントが支払期限の延長を要望しています。 The number of transactions processed per day has doubled this quarter. 1日に処理されるトランザクション数は今四半期で2倍になりました。 A number of volunteers have signed up for the community event. 多くのボランティアがコミュニティイベントに申し込みました。",
+      "tags": [
+        "文法",
+        "人事"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 322,
+      "number": 322
+    },
+    {
+      "id": "grammar-7-023",
+      "set_id": "grammar-7",
+      "set_number": 23,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-7-023",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/7",
+      "question": "The new office equipment will be installed ______ the renovation is complete.",
+      "choices": [
+        "until",
+        "while",
+        "during",
+        "once"
+      ],
+      "answer": 4,
+      "explanation": "正解 D 「once + 節」で「いったん〜すると」。改装が完了したら、新しいオフィス機器が設置される。 詳しい解説 「______ the renovation is complete, the new office equipment will be installed」という構文を確認します。前半の節は条件・時を表し、後半の主節は未来形です。意味は「改装が完了したら、機器が設置される」であり、once（いったん〜すると/〜したらすぐに）が最適です。during は前置詞で節を続けられません。while は「〜している間（同時進行）」で、「設置」と「改装完了」が同時進行する意味になり不自然です。until は「〜するまで」であり、方向性が逆になります。 選択肢ごとの検討 ( A ) until は「〜するまで（ずっと）」という継続。will be installed until the renovation is complete とすると、「改装が完了する時点まで設置作業を続ける」という意味になります。これは一度きりの設置という内容に合いません。「完了して初めて設置する」と言いたい場合は not until が必要です。 ( B ) while は同時進行を表します。「改装中に設置する」という意味になり、文脈に合いません。 ( C ) 前置詞。during の後には名詞句が来ます。節（S + V）を続けることはできません。 ( D ) 正解。once は「いったん〜したら」という完了後の動作を自然に表す接続詞です。 覚え方のコツ 「once + 節」は「いったん〜したら（その後に）」という完了・移行のニュアンスです。as soon as（〜するとすぐに）とほぼ同義ですが、once はやや段階的な移行に使われます。 例文 Once the training is complete, participants will receive a certification. 研修が終了したら、参加者に修了証書が授与されます。 Once the new branch opens, we will be able to serve customers in the region. 新支店がオープンしたら、その地域の顧客にサービスを提供できるようになります。 The product will be shipped once the payment has been confirmed. 支払いが確認され次第、商品を発送します。",
+      "tags": [
+        "文法"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 323,
+      "number": 323
+    },
+    {
+      "id": "grammar-7-024",
+      "set_id": "grammar-7",
+      "set_number": 24,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-7-024",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/7",
+      "question": "The company prides ______ on providing excellent customer service.",
+      "choices": [
+        "itself",
+        "themselves",
+        "its",
+        "it"
+      ],
+      "answer": 1,
+      "explanation": "正解 A 「pride oneself on」で「〜を誇りに思う」。主語がcompany（単数）なのでitselfが正解。会社は優れたカスタマーサービスを提供することに誇りを持っている。 詳しい解説 「pride oneself on」は「〜を誇りに思う」という慣用句です。主語が the company（単数・無生物）なので、再帰代名詞は itself になります。it は目的格の代名詞で再帰代名詞ではないため、pride の目的語としては慣用句を成立させません。its は所有格で目的語になりません。themselves は複数の再帰代名詞であり、単数主語 the company には合いません。 選択肢ごとの検討 ( A ) 正解。company（単数・無生物）に対応する再帰代名詞は itself です。 ( B ) themselves は複数の再帰代名詞。単数主語 the company とは一致しません。 ( C ) its は所有格。目的語位置に置く再帰代名詞の役割を果たしません。 ( D ) it は人称代名詞の目的格。pride oneself on の oneself に当たる再帰代名詞の機能を持ちません。 覚え方のコツ 再帰代名詞は主語と同じ対象を指します。主語が単数・無生物（the company / the organization）なら itself、複数なら themselves を使います。pride oneself on / devote oneself to など慣用句での出題が多いです。 例文 The organization prides itself on delivering innovative solutions to clients. その組織は顧客に革新的なソリューションを提供することに誇りを持っています。 The firm differentiates itself through its commitment to sustainability. その会社は持続可能性への取り組みによって他社との差別化を図っています。 Our hotel prides itself on providing personalized service to every guest. 当ホテルはすべてのゲストにパーソナライズされたサービスを提供することに誇りを持っています。",
+      "tags": [
+        "文法"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 324,
+      "number": 324
+    },
+    {
+      "id": "grammar-7-025",
+      "set_id": "grammar-7",
+      "set_number": 25,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-7-025",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/7",
+      "question": "Only after the contract is signed ______ begin the construction work.",
+      "choices": [
+        "we will",
+        "we can",
+        "we could",
+        "can we"
+      ],
+      "answer": 4,
+      "explanation": "正解 D 「Only after ...」が文頭に来ると主節は倒置になる。契約が署名された後に初めて、建設作業を開始できる。 詳しい解説 「Only after the contract is signed」は「〜して初めて」という制限を表す副詞節で、これが文頭に出ると主節は倒置になります。通常の語順「we can begin」が「can we begin」となり、助動詞 can が主語 we の前に出ます。Never / Seldom / Rarely / Not until / Only + 副詞句・副詞節 が文頭に来たときの倒置は TOEIC の頻出パターンです（ただし Only members can enter. のように Only が主語を修飾しているだけの場合は倒置しません）。we can / we will / we could はいずれも平叙文の語順のままなので不正解です。 選択肢ごとの検討 ( A ) we will は平叙文語順。倒置なしで Only after 節に続けることはできません。 ( B ) we can は平叙文語順。Only after が文頭に来る場合は倒置が必要です。 ( C ) we could は仮定法の語順ですが、倒置もされていません。現実の条件を述べる本文では could も不自然です。 ( D ) 正解。倒置により助動詞 can が主語 we の前に出た can we begin が正しい形です。 覚え方のコツ 否定・制限を表す副詞句・副詞節が文頭に出ると、主節は「助動詞 + 主語 + 動詞」の倒置形になります: Never / Seldom / Rarely / Little / Not until / Only after など。動詞の形は助動詞に合わせます（can we begin / did the team proceed / had the team exceeded）。なお Only が主語を修飾しているだけの場合（Only Tom knows the answer.）は倒置しません。 例文 Only after the inspection was completed did the team proceed with the repairs. 検査が完了して初めて、チームは修理を進めました。 Never before had the sales team exceeded their annual target by such a wide margin. 営業チームがこれほど大幅に年間目標を超えたことはかつてありませんでした。 Not until the final approval is received can production begin. 最終承認が下りて初めて、生産を開始できます。",
+      "tags": [
+        "文法",
+        "法務・契約"
+      ],
+      "difficulty": 3,
+      "difficulty_label": "応用",
+      "global_number": 325,
+      "number": 325
+    },
+    {
+      "id": "grammar-8-001",
+      "set_id": "grammar-8",
+      "set_number": 1,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-8-001",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/8",
+      "question": "Customers ______ are not satisfied with their purchase may return it within 30 days.",
+      "choices": [
+        "whom",
+        "whose",
+        "which",
+        "who"
+      ],
+      "answer": 4,
+      "explanation": "正解 D 先行詞がCustomers（人）で、関係詞節の中で主語の役割をするのでwhoが正解。購入に満足していない顧客は30日以内に返品できる。 詳しい解説 「Customers ______ are not satisfied with their purchase」の空欄は、先行詞 Customers（人・複数）を修飾する関係代名詞節を導く位置にあります。関係詞節内で「are not satisfied」という述語があり、空欄の関係代名詞が節内の主語の役割を担っています。先行詞が人で主格の関係代名詞は who です。whom は目的格（〜を/に）、whose は所有格（〜の）、which は物・事柄を先行詞にとるため、いずれも不適切です。 選択肢ごとの検討 ( A ) whom は目的格。節内にすでに主語があり、関係代名詞が目的語の役割をとる場合に使います。本文では主語が必要です。 ( B ) whose は所有格。後ろに「名詞 + 動詞」が続く構造のときに使います。 ( C ) which は物・事柄を先行詞にとります。人を表す Customers には使えません。 ( D ) 正解。who は人を先行詞にとる主格の関係代名詞。節内で主語として機能します。 覚え方のコツ 関係代名詞の選択 ポイント: 先行詞が人か物か、節内での役割（主格/目的格/所有格）。人+主格 → who、人+目的格 → whom、人+所有格 → whose、物+主格/目的格 → which。 例文 Employees who meet the performance criteria will be eligible for a bonus. 業績基準を満たした従業員はボーナスの対象となります。 Customers who experience any difficulty can contact our support center. 不便を感じた顧客はサポートセンターにご連絡ください。 All attendees who register before the deadline will receive a discount. 締切前に登録した参加者全員が割引を受けられます。",
+      "tags": [
+        "文法",
+        "関係詞"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 326,
+      "number": 326
+    },
+    {
+      "id": "grammar-8-002",
+      "set_id": "grammar-8",
+      "set_number": 2,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-8-002",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/8",
+      "question": "The annual sales target has ______ been met ahead of schedule this year.",
+      "choices": [
+        "already",
+        "ever",
+        "yet",
+        "still"
+      ],
+      "answer": 1,
+      "explanation": "正解 A alreadyは「すでに」の意味で肯定文の完了形と使う。今年は年間販売目標がすでに前倒しで達成されている。 詳しい解説 「has ______ been met ahead of schedule」という現在完了の肯定文に入る副詞を選びます。already は「すでに・もう」という意味で、現在完了の肯定文と自然に呼応し「すでに達成されている」という完了のニュアンスを強めます。yet は「まだ」で否定文や疑問文で使います。still は「まだ〜している」という継続を表し、この文脈では意味が異なります。ever は「今まで（に）か」という経験の疑問文や否定文で使います。 選択肢ごとの検討 ( A ) 正解。already は肯定の現在完了と組み合わせて「すでに〜した」という完了を強調します。 ( B ) ever は「今までに」という経験。疑問・否定文や最上級の節内で使います。肯定文のこの位置では不自然です。 ( C ) yet は否定文では「まだ〜ない」、疑問文では「もう〜したか」を表します。肯定の完了文の助動詞直後には通常置きません。 ( D ) still は「まだ（継続している）」。「まだ達成されている」は文意として不自然です。 覚え方のコツ already（肯定・完了）/ yet（否定・疑問）/ still（継続）/ ever（経験・疑問否定）の使い分けを整理しましょう。肯定の現在完了 + 「すでに」= already が鉄板パターンです。 例文 The team has already submitted the final version of the report. チームはすでに報告書の最終版を提出しました。 The new branch office has already opened ahead of the scheduled date. 新しい支店は予定日より前にすでにオープンしました。 We have already received confirmation from all the participating companies. 参加企業すべてから確認を受け取りました。",
+      "tags": [
+        "文法"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 327,
+      "number": 327
+    },
+    {
+      "id": "grammar-8-003",
+      "set_id": "grammar-8",
+      "set_number": 3,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-8-003",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/8",
+      "question": "The director insisted ______ being present at every stage of the production.",
+      "choices": [
+        "on",
+        "in",
+        "at",
+        "for"
+      ],
+      "answer": 1,
+      "explanation": "正解 A 「insist on + 動名詞」で「〜することを主張する」。ディレクターは生産のすべての段階に立ち会うことを主張した。 詳しい解説 「insist ______ being present」という構造で、insist と動名詞をつなぐ前置詞を選びます。insist on は「〜することを主張する/強く求める」という意味のコロケーションで、on の後に動名詞（-ing 形）が続きます。at / in / for はいずれも insist とコロケーションを形成しません。「insist on doing」は TOEIC でよく出る動詞＋前置詞の組み合わせです。 選択肢ごとの検討 ( A ) 正解。insist on + 動名詞で「〜することを主張する」という固定表現。 ( B ) insist in という表現は存在しない。前置詞は on を使う。 ( C ) insist at という表現は存在しない。前置詞は on を使う。 ( D ) insist for という表現は存在しない。前置詞は on を使う。 覚え方のコツ 動詞＋前置詞の組み合わせ（コロケーション）はセットで覚えましょう。insist on / rely on / focus on / work on / agree on など、on を使うものが多数あります。 例文 The quality control manager insisted on reviewing every batch before shipping. 品質管理マネージャーは出荷前に全バッチを確認することを主張しました。 The client insisted on receiving a detailed breakdown of all costs. 顧客は全費用の詳細な内訳を受け取ることを求めました。 The founder insisted on maintaining the company's original mission statement. 創業者は会社の本来のミッションステートメントを維持することを主張しました。",
+      "tags": [
+        "文法",
+        "不定詞・動名詞"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 328,
+      "number": 328
+    },
+    {
+      "id": "grammar-8-004",
+      "set_id": "grammar-8",
+      "set_number": 4,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-8-004",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/8",
+      "question": "The updated guidelines, along with the revised forms, ______ available on the company website.",
+      "choices": [
+        "is",
+        "was",
+        "has been",
+        "are"
+      ],
+      "answer": 4,
+      "explanation": "正解 D 「A, along with B」の場合、動詞はAに一致する。guidelines（複数）に合わせてareが正解。更新されたガイドラインは改訂されたフォームとともに会社のウェブサイトで入手可能だ。 詳しい解説 「The updated guidelines, along with the revised forms, ______ available」という文で、主語は The updated guidelines（複数名詞）です。along with the revised forms は挿入句であり、主語の数を変えません。guidelines が複数なので動詞は複数形にします。are が正解です。is / has been は単数形、was は過去形であり、複数主語の現在形には合いません。「A, along with B」「A, together with B」「A, as well as B」の場合、動詞は A に合わせます。 選択肢ごとの検討 ( A ) is は単数形。主語 guidelines は複数なので不正解です。 ( B ) was は単数の過去形。文脈は現在形を要求しており不適切です。 ( C ) has been は単数の現在完了。複数主語には合いません。 ( D ) 正解。guidelines（複数）に合わせて are が正しい動詞形です。 覚え方のコツ 「A, along with B」「A, as well as B」「A, together with B」はいずれも A が主語。コンマで挟まれた部分（along with B）は主語の一部ではありません。主語 A の数だけを見て動詞を決めます。 例文 The manager, along with her team, is responsible for the project outcomes. マネージャーはチームとともに、プロジェクトの成果に責任を持ちます。 The report, as well as the supporting documents, needs to be submitted by noon. 報告書は補足資料とともに、正午までに提出される必要があります。 The CEO, together with the board members, was present at the press conference. CEOは取締役会メンバーとともに、記者会見に出席しました。",
+      "tags": [
+        "文法"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 329,
+      "number": 329
+    },
+    {
+      "id": "grammar-8-005",
+      "set_id": "grammar-8",
+      "set_number": 5,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-8-005",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/8",
+      "question": "Seldom ______ the opportunity to work on such an innovative project.",
+      "choices": [
+        "do employees have",
+        "have employees",
+        "employees do have",
+        "employees have"
+      ],
+      "answer": 1,
+      "explanation": "正解 A 否定の副詞Seldomが文頭に来ると倒置が起きる。「do + 主語 + 動詞原形」の語順。従業員がこれほど革新的なプロジェクトに取り組む機会はめったにない。 詳しい解説 「Seldom」という否定の副詞が文頭に置かれると、主節は倒置になります。通常の語順「employees have the opportunity」が倒置により「do employees have」という形に変わります。助動詞 do が主語 employees の前に出て、動詞 have は原形のまま続きます。「employees have」は平叙文の語順であり、倒置が発生していないため不正解です。「have employees」は完了形の倒置（Had employees done…）とは異なり、現在の文脈では不自然です。 選択肢ごとの検討 ( A ) 正解。do employees have と助動詞が主語の前に出た倒置形が正しい語順です。 ( B ) have employees は現在完了の疑問文のような語順。現在形の倒置では do を使います。 ( C ) employees do have は強調構文の語順ですが、倒置（助動詞前置）にはなっていません。 ( D ) employees have は平叙文語順。否定副詞 Seldom が文頭に来たときは倒置が必要です。 覚え方のコツ Seldom / Never / Rarely / Hardly / Scarcely / Not until が文頭 → 助動詞（do / does / did / will / can / has 等）が主語の前に出る倒置。否定副詞倒置のパターンをセットで覚えましょう。 例文 Never has the department received such positive feedback from clients. これほど肯定的なフィードバックを顧客からもらったことはかつてありませんでした。 Rarely do employees have the chance to work directly with senior leadership. 従業員が上級幹部と直接仕事をする機会はめったにありません。 Hardly had the meeting begun when the fire alarm went off. 会議が始まってすぐに火災報知器が鳴った。",
+      "tags": [
+        "文法",
+        "品詞・語形",
+        "人事"
+      ],
+      "difficulty": 3,
+      "difficulty_label": "応用",
+      "global_number": 330,
+      "number": 330
+    },
+    {
+      "id": "grammar-8-006",
+      "set_id": "grammar-8",
+      "set_number": 6,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-8-006",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/8",
+      "question": "The supervisor reminded the staff ______ lock the office before leaving.",
+      "choices": [
+        "of",
+        "for",
+        "about",
+        "to"
+      ],
+      "answer": 4,
+      "explanation": "正解 D 「remind + 人 + to不定詞」の形。上司はスタッフに退出前にオフィスを施錠するよう念を押した。 詳しい解説 「reminded the staff ______ lock the office」という構造で、remind の語法を確認します。remind は「remind + 人 + to do」という構文で「人に〜することを念押しする/思い出させる」という意味を表します。したがって to が正解です。for / of / about は remind と異なる構文を作ります。なお「remind + 人 + of + 名詞」（〜のことを思い出させる）という構文もありますが、空欄の後ろに動詞 lock があることから to 不定詞の構文が適切です。 選択肢ごとの検討 ( A ) of は「remind + 人 + of + 名詞/動名詞」の形で使いますが、後ろに動詞 lock（原形）が続く場合は to が必要です。 ( B ) for は remind とこの語法のコロケーションを形成しません。 ( C ) about は「remind + 人 + about + 名詞」の形で使いますが、動詞の原形とは組み合わさりません。 ( D ) 正解。remind + 人 + to do で「〜するよう念を押す/思い出させる」を表します。 覚え方のコツ 動詞の語法パターンを整理しましょう。remind / ask / tell / advise / encourage / require + 人 + to do はすべて to 不定詞を伴います。動詞を覚えるときは後続の形もセットで覚えましょう。 例文 The manager reminded the team to submit their timesheets every Friday. マネージャーはチームに毎週金曜日にタイムシートを提出するよう念を押しました。 The secretary reminded all attendees to confirm their participation by email. 秘書は参加者全員にメールで参加確認をするよう念を押しました。 Please remind the delivery driver to bring the signed receipt back to the office. 配達ドライバーに署名済みの受領書を事務所に持ち帰るよう念を押してください。",
+      "tags": [
+        "文法",
+        "不定詞・動名詞"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 331,
+      "number": 331
+    },
+    {
+      "id": "grammar-8-007",
+      "set_id": "grammar-8",
+      "set_number": 7,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-8-007",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/8",
+      "question": "The annual report ______ by the accounting department every March.",
+      "choices": [
+        "prepares",
+        "preparing",
+        "is prepared",
+        "has prepared"
+      ],
+      "answer": 3,
+      "explanation": "正解 C 年次報告書は準備される側なので受動態。習慣的な動作なので現在形の受動態「is prepared」が正解。年次報告書は毎年3月に経理部によって作成される。 詳しい解説 「The annual report ______」という文で、annual report（年次報告書）は「作成される」側です。受動の関係であり、かつ「every March（毎年3月に）」という習慣・定期的動作を表す時間表現があるため、現在形の受動態 is prepared が正解です。prepares は能動形で「報告書が〜を準備する」という意味になり不自然です。preparing は現在分詞・動名詞で述語動詞の位置には使えません。has prepared は現在完了の能動形で、受動の文意と合いません。 選択肢ごとの検討 ( A ) prepares は能動態三人称単数現在形。年次報告書は「作成される」側なので受動態が必要。 ( B ) preparing は現在分詞。述語動詞には使えない。 ( C ) 正解。年次報告書は経理部が作成するものなので受動態 is prepared が適切。every March という習慣を表す副詞句にも合う。 ( D ) has prepared は能動態の現在完了形。報告書が自ら「作成した」ことになり不自然。 覚え方のコツ 受動態の形 be + 過去分詞を確認しましょう。習慣・定期的動作には現在形（is/are + p.p.）、進行中の動作には現在進行形（is/are being + p.p.）を使います。 例文 The quarterly performance review is conducted by the department heads. 四半期業績評価は部門責任者によって実施されます。 All invoices are processed by the accounting team within three business days. すべての請求書は3営業日以内に経理チームによって処理されます。 The employee handbook is updated every year to reflect policy changes. 従業員ハンドブックは方針変更を反映するために毎年更新されます。",
+      "tags": [
+        "文法",
+        "受動態"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 332,
+      "number": 332
+    },
+    {
+      "id": "grammar-8-008",
+      "set_id": "grammar-8",
+      "set_number": 8,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-8-008",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/8",
+      "question": "The newly hired employees will ______ an orientation session next Monday.",
+      "choices": [
+        "attends",
+        "attending",
+        "attended",
+        "attend"
+      ],
+      "answer": 4,
+      "explanation": "正解 D will の後には動詞の原形が来る。新しく雇用された従業員は来週月曜日にオリエンテーションに参加する。 詳しい解説 will は法助動詞であり、その直後には動詞の原形（base form）が必ず来ます。can / may / must / should / will といった法助動詞に共通する規則で、ここに例外はありません（助動詞なら何でも原形が続くわけではなく、have は過去分詞、be は -ing 形を取ります）。attending（現在分詞）、attended（過去分詞 / 過去形）、attends（三人称単数現在形）はいずれも法助動詞の後には使えません。TOEICでは「will / can / should / must + 動詞原形」のパターンが基礎として繰り返し問われます。文意は「新しく採用された従業員は来週月曜日のオリエンテーションに参加する予定だ」です。 選択肢ごとの検討 ( A ) attends は三人称単数現在形。助動詞の後に -s 付きの形は使えません。 ( B ) attending は現在分詞または動名詞。助動詞 will の直後には原形が必要なので不可です。 ( C ) attended は過去形または過去分詞。will の後ろには使えない形です。 ( D ) 正解。will の直後には動詞の原形が来る規則に従い、attend が適切です。 覚え方のコツ 助動詞（will / can / should / must / may）の直後は「必ず動詞原形」というルールは絶対です。選択肢に -ing / -ed / -s が並んでいたら迷わず原形を選びましょう。 例文 All new hires will attend a two-day onboarding program. 新入社員全員が2日間の研修プログラムに参加します。 The branch manager will present the quarterly results tomorrow. 支店長は明日、四半期決算を発表します。 Participants must submit their applications before the deadline. 参加者は締め切り前に申込書を提出しなければなりません。",
+      "tags": [
+        "文法",
+        "人事"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 333,
+      "number": 333
+    },
+    {
+      "id": "grammar-8-009",
+      "set_id": "grammar-8",
+      "set_number": 9,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-8-009",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/8",
+      "question": "Ms. Lopez has ______ managed large-scale projects throughout her career.",
+      "choices": [
+        "succeed",
+        "successfully",
+        "success",
+        "successful"
+      ],
+      "answer": 2,
+      "explanation": "正解 B 動詞managedを修飾するのは副詞successfully。ロペスさんはキャリアを通じて大規模プロジェクトをうまく管理してきた。 詳しい解説 副詞は動詞・形容詞・他の副詞を修飾し、名詞を修飾することはできません。本問では空欄が動詞 managed の直前にあり、「どのように管理してきたか」を説明する必要があるため副詞 successfully が正解です。success（名詞）や successful（形容詞）は動詞を修飾できず、succeed（動詞）は述語動詞が has managed として存在する中では余分な動詞になります。-ly 語尾は副詞の典型的なマーカーです。 選択肢ごとの検討 ( A ) succeed は動詞。has managed が既に述語動詞として機能しており、ここに動詞は入りません。 ( B ) 正解。副詞 successfully が動詞 managed を修飾し「うまく管理してきた」を表します。 ( C ) success は名詞。動詞 managed を修飾することはできません。 ( D ) successful は形容詞。名詞を修飾しますが、動詞の前に置いて動詞を修飾するのは副詞の役割です。 覚え方のコツ 空欄が動詞の直前・直後にある場合、品詞は副詞（-ly 語尾）が有力候補です。選択肢が success / successful / successfully / succeed のような語族セットなら、修飾対象が何かを確認してから選びましょう。 例文 The project team successfully completed the system migration ahead of schedule. プロジェクトチームは予定より早くシステム移行を完了した。 She has consistently exceeded her sales targets every quarter. 彼女は毎四半期、安定して売上目標を上回っている。 The new policy was effectively communicated to all departments. 新しい方針はすべての部門に効果的に伝達された。",
+      "tags": [
+        "文法",
+        "品詞・語形"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 334,
+      "number": 334
+    },
+    {
+      "id": "grammar-8-010",
+      "set_id": "grammar-8",
+      "set_number": 10,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-8-010",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/8",
+      "question": "The workshop will be beneficial for ______ wants to improve their leadership skills.",
+      "choices": [
+        "anyone",
+        "whatever",
+        "whomever",
+        "whoever"
+      ],
+      "answer": 4,
+      "explanation": "正解 D 「whoever + 動詞」で「〜する人は誰でも」。whoeverは関係詞節の中で主語の役割をする。ワークショップはリーダーシップスキルを向上させたい人なら誰にとっても有益だ。 詳しい解説 whoever は複合関係代名詞で「〜する人は誰でも」を意味し、名詞節を導きます。whoever の節内では whoever 自体が主語の役割を果たします（例: whoever wants → 「〜したい人が誰でも」）。whomever は目的格なので「for whomever」の後に続く節では主語が別に必要です。whatever は物・事を指し人には使えません。anyone は名詞であり、その後に続く動詞 wants には主語が必要なため whoever と置き換えはできません（anyone who wants なら可）。 選択肢ごとの検討 ( A ) anyone は名詞。for anyone に続けるには関係詞 who が必要（anyone who wants）。空欄一つでは補えません。 ( B ) whatever は物・事を指す複合関係代名詞。人を指すときは whoever を使います。 ( C ) whomever は目的格。wants の主語が別途必要になり、文が成立しません。 ( D ) 正解。whoever は名詞節を導く複合関係代名詞で、節内の主語を兼ねます。for whoever wants = 「〜したい人なら誰でも（の）ために」。 覚え方のコツ whoever（主格）と whomever（目的格）の区別は、後に続く節の中で主語が欠けているか目的語が欠けているかで判断します。節内に主語がなければ whoever を選んでください。 例文 The seminar is open to whoever is interested in digital marketing. そのセミナーはデジタルマーケティングに興味がある人なら誰でも参加できます。 Please forward this email to whoever handles vendor contracts. ベンダー契約を担当している方にこのメールを転送してください。 The bonus will be awarded to whoever achieves the highest sales figure. 最も高い売上を達成した人にボーナスが授与されます。",
+      "tags": [
+        "文法"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 335,
+      "number": 335
+    },
+    {
+      "id": "grammar-8-011",
+      "set_id": "grammar-8",
+      "set_number": 11,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-8-011",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/8",
+      "question": "The shipment is expected to arrive ______ Monday and Wednesday.",
+      "choices": [
+        "between",
+        "from",
+        "during",
+        "within"
+      ],
+      "answer": 1,
+      "explanation": "正解 A 「between A and B」で「AとBの間に」。荷物は月曜日から水曜日の間に届く予定だ。 詳しい解説 between A and B は「A と B の間に」という意味の前置詞句で、2つの特定の点・期間の間を指します。本問では Monday と Wednesday という2つの曜日が and で結ばれており、between が最も自然です。from は「from A to B」の形が基本で、and との組み合わせでは使いません。during は特定の期間（during the meeting など）には使いますが、2点を and で結ぶ形には不適切です。within は「〜以内に」という意味で期間の上限を示すものであり、2つの点の間を示しません。 選択肢ごとの検討 ( A ) 正解。between A and B で「A と B の間に」。2つの時点の範囲を示す定番表現です。 ( B ) from は「from A to B」と組み合わせて使います。「from Monday and Wednesday」は非文法的です。 ( C ) during は「〜の間（期間中）」で、特定の期間名詞と共に使います。2点を and で結ぶ形では使えません。 ( D ) within は「〜以内に」。「within Monday and Wednesday」は意味をなしません。 覚え方のコツ 「A と B の間」は between A and B が鉄則です。from は to とセットで使い、during は the conference / the season のような期間名詞と結びつきます。前置詞問題は後ろの名詞との相性で判断しましょう。 例文 The audit is scheduled to take place between April 10 and April 15. 監査は4月10日から15日の間に実施される予定です。 Deliveries are made between 9 a.m. and 5 p.m. on weekdays. 配送は平日の午前9時から午後5時の間に行われます。 The meeting will be held between the HR director and the department heads. 会議は人事部長と各部門長の間で開催されます。",
+      "tags": [
+        "文法"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 336,
+      "number": 336
+    },
+    {
+      "id": "grammar-8-012",
+      "set_id": "grammar-8",
+      "set_number": 12,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-8-012",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/8",
+      "question": "The committee ______ decided to postpone the vote until next month.",
+      "choices": [
+        "unanimousness",
+        "unanimous",
+        "unanimity",
+        "unanimously"
+      ],
+      "answer": 4,
+      "explanation": "正解 D 動詞decidedを修飾するのは副詞unanimously。委員会は全会一致で投票を来月まで延期することを決定した。 詳しい解説 空欄は動詞 decided の直前にあり、動詞を修飾する副詞が必要です。unanimous（形容詞: 全会一致の）は名詞を修飾するため不適切で、unanimity・unanimousness（名詞）はそもそも動詞を修飾できません。unanimously（副詞）は「全会一致で」という意味で、decided という動詞を適切に修飾します。TOEIC では unanimous decision（全会一致の決定）と unanimously decided（全会一致で決定した）の両方が頻出です。 選択肢ごとの検討 ( A ) unanimousness も名詞。unanimity と同義ですが、どちらも動詞修飾には使えません。 ( B ) unanimous は形容詞。動詞 decided を修飾することはできません。「unanimous decision」のように名詞と共に使います。 ( C ) unanimity は名詞（全会一致）。副詞の位置に名詞は入りません。 ( D ) 正解。副詞 unanimously が動詞 decided を修飾し「全会一致で決定した」を表します。 覚え方のコツ 動詞の直前にある空欄、および自動詞や受動態の直後にある空欄は、副詞が有力候補です。ただし他動詞の直後には目的語（名詞）が入ることも多いので、-ly で終わる語を見つけたら「何を修飾しているのか」を必ず確かめてから選びましょう。名詞・形容詞・副詞・動詞の区別は語尾（-ity / -ness / -ous / -ly）で素早く見分ける習慣をつけてください。 例文 The board unanimously approved the merger proposal. 取締役会は合併提案を全会一致で承認した。 The team unanimously agreed to extend the project deadline by two weeks. チームは全会一致でプロジェクトの締め切りを2週間延長することに同意した。 The new safety regulations were unanimously adopted at the shareholders' meeting. 新しい安全規制は株主総会で全会一致で採択された。",
+      "tags": [
+        "文法",
+        "品詞・語形"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 337,
+      "number": 337
+    },
+    {
+      "id": "grammar-8-013",
+      "set_id": "grammar-8",
+      "set_number": 13,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-8-013",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/8",
+      "question": "The technician will not be able to fix the machine ______ the replacement parts arrive.",
+      "choices": [
+        "during",
+        "while",
+        "since",
+        "until"
+      ],
+      "answer": 4,
+      "explanation": "正解 D 「not ... until」で「〜するまで〜ない」。交換部品が届くまで技術者は機械を修理できない。 詳しい解説 「not ... until」は「〜するまで〜しない」という重要イディオムです。技術者が修理できない（否定）状態が「交換部品が届くまで」続き、届いた時点でその状態が終わる、という転換点を until が示します。since は「〜なので」または「〜以来」を表します。ただし、この文で「部品が届く」のはこれからの出来事なので、理由としても起点としても文意が通りません。なお、The machine has not worked since the power outage. のように、since が否定文で使えないわけではありません。while は「〜する間」で同時進行を示すだけで、否定の状態がいつ終わるのかを示せません。during は前置詞で、名詞句を後ろに取ります。the replacement parts arrive のような節は続けられません。到着を待って修理する状況を表すには until が最適です。 選択肢ごとの検討 ( A ) during は前置詞で、後ろには名詞句を取ります。the replacement parts arrive のような節は続けられず、文法的に成立しません。 ( B ) while は同時進行（「〜している間」）を示します。「〜するまで」という継続・終点の意味はありません。 ( C ) since は「〜以来」または「〜なので」。not ... since では「〜以来〜していない」となり、ここでは文意が成立しません。 ( D ) 正解。not ... until で「〜するまで〜できない」。交換部品到着を待つ状況に最適です。 覚え方のコツ 「not ... until」は TOEIC 頻出イディオムです。強調構文「It was not until ... that ...」（grammar_200）と合わせて必ず覚えてください。「until」は「その時点まで否定の状態が続く」という継続性がポイントです。 例文 The software update will not be available until next Friday. ソフトウェアのアップデートは来週金曜日まで利用できません。 The results will not be announced until all votes have been counted. すべての票が集計されるまで結果は発表されません。 The store will not reopen until the renovation is fully completed. 改装が完全に完了するまで、その店は再開しません。",
+      "tags": [
+        "文法"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 338,
+      "number": 338
+    },
+    {
+      "id": "grammar-8-014",
+      "set_id": "grammar-8",
+      "set_number": 14,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-8-014",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/8",
+      "question": "All applications must be accompanied ______ a cover letter and resume.",
+      "choices": [
+        "by",
+        "of",
+        "from",
+        "to"
+      ],
+      "answer": 1,
+      "explanation": "正解 A 「be accompanied by」で「〜が添えられている」。すべての申込書にはカバーレターと履歴書を添付しなければならない。 詳しい解説 be accompanied by は「〜が添付 / 同伴されている」という受動態の定型表現です。accompany は「〜に同伴する / 〜に添える」という他動詞で、受動態にすると be accompanied by となります。of・from・to は、accompany の受動態の後ろには置けません。TOEIC のビジネス文書（求人・案内文）では「Applications must be accompanied by a resume」のような形が頻出です。 選択肢ごとの検討 ( A ) 正解。be accompanied by が「〜が添えられている」の定型表現。受動態の動作主を示す by です。 ( B ) of は所有・構成を示す前置詞。accompany の受動態とは結びつきません。 ( C ) from は起点・出所を示す前置詞。accompany の受動態には使いません。 ( D ) to は方向・到達を表す前置詞です。be accompanied to という形は成立せず、accompany の受動態の後ろには使えません。 覚え方のコツ 「be accompanied by」はコロケーション（語の組み合わせ）として丸ごと覚えましょう。求人・申込に関する文書でほぼ必ず登場するフレーズです。TOEIC では「accompanied by a reference letter」のような形が定番です。 例文 All expense claims must be accompanied by original receipts. 経費精算書にはすべて領収書の原本を添付しなければなりません。 The product delivery was accompanied by a certificate of quality inspection. 製品の納品には品質検査証が添えられていた。 Job applications must be accompanied by two letters of recommendation. 求職申込書には2通の推薦状を添付しなければなりません。",
+      "tags": [
+        "文法"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 339,
+      "number": 339
+    },
+    {
+      "id": "grammar-8-015",
+      "set_id": "grammar-8",
+      "set_number": 15,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-8-015",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/8",
+      "question": "The store will remain open ______ the holiday season to accommodate more customers.",
+      "choices": [
+        "throughout",
+        "between",
+        "along",
+        "since"
+      ],
+      "answer": 1,
+      "explanation": "正解 A throughoutは「〜の間中ずっと」。店舗はより多くの顧客に対応するために、ホリデーシーズン中ずっと営業を続ける。 詳しい解説 throughout は「〜の間中ずっと」という意味の前置詞で、ある期間全体を通じた継続を表します。along は「〜に沿って」で場所・方向を示し、時間には使いません。between は2点の間を示すため、連続した期間全体を表すには不適切です。since は「〜以来」で起点を示し、期間全体の継続とは意味が異なります。throughout は the year / the season / the project などの期間名詞と頻繁に組み合わせて使われます。 選択肢ごとの検討 ( A ) 正解。throughout the holiday season で「ホリデーシーズン中ずっと」。期間全体の継続を示します。 ( B ) between は2つの点の間。ホリデーシーズン全体を指すには throughout が適切です。 ( C ) along は「〜に沿って」（along the corridor など）で場所を示す前置詞。期間には使えません。 ( D ) since は「〜以来（現在まで）」。期間全体ではなく、起点からの継続を示します。 覚え方のコツ throughout は「期間全体を通じて」という意味で、during との違いに注意が必要です。during は「その期間の一時点で」、throughout は「その期間を通じてずっと」というニュアンスの違いがあります。 例文 The factory operates 24 hours a day throughout the year. 工場は年間を通じて24時間稼働しています。 Customer inquiries increased significantly throughout the promotional campaign. プロモーションキャンペーンの期間中ずっと、顧客からの問い合わせが大幅に増加した。 Staff motivation remained high throughout the restructuring process. リストラの過程を通じて、スタッフの意欲は高い状態が続いた。",
+      "tags": [
+        "文法"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 340,
+      "number": 340
+    },
+    {
+      "id": "grammar-8-016",
+      "set_id": "grammar-8",
+      "set_number": 16,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-8-016",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/8",
+      "question": "Employees should avoid ______ personal calls during working hours.",
+      "choices": [
+        "to make",
+        "made",
+        "making",
+        "make"
+      ],
+      "answer": 3,
+      "explanation": "正解 C avoidの後には動名詞が来る。従業員は勤務時間中に私用電話をかけることを避けるべきだ。 詳しい解説 avoid は動名詞（-ing 形）のみを目的語に取る動詞です。to不定詞を取ることはできません。これは TOEIC 最重要の動名詞専用動詞の一つで、他に finish / enjoy / consider / suggest / recommend / deny / mind / postpone / give up なども同じパターンです。made（過去形・過去分詞）は述語動詞 should avoid が既にあるため使えません。make（原形）を avoid の後に直接置くことはできません。 選択肢ごとの検討 ( A ) to make は to不定詞。avoid は to不定詞を目的語に取らない動詞の代表例です。 ( B ) made は過去形または過去分詞。should avoid が述語動詞として存在するため、ここに別の定形動詞は入りません。 ( C ) 正解。making は動名詞。avoid + 動名詞で「〜することを避ける」。 ( D ) make は動詞の原形。avoid の直後には動名詞（-ing）が必要で、原形は入りません。 覚え方のコツ 「動名詞だけを取る動詞」は頭文字で覚えられます: MEGAFIPS（Mind / Enjoy / Give up / Avoid / Finish / Include / Postpone / Suggest）。avoid はその代表格です。 例文 The marketing team should avoid making promises that cannot be kept. マーケティングチームは守れない約束をするのを避けるべきです。 Please avoid scheduling meetings during the lunch break. 昼休みに会議をスケジュールするのは避けてください。 The company advises employees to avoid sharing confidential information externally. 会社は従業員に機密情報を外部に共有しないよう勧告しています。",
+      "tags": [
+        "文法",
+        "不定詞・動名詞",
+        "人事"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 341,
+      "number": 341
+    },
+    {
+      "id": "grammar-8-017",
+      "set_id": "grammar-8",
+      "set_number": 17,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-8-017",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/8",
+      "question": "The CEO will address the shareholders ______ the annual general meeting.",
+      "choices": [
+        "to",
+        "at",
+        "on",
+        "in"
+      ],
+      "answer": 2,
+      "explanation": "正解 B 会議やイベントでの場面を表す場合はatを使う。CEOは年次総会で株主に向けて演説する。 詳しい解説 イベント・会議・式典の「場所」を示す場合は前置詞 at を使います。at は特定の場所・時点を示す前置詞で、「at the meeting / at the conference / at the ceremony」のように固定されたイベントの場所として広く使われます。on は特定の日・面・接触面を示します。in は内部・広い空間を示し、「in the meeting room（会議室の中で）」のように場所を示しますが、イベント自体の名称の前では at が慣用的に使われます。to は方向を示し、address の後ろの shareholders と混同しやすいですが、前置詞の位置が異なります。 選択肢ごとの検討 ( A ) to は方向・対象を示します。address to shareholders という形は別の構文で使われますが、この空欄の位置では不適切です。 ( B ) 正解。at the annual general meeting で「年次総会において」。イベント名の前は at が定番です。 ( C ) on は日付（on Monday）や面（on the table）に使います。会議のイベント名の前には不自然です。 ( D ) in は広い空間・内部を示します。「in the meeting」も口語では使われますが、TOEIC では at が標準です。 覚え方のコツ 「at + イベント名」はビジネス英語の定型表現です。at the conference / at the ceremony / at the trade fair / at the general meeting をまとめて覚えておきましょう。 例文 The chairperson delivered a keynote speech at the annual conference. 議長は年次会議で基調講演を行った。 All department heads are expected to be present at the budget review meeting. 全部門長は予算見直し会議に出席することが求められています。 The new product line was unveiled at the international trade fair. 新製品ラインは国際見本市で発表された。",
+      "tags": [
+        "文法"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 342,
+      "number": 342
+    },
+    {
+      "id": "grammar-8-018",
+      "set_id": "grammar-8",
+      "set_number": 18,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-8-018",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/8",
+      "question": "______ for the delayed response, the customer service representative offered a discount.",
+      "choices": [
+        "Apologized",
+        "Apologize",
+        "Apologizes",
+        "Apologizing"
+      ],
+      "answer": 4,
+      "explanation": "正解 D 分詞構文。「Apologizing for ...」は「〜を謝って」の意味。対応の遅れを謝り、カスタマーサービス担当者は割引を提供した。 詳しい解説 文頭に置かれた分詞構文は、主節の主語（the customer service representative）が行う動作の付帯状況・理由を表します。「Apologizing for the delayed response」は「対応の遅れを謝りながら / 謝ったうえで」という意味の分詞構文です。Apologize（原形）を文頭に置くと命令文になり、後ろの主節とカンマだけでつなぐことはできません。Apologized は過去形または過去分詞ですが、過去分詞で始まる分詞構文は受動の意味を表すもので、apologize は自動詞で受動にできないため、この形は作れません。Apologizes（三人称単数現在形）は述語動詞の形です。主語がないまま文頭に置くことはできず、後ろの主節ともつなげません。 選択肢ごとの検討 ( A ) Apologized は過去分詞。受動の分詞構文（Being apologized）の短縮でもありますが、apologize は自動詞なので受動はとれません。 ( B ) Apologize は動詞原形。文頭で主語なしには使えません。命令文の形になりますが、後ろの主節と矛盾します。 ( C ) Apologizes は三人称単数現在の述語動詞です。主語のない文頭には置けず、後ろの主節とカンマだけでつなぐこともできません。 ( D ) 正解。Apologizing は現在分詞で分詞構文を形成。主節の主語が能動的に謝っている状況を表します。 覚え方のコツ 文頭の分詞構文は「〜しながら / 〜したので / 〜した後に」のいずれかの意味になります。主語が省略されているので、主節の主語と一致しているかを必ず確認しましょう（dangling modifier の回避）。 例文 Recognizing the client's concerns, the account manager offered an immediate solution. 顧客の懸念を理解し、担当者はすぐに解決策を提示した。 Having reviewed all the applications, the HR team selected five candidates for interviews. すべての応募書類を審査したうえで、人事チームは面接候補者を5名選んだ。 Noticing the error in the report, the analyst corrected it before submitting. レポートの誤りに気づき、アナリストは提出前に修正した。",
+      "tags": [
+        "文法",
+        "分詞"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 343,
+      "number": 343
+    },
+    {
+      "id": "grammar-8-019",
+      "set_id": "grammar-8",
+      "set_number": 19,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-8-019",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/8",
+      "question": "The proposal was so ______ that it was approved without any revisions.",
+      "choices": [
+        "impress",
+        "impressive",
+        "impression",
+        "impressively"
+      ],
+      "answer": 2,
+      "explanation": "正解 B 「so + 形容詞 + that」の構文。提案はとても印象的だったので、修正なしで承認された。 詳しい解説 「so + 形容詞/副詞 + that S V」は「非常に〜なので…だ」という結果を表す重要構文です。空欄は so の直後、かつ be動詞 was の補語の位置にあるので、形容詞 impressive が正解です。impress（動詞）は補語にも so の直後にも置けません。impressively（副詞）は so impressively that のように so の直後に置くこと自体は可能ですが（例: completed so efficiently that ...）、ここは補語の位置なので副詞では文が成り立ちません。impression（名詞）は so の直後に名詞だけを置く形がないため使えません。 選択肢ごとの検討 ( A ) impress は動詞。so の直後に動詞は置けません。形容詞か副詞が必要な位置です。 ( B ) 正解。impressive は形容詞で「印象的な」。so impressive that ... で「非常に印象的なので〜」となります。 ( C ) impression は名詞。so + 名詞という構文はなく、文法的に成立しません。 ( D ) impressively は副詞。so の直後に副詞を置く場合は「so impressively that」となりますが、この場合は形容詞（補語）の位置なので不適切です。 覚え方のコツ 「so + 形容詞 + that」構文は「結果」を表す表現として TOEIC に頻出です。so の後には必ず形容詞か副詞が来ます。such + 名詞句 + that との使い分けも確認しておきましょう。 例文 The sales presentation was so compelling that the client signed the contract on the spot. 営業プレゼンはとても説得力があったため、クライアントはその場で契約に署名した。 The new packaging design was so attractive that it boosted sales by 30%. 新しいパッケージデザインは非常に魅力的で、売上が30%増加した。 The renovation was completed so efficiently that the office reopened ahead of schedule. 改装は非常に効率よく完了し、オフィスは予定より早く再開した。",
+      "tags": [
+        "文法",
+        "品詞・語形"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 344,
+      "number": 344
+    },
+    {
+      "id": "grammar-8-020",
+      "set_id": "grammar-8",
+      "set_number": 20,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-8-020",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/8",
+      "question": "The company has no choice but ______ the factory due to declining sales.",
+      "choices": [
+        "to close",
+        "closed",
+        "closing",
+        "close"
+      ],
+      "answer": 1,
+      "explanation": "正解 A 「have no choice but to不定詞」で「〜するしかない」。売上減少のため、会社は工場を閉鎖するしかない。 詳しい解説 「have no choice but to不定詞」は「〜するしかない」という意味の重要イディオムです。but の後に to不定詞が続くのが決まった形です。なお、「cannot help but + 動詞原形」や「cannot help + 動名詞」という類似イディオムも存在しますが、本問では have no choice but to do の形が問われています。close（原形）・closing（動名詞 / 現在分詞）・closed（過去分詞）は、いずれも but の直後に置いてこのイディオムを作ることはできません。 選択肢ごとの検討 ( A ) 正解。to close で「have no choice but to close」となり「工場を閉鎖するしかない」という意味になります。 ( B ) closed は過去分詞。but の後に過去分詞を置く形はこのイディオムとは合いません。 ( C ) closing は動名詞 / 現在分詞。「but + 動名詞」という形はこのイディオムには使えません。 ( D ) close は原形。「have no choice but do」という形は非標準で、but to do が正しいパターンです。 覚え方のコツ 「have no choice but to do」「have no option but to do」はセットで覚えましょう。ビジネス状況で「やむを得ず〜する」を表す表現として TOEIC の Part 5 や Part 7 の読解にも登場します。 例文 Facing severe budget cuts, the department had no choice but to reduce its staff. 深刻な予算削減に直面し、その部門は人員を削減せざるを得なかった。 Due to the system failure, the team had no choice but to submit the report manually. システム障害のため、チームはレポートを手動で提出するしかなかった。 The supplier had no option but to delay the shipment due to the port strike. 港湾ストライキにより、サプライヤーは出荷を遅らせるしかなかった。",
+      "tags": [
+        "文法",
+        "不定詞・動名詞"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 345,
+      "number": 345
+    },
+    {
+      "id": "grammar-8-021",
+      "set_id": "grammar-8",
+      "set_number": 21,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-8-021",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/8",
+      "question": "The building ______ the company occupies is scheduled for renovation next year.",
+      "choices": [
+        "where",
+        "whose",
+        "what",
+        "which"
+      ],
+      "answer": 4,
+      "explanation": "正解 D 先行詞はthe building。関係詞節の中でoccupiesの目的語なのでwhichが正解。whereは場所を表す関係副詞で、目的語の役割は果たせない。会社が入居しているビルは来年改装予定だ。 詳しい解説 空欄の後には「the company occupies」という節があり、occupies の目的語が欠けています（building が目的語として前に移動している）。このように目的語が欠けた関係詞節を導くには目的格の関係代名詞 which が正解です。where は場所の副詞節を導き（in which the company works のような副詞機能）、occupies の目的語にはなれません。what は関係代名詞として先行詞を含む形で使われ、明示された先行詞 the building と共には使えません。whose は所有格で「the building whose owner...」のように使います。 選択肢ごとの検討 ( A ) where は場所を表す関係副詞。後続の節内で動詞の目的語が欠けているため、目的格の関係代名詞が必要です。 ( B ) whose は所有格の関係代名詞。ここでは所有の関係ではなく、occupies の目的語が必要なため不適切です。 ( C ) what は「〜するもの / こと」を表し先行詞を含みます。the building という明示の先行詞がある場合は which を使います。 ( D ) 正解。which は先行詞 the building を受ける目的格の関係代名詞。the company occupies (which) という構造です。 覚え方のコツ 関係詞節の空欄では「節内で何が欠けているか」を確認しましょう。主語が欠けていれば who / which、目的語が欠けていれば whom / which、場所を示す副詞が欠けていれば where です。 例文 The conference room which the team reserved is located on the third floor. チームが予約した会議室は3階にあります。 The equipment which the factory uses is being replaced with newer models. 工場が使用している設備は、より新しいモデルに交換されています。 The budget which the board approved was larger than expected. 取締役会が承認した予算は予想より大きかった。",
+      "tags": [
+        "文法",
+        "品詞・語形",
+        "関係詞"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 346,
+      "number": 346
+    },
+    {
+      "id": "grammar-8-022",
+      "set_id": "grammar-8",
+      "set_number": 22,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-8-022",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/8",
+      "question": "The marketing strategy ______ implemented last quarter resulted in a 20% increase in sales.",
+      "choices": [
+        "being",
+        "—",
+        "which",
+        "was"
+      ],
+      "answer": 2,
+      "explanation": "正解 B 「strategy implemented」は縮小関係詞節で過去分詞が直接名詞を修飾する。空欄には何も入らない（—はゼロを示す）。前四半期に実施されたマーケティング戦略は売上を20%増加させた。 詳しい解説 「The marketing strategy implemented last quarter」では、strategy の後の「(which was) implemented last quarter」から関係代名詞と be動詞が省略されています。この縮小関係詞節では過去分詞が名詞を直接修飾します。したがって空欄には何も入りません（選択肢Bの「—」がゼロを表します）。was を入れると「strategy was implemented」という節になり、その後の resulted が第二の動詞になって文が崩れます。being を入れると being implemented（進行形の受動）となり、「今実施されている最中」の意味になるため、完了した過去を指す last quarter と噛み合いません。which を入れると「which implemented」となり、能動の意味になって文意が逆転します。 選択肢ごとの検討 ( A ) being を入れると being implemented（進行形の受動）となる。この形自体は名詞を後置修飾できるが（The strategy being implemented this quarter ...）、「今まさに実施されている最中」の意味になるため、完了した過去を指す last quarter とは噛み合わない。 ( B ) 正解。strategy implemented last quarter は過去分詞 implemented が strategy を直接後置修飾する縮小関係詞節。空所には何も入らない（— はゼロを表す）。 ( C ) which を入れると which implemented となり、strategy が主語で能動的に「実施した」意味になり不自然。 ( D ) was を入れると the strategy was implemented となり、関係代名詞節として was の前に that/which が必要。 覚え方のコツ 「名詞 + 過去分詞 + 語句」の形で、名詞を後置修飾する縮小関係詞節は TOEIC の難問によく出ます。空欄に「何も入らない」という選択肢が正解になることを忘れずに確認しましょう。 例文 The procedures established by the committee will take effect next month. 委員会が定めた手順は来月から施行されます。 The data collected during the survey revealed significant trends. 調査中に収集されたデータは重要な傾向を明らかにした。 The guidelines revised last year apply to all staff members. 昨年改訂されたガイドラインはすべてのスタッフに適用されます。",
+      "tags": [
+        "文法",
+        "分詞",
+        "マーケティング"
+      ],
+      "difficulty": 3,
+      "difficulty_label": "応用",
+      "global_number": 347,
+      "number": 347
+    },
+    {
+      "id": "grammar-8-023",
+      "set_id": "grammar-8",
+      "set_number": 23,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-8-023",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/8",
+      "question": "Mr. Nakamura is the person to ______ you should address your complaints.",
+      "choices": [
+        "which",
+        "who",
+        "whose",
+        "whom"
+      ],
+      "answer": 4,
+      "explanation": "正解 D 前置詞toの後の関係代名詞は目的格のwhomを使う。中村さんはあなたが苦情を申し出るべき人物だ。 詳しい解説 前置詞の後には名詞・代名詞の目的格が来ます。関係代名詞の場合も同様で、「to + 関係代名詞」の形では目的格の whom を使います。who は主格の関係代名詞であり、前置詞の後には使えません。whose は所有格。which は物・事を指す関係代名詞で人には使いません。なお「whom you should address your complaints to」という形（前置詞を文末に置く）でも正解になりますが、本問は前置詞が前置されているため whom が必須です。 選択肢ごとの検討 ( A ) which は物・事を指す関係代名詞。人を先行詞とする場合は who / whom を使います。 ( B ) who は主格の関係代名詞。前置詞 to の後には目的格 whom が必要です。 ( C ) whose は所有格の関係代名詞。「whose complaints」のように所有を表す場合に使います。 ( D ) 正解。to whom で「〜に対して（その人に）」。前置詞の後に目的格 whom を置く形式的な表現です。 覚え方のコツ 「前置詞 + whom」は TOEIC 難問頻出パターンです。to whom / for whom / with whom / by whom の形をまとめて確認しておきましょう。フォーマルな文書や案内文でよく使われます。 例文 Please indicate the person to whom this report should be submitted. このレポートを提出すべき担当者を明記してください。 The candidate for whom we prepared the offer letter declined the position. 内定通知を準備していた候補者がその職を辞退した。 The supervisor with whom you will be working has extensive industry experience. あなたが一緒に働く上司は業界で豊富な経験を持っています。",
+      "tags": [
+        "文法",
+        "前置詞",
+        "関係詞",
+        "代名詞・限定詞"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 348,
+      "number": 348
+    },
+    {
+      "id": "grammar-8-024",
+      "set_id": "grammar-8",
+      "set_number": 24,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-8-024",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/8",
+      "question": "The contract states that either party ______ terminate the agreement with 30 days notice.",
+      "choices": [
+        "might",
+        "can",
+        "could",
+        "would"
+      ],
+      "answer": 2,
+      "explanation": "正解 B 契約書の現在の規定なのでcanが適切。eitherは単数扱い。契約書にはいずれの当事者も30日前の通知で契約を解除できると記載されている。 詳しい解説 契約書に記載された現在の規定・権利を表す場合、現在の能力・許可を示す can が最も適切です。could は過去の能力・仮定・丁寧な表現に使われ、現在の契約規定を述べる文脈では不自然です。might は可能性（〜かもしれない）を示し、規定の明確な記述には不適切です。would は意思・仮定の帰結を示し、「いずれかの当事者は解除できる」という事実の記述には合いません。なお either party は単数扱いですが、選択肢はいずれも助動詞で主語によって形が変わらないため、ここは意味の面から can を選びます。 選択肢ごとの検討 ( A ) might は可能性（〜かもしれない）を示します。契約書に明記された権利を「かもしれない」と表現するのは不適切です。 ( B ) 正解。can は現在の能力・許可・権利を表し、契約書の現在の規定を述べるのに最適です。 ( C ) could は過去の能力または丁寧な表現。現在の契約条件を記述する文脈では can が標準です。 ( D ) would は意思・仮定の帰結。現在の契約規定の記述には合いません。 覚え方のコツ 法律・契約書の英文では may（許可・権利）と can（能力・可能性）が使われます。TOEIC では「契約書が述べている」という現在の事実を表すために can または may が使われることが多く、過去形の could / might は不適切です。 例文 Under the terms of the agreement, either party can request a renegotiation. 契約条件の下、いずれの当事者も再交渉を要求することができます。 The client can cancel the service with written notice of 14 days. クライアントは14日前の書面通知でサービスを解約できます。 Employees can take up to 20 days of paid leave per calendar year. 従業員は年間最大20日の有給休暇を取得できます。",
+      "tags": [
+        "文法",
+        "法務・契約"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 349,
+      "number": 349
+    },
+    {
+      "id": "grammar-8-025",
+      "set_id": "grammar-8",
+      "set_number": 25,
+      "part": "Part 5",
+      "category": "文法",
+      "group_id": "grammar-8-025",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/grammar/8",
+      "question": "It was not until the audit was completed ______ the discrepancies were discovered.",
+      "choices": [
+        "what",
+        "which",
+        "that",
+        "when"
+      ],
+      "answer": 3,
+      "explanation": "正解 C 「It was not until ... that ...」の強調構文。監査が完了して初めて不一致が発見された。 詳しい解説 「It was not until ... that ...」は強調構文（cleft sentence）で「〜して初めて...だった」という意味を表します。この構文では It was not until + 時・条件を表す語句 の後に that が来るのが決まった形です。when を置いた「It was not until ... when ...」という形はこの構文では認められず、強調構文には that が必要です。which は関係代名詞で、先行詞となる名詞を後ろから修飾する節（形容詞節）を導く語なので、この位置には置けません。what は先行詞を含む関係代名詞で「〜するもの」という名詞のかたまりを作る語であり、強調構文の that とは役割が異なります。 選択肢ごとの検討 ( A ) what は「〜するもの」を表す関係代名詞。強調構文の that の代わりには使えません。 ( B ) which は関係代名詞。この強調構文の構造には合いません。 ( C ) 正解。「It was not until ... that ...」の強調構文。「監査が完了して初めて不一致が発見された」を強調します。 ( D ) when は時の接続詞。「It was not until ... when」という形は文法的に正しくなく、強調構文には that が必要です。 覚え方のコツ 「It was not until A that B」は「A になって初めて B した」という強調構文です。A には時・条件を表す語句、B には「初めて起こった出来事」が来ます。Part 5 の難問で頻出なので構造ごと覚えましょう。 例文 It was not until the manager reviewed the file that the error was noticed. マネージャーがファイルを確認して初めてエラーが発覚した。 It was not until the new regulations took effect that the company updated its procedures. 新しい規制が施行されて初めて、会社は手順を更新した。 It was not until a customer complained that the billing issue was discovered. 顧客からのクレームがあって初めて、請求の問題が発覚した。",
+      "tags": [
+        "文法"
+      ],
+      "difficulty": 3,
+      "difficulty_label": "応用",
+      "global_number": 350,
+      "number": 350
+    },
+    {
+      "id": "vocabulary-7-001",
+      "set_id": "vocabulary-7",
+      "set_number": 1,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-7-001",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/7",
+      "question": "The team needs to ______ the data before presenting it to the executives.",
+      "choices": [
+        "complain",
+        "compose",
+        "compile",
+        "compel"
+      ],
+      "answer": 3,
+      "explanation": "正解 C 「compile = 編集する、まとめる」。チームは役員に提示する前にデータをまとめる必要がある。complainは「不満を言う」、compelは「強いる」、composeは「構成する」。 詳しい解説 compile は他動詞で「（情報・データ・資料などを）集めて一つにまとめる・編集する」という意味です。ビジネス現場では compile a report（報告書をまとめる）、compile statistics（統計データをまとめる）、compile a list（リストを作成する）のように使われます。本問では空欄の後に「the data」という目的語があり、「役員に提示する前に」という文脈から、データを整理・集約するという意味が最も適切です。接頭辞 com-（共に）＋ pilare（積み上げる）が語源で、「バラバラの情報を一箇所に積み上げる」イメージで覚えると定着しやすいです。 選択肢ごとの検討 ( A ) complain は「不満を訴える・文句を言う」という意味の自動詞です。「データに不満を言う」という文意はこの文脈では成立せず、目的語に the data を取る用法もありません。 ( B ) compose は「構成する・作曲する・（文章を）書く」という意味です。compose a letter（手紙を書く）は自然ですが、compile と異なり、既存の複数データを集約するというニュアンスはありません。 ( C ) 正解。compile は「データや情報を収集・整理してまとめる」という意味の他動詞で、プレゼン前の準備作業として最も自然な表現です。 ( D ) compel は「（人を）強制する・余儀なくさせる」という意味で、通常 compel + 人 + to do の構文をとります。the data を目的語に取ってビジネス文書をまとめるという用法はありません。 覚え方のコツ compile のコロケーションを覚えましょう。compile data / a report / statistics / a list / a database が頻出です。名詞形 compilation（編集物・コンピレーション）も TOEIC Part7 の記事見出しで登場します。「情報を集めてまとめる」場面では必ずこの語を思い出してください。 例文 The research team spent two weeks compiling data from over 300 survey respondents. 調査チームは300名以上の回答者からのデータを取りまとめるのに2週間を費やした。 Please compile all customer feedback from last quarter into a single spreadsheet. 先四半期の顧客フィードバックをすべて一つのスプレッドシートにまとめてください。 The annual report was compiled by the finance department and reviewed by external auditors. 年次報告書は財務部門がまとめ、外部監査人によって審査された。",
+      "tags": [
+        "語彙"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 351,
+      "number": 351
+    },
+    {
+      "id": "vocabulary-7-002",
+      "set_id": "vocabulary-7",
+      "set_number": 2,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-7-002",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/7",
+      "question": "The ______ department handles all inquiries and complaints from customers.",
+      "choices": [
+        "customer survey",
+        "customer supply",
+        "customer service",
+        "customer surplus"
+      ],
+      "answer": 3,
+      "explanation": "正解 C 「customer service = カスタマーサービス、顧客対応」。カスタマーサービス部門は顧客からのすべての問い合わせとクレームを処理する。 詳しい解説 customer service は「顧客サービス・顧客対応」を意味する複合名詞で、企業の顧客対応全般を指します。customer service department（カスタマーサービス部門）は、顧客からの問い合わせ・苦情・返品・サポート要請などを一手に引き受ける部署です。本問では「inquiries（問い合わせ）and complaints（苦情）」を処理するという文脈から、顧客接点を担う部門名として customer service が唯一適切です。他の選択肢はいずれも意味をなす部門名になりません。 選択肢ごとの検討 ( A ) customer survey は「顧客調査・アンケート」という意味です。survey department（調査部門）という表現が存在しないわけではありませんが、問い合わせやクレームを「処理する」部門としては不自然です。 ( B ) customer supply は「顧客への供給」という意味になりますが、これを部門名として使うことは一般的ではなく、本文の文脈にも合いません。 ( C ) 正解。customer service department は顧客からの問い合わせとクレームを処理する専門部署で、本文の文脈に完全に合致します。 ( D ) customer surplus は定着した表現ではありません。経済学で使う用語は consumer surplus（消費者余剰）であり、customer surplus という部門名は存在しません。 覚え方のコツ customer service の関連表現：customer service representative（CSR、顧客対応担当者）、customer service skills（顧客対応スキル）、excellent customer service（優れた顧客サービス）。TOEIC Part7 のメール問題では customer service department への問い合わせや連絡が頻繁に題材になります。 例文 For any questions about your order, please contact our customer service department. ご注文に関するご不明点は、カスタマーサービス部門までお問い合わせください。 The company is known for its outstanding customer service and quick response times. その会社は卓越した顧客対応と迅速な対応時間で知られています。 Our customer service team is available Monday through Saturday from 9 a.m. to 6 p.m. カスタマーサービスチームは月曜から土曜の午前9時から午後6時まで対応しています。",
+      "tags": [
+        "語彙"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 352,
+      "number": 352
+    },
+    {
+      "id": "vocabulary-7-003",
+      "set_id": "vocabulary-7",
+      "set_number": 3,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-7-003",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/7",
+      "question": "The investment firm ______ a diversified portfolio for its high-net-worth clients.",
+      "choices": [
+        "manages",
+        "manipulates",
+        "manifests",
+        "magnifies"
+      ],
+      "answer": 1,
+      "explanation": "正解 A 「manage = 管理する、運用する」。投資会社は富裕層の顧客のために分散投資ポートフォリオを運用している。magnifiesは「拡大する」、manifestsは「表す」、manipulatesは「操作する」。 詳しい解説 manage は「管理する・運営する・うまく扱う」という多義動詞です。金融文脈では manage a portfolio（ポートフォリオを運用する）、manage assets（資産を管理する）、manage risk（リスクを管理する）のように頻繁に使われます。本問では「a diversified portfolio（分散投資ポートフォリオ）」という目的語と「investment firm（投資会社）」という主語から、資産を専門的に運用・管理するという意味が求められています。誤答はいずれも意味が近そうで紛らわしいですが、ポートフォリオ運用の文脈では manage 一択です。 選択肢ごとの検討 ( A ) 正解。manage a portfolio は「ポートフォリオを運用・管理する」という金融業界の定番表現で、投資会社が顧客資産を扱う文脈に最も自然に合います。 ( B ) manipulate は「操作する・不正に操る」という意味で、market manipulation（相場操縦）のように否定的な文脈で使われます。投資会社が顧客のために誠実に資産を運用するという本文の文脈には合いません。 ( C ) manifest は「示す・明らかにする」という意味です。「ポートフォリオを示す」という意味にはなりますが、日常的に投資会社がポートフォリオに対して行う業務を表す語としては適切ではありません。 ( D ) magnify は「拡大する・（像や音を）増幅する」という意味です。「ポートフォリオを拡大する」という解釈も一応できますが、投資会社が顧客資産に対して行う業務を表す動詞として magnify を使うのは不自然で、一般的ではありません。 覚え方のコツ manage の派生語：management（経営・管理）、manager（管理職）、manageable（対処可能な）。finance 関連のコロケーション：manage a fund / assets / an account / a budget。TOEIC では manage が「なんとかする」という意味（manage to do）でも頻出します。 例文 The wealth management firm manages over $5 billion in assets for its clients. そのウェルスマネジメント会社は顧客のために50億ドル以上の資産を運用している。 She manages a team of twelve analysts across three different time zones. 彼女は3つの異なるタイムゾーンにまたがる12名のアナリストチームを管理している。 The project was managed efficiently, and all deliverables were completed ahead of schedule. プロジェクトは効率的に管理され、すべての成果物が予定より早く完成した。",
+      "tags": [
+        "語彙"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 353,
+      "number": 353
+    },
+    {
+      "id": "vocabulary-7-004",
+      "set_id": "vocabulary-7",
+      "set_number": 4,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-7-004",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/7",
+      "question": "The office renovation is expected to take ______ six weeks to complete.",
+      "choices": [
+        "apprehensively",
+        "approximately",
+        "appropriately",
+        "appreciatively"
+      ],
+      "answer": 2,
+      "explanation": "正解 B 「approximately = 約、おおよそ」。オフィスの改装は完了まで約6週間かかると予想されている。appropriatelyは「適切に」、appreciativelyは「感謝して」、apprehensivelyは「不安に」。 詳しい解説 approximately は「おおよそ・約」を意味する副詞で、正確な数字ではなくおおまかな見積もりを示すときに使います。ビジネス文書では「approximately six weeks（約6週間）」「approximately 200 employees（約200名の従業員）」のように数値の前に置いて使います。本問では「is expected to take ______ six weeks」という構造から、数値を修飾できる副詞が必要です。混同しやすい appropriately（適切に）とは接頭辞が同じ appro- で始まるため注意が必要です。 選択肢ごとの検討 ( A ) apprehensively は「不安に・おびえて」という意味の副詞で、人の感情を表します。工事期間を表す数値を修飾する語としては不適切です。 ( B ) 正解。approximately は数値の前に置いて「約〜」という概算を示す副詞で、「take approximately six weeks（約6週間かかる）」という使い方は典型的なビジネス表現です。 ( C ) appropriately は「適切に・ふさわしく」という意味の副詞です。「適切に6週間かかる」という表現は意味をなさず、数値を修飾する副詞としても機能しません。 ( D ) appreciatively は「感謝して・ありがたく」という意味の副詞です。「感謝しながら6週間かかる」という表現は文意として成立しません。 覚え方のコツ approximately の類義語：about、around、roughly、some（some 50 people = 約50名）。TOEIC Part7 では数値に関する問題が頻出で、approximately が含まれる文は「正確な数字ではない」という点に注意して読む必要があります。同義語の roughly も覚えておきましょう。 例文 The construction project will take approximately eight months to complete. その建設プロジェクトは完成まで約8か月かかる見込みです。 Approximately 400 attendees are expected at the annual shareholders' meeting. 年次株主総会には約400名の参加者が見込まれています。 The new branch office is approximately 15 minutes from the nearest subway station. 新しい支社は最寄りの地下鉄駅から約15分のところにあります。",
+      "tags": [
+        "語彙"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 354,
+      "number": 354
+    },
+    {
+      "id": "vocabulary-7-005",
+      "set_id": "vocabulary-7",
+      "set_number": 5,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-7-005",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/7",
+      "question": "The airline offers ______ flights between Tokyo and New York.",
+      "choices": [
+        "diverse",
+        "direct",
+        "discreet",
+        "digital"
+      ],
+      "answer": 2,
+      "explanation": "正解 B 「direct flight = 直行便」。その航空会社は東京とニューヨーク間の直行便を提供している。diverseは「多様な」、digitalは「デジタルの」、discreetは「慎重な」。 詳しい解説 direct flight は「直行便・直航便」を意味する複合名詞で、途中で乗り継ぎのない飛行便を指します。ビジネス出張や旅行の文脈で非常に頻繁に使われる表現です。本問では「between Tokyo and New York（東京とニューヨーク間）」という長距離区間の文脈から、途中乗り継ぎなしで結ぶ直行便を指す direct が正解です。他の選択肢はいずれも flight を修飾する形容詞として意味が合いません。 選択肢ごとの検討 ( A ) diverse は「多様な・さまざまな」という意味の形容詞です。diverse flights（多様な便）という表現は文法的には成立しますが、東京とニューヨーク間の便の種類を説明する文脈では意味が合いません。 ( B ) 正解。direct は「直接の・途中に寄らない」という意味で、direct flight は「直行便」という航空業界の定番表現です。乗り継ぎなしで目的地に向かう便を指します。 ( C ) discreet は「慎重な・口外しない」という意味で、人の行動や態度を表す形容詞です。flight を修飾する語としては不適切です。 ( D ) digital は「デジタルの・電子の」という意味で、flight（飛行便）を修飾する語として使うことはありません。 覚え方のコツ 旅行関連の頻出表現：direct flight（直行便）、connecting flight（乗り継ぎ便）、layover / stopover（乗り継ぎの待ち時間・途中降機）、round-trip ticket（往復チケット）、one-way ticket（片道チケット）、boarding pass（搭乗券）、departure gate（搭乗ゲート）。TOEIC Part4 では空港・航空会社のアナウンスが頻出です。 例文 There are several direct flights between Osaka and Singapore available each week. 大阪とシンガポール間には毎週数便の直行便が運航されています。 We booked a direct flight to save time on our business trip to London. 出張の時間を節約するためにロンドンへの直行便を予約しました。 The new direct service between the two cities has boosted tourism significantly. 両都市間の新しい直行便の就航により、観光客が大幅に増加した。",
+      "tags": [
+        "語彙"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 355,
+      "number": 355
+    },
+    {
+      "id": "vocabulary-7-006",
+      "set_id": "vocabulary-7",
+      "set_number": 6,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-7-006",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/7",
+      "question": "The contract ______ that all disputes shall be resolved through arbitration.",
+      "choices": [
+        "simulates",
+        "speculates",
+        "stimulates",
+        "stipulates"
+      ],
+      "answer": 4,
+      "explanation": "正解 D 「stipulate = 規定する」。契約はすべての紛争が仲裁を通じて解決されることを規定している。stimulatesは「刺激する」、simulatesは「模擬する」、speculatesは「推測する」。 詳しい解説 stipulate は他動詞で「（契約・規則などに）明文で規定する・条件として定める」という意味です。法律・契約の文脈で使われる格式ある語で、The contract stipulates that...（契約は…と規定している）という形がよく使われます。本問では「The contract ______ that all disputes shall be resolved through arbitration」という文構造から、契約書が特定の条件を定める動詞が必要です。TOEIC 800点超を目指すうえで押さえたい高難度語彙です。 選択肢ごとの検討 ( A ) simulates は「模擬する、シミュレートする」という意味。契約が何かを「規定する」文脈には合わない。 ( B ) speculates は「推測する、投機する」という意味。契約が何かを「規定する」文脈には合わない。 ( C ) stimulates は「刺激する」という意味。契約条項の内容を述べる文脈には合わない。 ( D ) 正解。stipulates は「規定する、明記する」という意味。契約が仲裁による紛争解決を規定しているという文意に合う。 覚え方のコツ stipulate の名詞形は stipulation（規定・条件）です。contracts 分野の重要語：stipulate（規定する）、clause（条項）、provision（条項・規定）、arbitration（仲裁）、dispute（紛争）。TOEIC Part7 の契約書・利用規約問題でこれらが一文に集まることがあります。 例文 The service agreement stipulates that all payments must be made within 30 days of invoicing. サービス契約は、すべての支払いが請求から30日以内に行われなければならないと規定しています。 The lease stipulates that tenants are responsible for minor repairs. 賃貸契約は、借主が軽微な修繕に責任を持つことを定めています。 Both parties agreed to the stipulation that the project must be completed by March 31. 両者はプロジェクトが3月31日までに完了しなければならないという条件に同意した。",
+      "tags": [
+        "語彙",
+        "法務・契約"
+      ],
+      "difficulty": 3,
+      "difficulty_label": "応用",
+      "global_number": 356,
+      "number": 356
+    },
+    {
+      "id": "vocabulary-7-007",
+      "set_id": "vocabulary-7",
+      "set_number": 7,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-7-007",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/7",
+      "question": "The factory has increased its production ______ by 20 percent this year.",
+      "choices": [
+        "casualty",
+        "capacity",
+        "celebrity",
+        "captivity"
+      ],
+      "answer": 2,
+      "explanation": "正解 B 「production capacity = 生産能力」。工場は今年、生産能力を20％増加させた。captivityは「監禁」、casualtyは「犠牲者」、celebrityは「有名人」。 詳しい解説 production capacity は「生産能力・生産キャパシティ」を意味する複合名詞で、製造業では非常に重要な概念です。capacity 単独でも「収容能力・処理能力・生産能力」という意味で使われ、「increase capacity（能力を増やす）」「operate at full capacity（フル稼働する）」という表現が頻出します。本問では「factory（工場）」が主語で「production ______（生産〇〇）」という複合名詞の空欄を埋める問題です。他の選択肢は production と組み合わせて意味をなす語ではありません。 選択肢ごとの検討 ( A ) casualty は「死傷者・損失」という意味で、事故や戦争の文脈で使われます。production casualty という表現は一般的ではなく、工場の生産に関する文脈には合いません。 ( B ) 正解。capacity は「能力・キャパシティ」という意味で、production capacity（生産能力）は製造業の定番表現です。「20 percent（20％）」という数値で増減を示す文脈に自然に合います。 ( C ) celebrity は「有名人・著名人」という意味の名詞です。production celebrity という表現は存在せず、文脈に全く合いません。 ( D ) captivity は「囚われの状態・監禁」という意味です。production captivity という表現は存在せず、工場の文脈では全く意味が合いません。 覚え方のコツ capacity の重要コロケーション：production capacity（生産能力）、seating capacity（収容座席数）、storage capacity（保管容量）、full capacity（フル稼働・満員）、operate at capacity（フル稼働で運営する）。TOEIC では製造・物流・施設の話題で frequency 高く登場します。 例文 The new assembly line has doubled the factory's production capacity. 新しい組立ラインにより、工場の生産能力が2倍になった。 The stadium has a seating capacity of 45,000 spectators. そのスタジアムの収容座席数は45,000名です。 We are currently operating at 90 percent of our full production capacity. 現在、最大生産能力の90パーセントで稼働しています。",
+      "tags": [
+        "語彙"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 357,
+      "number": 357
+    },
+    {
+      "id": "vocabulary-7-008",
+      "set_id": "vocabulary-7",
+      "set_number": 8,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-7-008",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/7",
+      "question": "The manager ______ all team members to submit their progress reports by noon.",
+      "choices": [
+        "resembled",
+        "resented",
+        "remained",
+        "reminded"
+      ],
+      "answer": 4,
+      "explanation": "正解 D 「remind = 思い出させる、リマインドする」。マネージャーは全チームメンバーに正午までに進捗報告書を提出するようリマインドした。remainedは「残った」、resembledは「似ていた」、resentedは「憤慨した」。 詳しい解説 remind は他動詞で「（人に）思い出させる・注意を促す」という意味です。ビジネス場面では remind + 人 + to do（人に〜するよう念押しする）、または remind + 人 + that...（人に〜ということを思い出させる）という構文をとります。本問では「reminded all team members to submit their progress reports（全チームメンバーに報告書を提出するよう促した）」という文脈で、上司が部下に締め切りを念押しする典型的なシーンです。 選択肢ごとの検討 ( A ) resembled は「〜に似ていた」という意味。進捗報告の提出をリマインドする文脈には合わない。 ( B ) resented は「〜に憤慨した」という意味。業務指示の文脈には合わない。 ( C ) remained は「残った、〜のままだった」という意味。チームメンバーに何かをするよう促す文脈には合わない。 ( D ) 正解。reminded は「〜に思い出させた、リマインドした」という意味。マネージャーが提出期限を知らせる文意に合う。 覚え方のコツ remind の構文パターン2つを覚えましょう。① remind + 人 + to do（例：remind him to send the report）② remind + 人 + that + 節（例：remind everyone that the meeting starts at 10）。名詞形 reminder（リマインダー・催促状）は TOEIC Part7 でも頻出の語彙です。 例文 The manager sent an email to remind the team to update their project trackers by Friday. マネージャーは金曜日までにプロジェクト進捗表を更新するようチームにリマインドするメールを送った。 Please remind Mr. Tanaka that his flight departs at 7:30 a.m. tomorrow. 田中さんに明日の便が午前7時30分発であることをお伝えください。 A reminder notice was sent to all clients whose memberships were about to expire. 会員資格が間もなく失効する全クライアントにリマインダー通知が送られた。",
+      "tags": [
+        "語彙"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 358,
+      "number": 358
+    },
+    {
+      "id": "vocabulary-7-009",
+      "set_id": "vocabulary-7",
+      "set_number": 9,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-7-009",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/7",
+      "question": "The company recently ______ a partnership with a leading technology firm.",
+      "choices": [
+        "estimated",
+        "eliminated",
+        "elaborated",
+        "established"
+      ],
+      "answer": 4,
+      "explanation": "正解 D 「establish = 設立する、確立する」。会社は最近、大手テクノロジー企業とのパートナーシップを確立した。estimatedは「見積もった」、eliminatedは「排除した」、elaboratedは「詳しく述べた」。 詳しい解説 establish は他動詞で「設立する・確立する・築き上げる」という意味です。ビジネス英語では establish a company（会社を設立する）、establish a partnership（パートナーシップを築く）、establish a relationship（関係を構築する）のように広く使われます。本問では「a partnership with a leading technology firm（大手テクノロジー企業とのパートナーシップ）」という目的語から、正式な協力関係を構築したという文脈に合う動詞が必要です。 選択肢ごとの検討 ( A ) estimated は「見積もった、推定した」という意味。パートナーシップを「結ぶ」文脈には合わない。 ( B ) eliminated は「排除した、取り除いた」という意味。パートナーシップを「結ぶ」文脈には合わない。 ( C ) elaborated は「詳しく述べた」という意味。パートナーシップを「構築する」文脈には合わない。 ( D ) 正解。established は「設立した、確立した」という意味。テクノロジー企業とのパートナーシップを確立したという文意に合う。 覚え方のコツ establish の派生語：establishment（設立・機関）、established（確立された・老舗の）。頻出コロケーション：establish a company / a brand / a reputation / a procedure / guidelines。反意語は dissolve（解散する）や dismantle（解体する）です。 例文 The two companies established a joint venture to develop renewable energy solutions. 両社は再生可能エネルギーソリューションを開発するための合弁事業を設立した。 It took years to establish the brand as a leader in the premium skincare market. プレミアムスキンケア市場のリーダーとしてブランドを確立するには何年もかかった。 The new guidelines establish clear standards for data privacy and security across all departments. 新しいガイドラインは全部門にわたるデータプライバシーとセキュリティの明確な基準を定めています。",
+      "tags": [
+        "語彙"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 359,
+      "number": 359
+    },
+    {
+      "id": "vocabulary-7-010",
+      "set_id": "vocabulary-7",
+      "set_number": 10,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-7-010",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/7",
+      "question": "The human resources team organized an ______ event for newly hired employees.",
+      "choices": [
+        "origination",
+        "organization",
+        "orientation",
+        "obligation"
+      ],
+      "answer": 3,
+      "explanation": "正解 C 「orientation = オリエンテーション、新人研修」。人事チームは新入社員のためのオリエンテーションイベントを企画した。originationは「発生」、organizationは「組織」、obligationは「義務」。 詳しい解説 orientation は「オリエンテーション・新人向け研修・方向付け」という意味の名詞です。HR（人事）の文脈では、新入社員が会社の方針・文化・業務フローなどを把握するために受ける入社初期プログラムを指します。本問では「newly hired employees（新入社員）」向けの「event（イベント）」という文脈から、新入社員向けの導入研修を意味する orientation が最適です。語尾が -tion で終わる名詞が4つ並ぶ選択肢の中で、HR 文脈の知識が問われる問題です。 選択肢ごとの検討 ( A ) origination は「起源・発生・始まり」という意味です。「新入社員のための起源イベント」という表現は意味をなしません。 ( B ) organization は「組織・団体」という意味の名詞です。organized an organization event は同じ語根の繰り返しで、新入社員向けという目的も表せないため、この文には合いません。 ( C ) 正解。orientation は「新入社員向け導入研修・オリエンテーション」を意味し、newly hired employees（新入社員）のための event という文脈に完全に合致します。 ( D ) obligation は「義務・債務」という意味です。「新入社員のための義務イベント」という表現は不自然で、文意に合いません。 覚え方のコツ orientation の関連表現：orientation program / session（オリエンテーションプログラム）、new employee orientation（新入社員研修）、orientation materials（オリエンテーション資料）。TOEIC Part7 では HR 関連のメールや社内通知でこの語が頻繁に登場します。 例文 All new hires are required to attend a two-day orientation program in their first week. 全新入社員は最初の週に2日間のオリエンテーションプログラムへの参加が求められます。 The HR department prepared orientation materials covering company policies and benefits. 人事部門は会社の方針と福利厚生を網羅したオリエンテーション資料を準備した。 The orientation session gave new employees a chance to meet their colleagues and tour the facilities. オリエンテーションセッションで新入社員は同僚と顔合わせし、施設を見学する機会を得た。",
+      "tags": [
+        "語彙",
+        "人事"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 360,
+      "number": 360
+    },
+    {
+      "id": "vocabulary-7-011",
+      "set_id": "vocabulary-7",
+      "set_number": 11,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-7-011",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/7",
+      "question": "The consulting firm provided ______ recommendations for improving operational efficiency.",
+      "choices": [
+        "actionable",
+        "acoustic",
+        "adjacent",
+        "accountable"
+      ],
+      "answer": 1,
+      "explanation": "正解 A 「actionable = 実行可能な」。コンサルティング会社は業務効率改善のための実行可能な提言を提供した。adjacentは「隣接した」、acousticは「音響の」、accountableは「説明責任のある」。 詳しい解説 actionable は「すぐに行動に移せる・実行可能な」という意味の形容詞で、ビジネス英語では特に「実践的で具体的な（提言・データ・インサイト）」というニュアンスで使われます。actionable insights（実行可能なインサイト）、actionable recommendations（実行可能な勧告）のように、コンサルティング・経営改善の文脈で多用されます。TOEIC 高得点者が知っている語彙の一つで、difficulty 3 に位置づけられます。 選択肢ごとの検討 ( A ) 正解。actionable recommendations は「すぐに実行に移せる具体的な提言」という意味で、コンサルティング会社が業務改善策を提示するという文脈に最もふさわしい表現です。 ( B ) acoustic は「音響の・聴覚の」という意味の形容詞です。acoustic recommendations という表現は意味をなしません。 ( C ) adjacent は「隣接した・近接した」という意味の形容詞です。位置や場所の近さを表す語で、recommendations を修飾すると意味をなしません。 ( D ) accountable は「説明責任のある・（行動・結果に）責任を持つ」という意味です。通常 be accountable for...（〜の責任を負う）という形で使い、名詞 recommendations を修飾する用法は一般的ではありません。 覚え方のコツ actionable は現代のビジネス英語で非常に多用されるバズワードです。actionable data（活用可能なデータ）、actionable feedback（実践的なフィードバック）、actionable steps（具体的な手順）といったコロケーションを覚えましょう。TOEIC より実務英語で頻出ですが、900点レベルでは出題されることがあります。 例文 The consultant delivered a report with actionable recommendations to reduce operating costs. コンサルタントは運営コスト削減のための実行可能な勧告をまとめた報告書を提出した。 We need actionable data, not just general trends, to make informed business decisions. 適切なビジネス判断をするためには、一般的な傾向だけでなく活用可能なデータが必要です。 The workshop provided attendees with actionable strategies for improving team communication. ワークショップでは参加者にチームコミュニケーション改善のための具体的な戦略が提供された。",
+      "tags": [
+        "語彙"
+      ],
+      "difficulty": 3,
+      "difficulty_label": "応用",
+      "global_number": 361,
+      "number": 361
+    },
+    {
+      "id": "vocabulary-7-012",
+      "set_id": "vocabulary-7",
+      "set_number": 12,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-7-012",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/7",
+      "question": "The hotel ______ offers a complimentary breakfast for all registered guests.",
+      "choices": [
+        "chain",
+        "chance",
+        "chase",
+        "charm"
+      ],
+      "answer": 1,
+      "explanation": "正解 A 「hotel chain = ホテルチェーン」。そのホテルチェーンは全宿泊客に無料の朝食を提供している。charmは「魅力」、chaseは「追跡」、chanceは「機会」。 詳しい解説 hotel chain は「ホテルチェーン」を意味する複合名詞で、同一ブランドの下に複数のホテルを展開する経営形態を指します。chain は「連鎖・チェーン」という意味で、hotel chain のほか、restaurant chain（レストランチェーン）、retail chain（小売チェーン）のように使われます。本問では「offers a complimentary breakfast for all registered guests（全登録宿泊客に無料の朝食を提供する）」という文脈から、複数施設を持つ大規模な宿泊事業者を示す hotel chain が正解です。 選択肢ごとの検討 ( A ) 正解。hotel chain は「複数のホテルを展開するチェーン系列」を意味し、全宿泊客に朝食を提供するような統一サービスポリシーを持つ大規模ホテルグループを指します。 ( B ) chance は「機会・チャンス・確率」という意味の名詞です。hotel chance という表現は存在せず、ホテル業者を指す語としては不適切です。 ( C ) chase は「追跡・追いかけること」という意味の名詞・動詞です。hotel chase という表現は存在せず、文脈に全く合いません。 ( D ) charm は「魅力・魔力・お守り」という意味の名詞です。hotel charm という表現は意味をなしません。 覚え方のコツ chain を使った複合名詞：hotel chain（ホテルチェーン）、restaurant chain（レストランチェーン）、supply chain（サプライチェーン）、retail chain（小売チェーン）、chain store（チェーン店）。TOEIC では hospitality（おもてなし業）の話題とともに hotel chain がよく登場します。 例文 The international hotel chain operates more than 300 properties across 40 countries. その国際ホテルチェーンは40か国で300を超える施設を運営している。 Guests who are members of the hotel chain's loyalty program receive a 15% discount. ホテルチェーンのロイヤルティプログラム会員は15%の割引を受けられます。 The hotel chain recently acquired three boutique hotels to expand its portfolio. そのホテルチェーンは事業ポートフォリオを拡大するためにブティックホテル3軒を最近買収した。",
+      "tags": [
+        "語彙"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 362,
+      "number": 362
+    },
+    {
+      "id": "vocabulary-7-013",
+      "set_id": "vocabulary-7",
+      "set_number": 13,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-7-013",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/7",
+      "question": "The company decided to ______ its product range to include organic options.",
+      "choices": [
+        "diversify",
+        "distort",
+        "dissolve",
+        "diminish"
+      ],
+      "answer": 1,
+      "explanation": "正解 A 「diversify = 多様化する」。会社はオーガニック製品を含めるために製品ラインを多様化することを決定した。diminishは「減少する」、dissolveは「溶かす」、distortは「歪める」。 詳しい解説 diversify は「多様化する・種類を増やす」という意味の動詞で、ビジネス文脈では製品ラインや投資先を広げるという戦略的行動を指します。diversify a product range（製品ラインを多様化する）、diversify investments（投資を分散する）、diversify into new markets（新市場に多角展開する）のように使われます。本問では「to include organic options（オーガニック製品を含めるために）」という目的節から、製品の幅を広げるという文脈に合う動詞が必要です。 選択肢ごとの検討 ( A ) 正解。diversify its product range は「製品ラインを多様化する・商品の幅を広げる」という意味で、新しいカテゴリーを追加するビジネス戦略の文脈に最も適切です。 ( B ) distort は「歪める・ゆがませる」という意味です。「製品ラインを歪める」という表現は意味をなしません。 ( C ) dissolve は「溶かす・解散する」という意味です。「製品ラインを解散する」という文意は成立せず、ビジネス展開の文脈には合いません。 ( D ) diminish は「減少する・小さくなる」という意味の動詞です。「製品ラインを縮小する」という意味になり、オーガニック製品を追加するという文脈と正反対です。 覚え方のコツ diversify の名詞形は diversification（多様化・分散化）。関連語：diverse（多様な）、diversity（多様性）。ビジネス戦略の文脈：diversify revenue streams（収益源を多様化する）、diversification strategy（多角化戦略）。投資分野では分散投資の意味でも使われます。 例文 The food manufacturer decided to diversify its product line by introducing plant-based alternatives. その食品メーカーは植物性代替品を導入することで製品ラインを多様化することを決定した。 Investors are advised to diversify their portfolios to minimize risk. 投資家はリスクを最小化するためにポートフォリオを分散することを勧められる。 The retailer plans to diversify into the online marketplace to reach a wider customer base. その小売業者は幅広い顧客基盤にリーチするためにオンラインマーケットプレイスへの展開を計画している。",
+      "tags": [
+        "語彙"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 363,
+      "number": 363
+    },
+    {
+      "id": "vocabulary-7-014",
+      "set_id": "vocabulary-7",
+      "set_number": 14,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-7-014",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/7",
+      "question": "The ______ was signed by both parties after extensive negotiations.",
+      "choices": [
+        "memorandum",
+        "merchandise",
+        "mechanism",
+        "monument"
+      ],
+      "answer": 1,
+      "explanation": "正解 A 「memorandum = 覚書、メモランダム」。広範な交渉の後、覚書は両当事者によって署名された。mechanismは「仕組み」、merchandiseは「商品」、monumentは「記念碑」。 詳しい解説 memorandum は「覚書・メモランダム」を意味する名詞で、複数形は memoranda または memorandums です。ビジネス・法律の文脈では、当事者間で確認した事項や合意内容を書き留めた文書を指します。その範囲は、社内連絡の memo（略式の通達）から、正式に取り交わす memorandum of understanding（MOU、基本合意書）まで幅があります。本問では「signed by both parties after extensive negotiations（広範な交渉の末、両当事者によって署名された）」という文脈から、交渉結果を書面にして署名する対象、すなわち memorandum が正解です。 選択肢ごとの検討 ( A ) 正解。memorandum は「覚書・合意書」を意味する正式な文書で、「signed by both parties（両当事者に署名された）」という文脈に完全に合致します。 ( B ) merchandise は「商品・品物」という意味の名詞・動詞です。「交渉の後に署名された商品」という表現は文意として成立しません。 ( C ) mechanism は「仕組み・メカニズム・機構」という意味です。「両当事者に署名されたメカニズム」という表現は意味をなしません。 ( D ) monument は「記念碑・遺跡・偉業」という意味です。「交渉の後に署名された記念碑」という表現は意味をなしません。 覚え方のコツ memorandum の重要表現：memorandum of understanding（MOU、基本合意書）、internal memorandum（社内覚書）。省略形は memo で、社内文書を指す memo（備忘録・通達）として日常的に使われます。contracts 分野では MOU が国際ビジネスの報道でも頻出します。 例文 The two governments signed a memorandum of understanding on economic cooperation. 両国政府は経済協力に関する基本合意書に署名した。 Please distribute this memorandum to all department heads before the end of the day. 本日中にこの覚書を全部門長に配布してください。 A memorandum outlining the terms of the agreement was prepared by the legal team. 合意条件を概説した覚書が法務チームによって作成された。",
+      "tags": [
+        "語彙"
+      ],
+      "difficulty": 3,
+      "difficulty_label": "応用",
+      "global_number": 364,
+      "number": 364
+    },
+    {
+      "id": "vocabulary-7-015",
+      "set_id": "vocabulary-7",
+      "set_number": 15,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-7-015",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/7",
+      "question": "The supervisor ______ the importance of meeting project deadlines.",
+      "choices": [
+        "emphasized",
+        "empowered",
+        "emerged",
+        "embarked"
+      ],
+      "answer": 1,
+      "explanation": "正解 A 「emphasize = 強調する」。上司はプロジェクトの締め切りを守ることの重要性を強調した。empoweredは「権限を与えた」、embarkedは「乗り出した」、emergedは「現れた」。 詳しい解説 emphasize は他動詞で「強調する・重要性を訴える」という意味です。ビジネスや会議の文脈で The manager emphasized the importance of...（マネージャーは〜の重要性を強調した）という形がよく使われます。名詞形は emphasis（強調・重点）で、put emphasis on...（〜に重点を置く）という表現も重要です。本問では「the importance of meeting project deadlines（プロジェクト締め切りを守ることの重要性）」という目的語から、重要性を伝える動詞として emphasized が最適です。 選択肢ごとの検討 ( A ) 正解。emphasize は「〜を強調する・重要性を訴える」という意味で、「the importance of meeting deadlines（締め切りを守ることの重要性）」を目的語に取る文脈に完全に合います。 ( B ) empowered は empower（権限を与える・力を与える）の過去形です。「上司が重要性に権限を与えた」という文意は成立せず、本問の文構造とも合いません。 ( C ) emerged は emerge（現れる・明らかになる）の過去形で、目的語をとらない自動詞です。emerged the importance のように目的語を直接続けることはできません。 ( D ) embarked は embark（乗り込む・乗り出す）の過去形で、embark on / upon の形で使う自動詞です。the importance を目的語に直接続けることはできず、文が成立しません。 覚え方のコツ emphasize の名詞形 emphasis を使った表現も覚えましょう。place / put emphasis on...（〜に重点を置く）、with emphasis on quality（品質を重視して）。反意語は downplay（軽視する・過小評価する）。TOEIC Part7 のビジネス文書では、重要事項を強調する表現として頻出します。 例文 The CEO emphasized the need for all departments to reduce expenses this quarter. CEOは今四半期、全部門が経費を削減する必要性を強調した。 The training program places a strong emphasis on developing communication skills. その研修プログラムはコミュニケーションスキルの向上に強く重点を置いています。 The project manager emphasized that safety procedures must be followed at all times. プロジェクトマネージャーは安全手順を常に遵守しなければならないと強調した。",
+      "tags": [
+        "語彙"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 365,
+      "number": 365
+    },
+    {
+      "id": "vocabulary-7-016",
+      "set_id": "vocabulary-7",
+      "set_number": 16,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-7-016",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/7",
+      "question": "The software update is designed to ______ the user experience on mobile devices.",
+      "choices": [
+        "organize",
+        "optimize",
+        "originate",
+        "oscillate"
+      ],
+      "answer": 2,
+      "explanation": "正解 B 「optimize = 最適化する」。ソフトウェアアップデートはモバイルデバイスでのユーザー体験を最適化するために設計されている。organizeは「整理する」、originateは「発生する」、oscillateは「揺れ動く」。 詳しい解説 optimize は他動詞で「最適化する・最大限に活用する」という意味です。IT・ビジネス分野では optimize a system / process / workflow（システム・プロセス・ワークフローを最適化する）、optimize for mobile（モバイル向けに最適化する）のように使われます。本問では「the user experience on mobile devices（モバイルデバイスでのユーザー体験）」という目的語と「is designed to（〜するために設計されている）」という文構造から、技術的な改善を表す動詞として optimize が最適です。 選択肢ごとの検討 ( A ) organize は「整理する・組織する」という意味です。「ユーザー体験を整理する」という表現も一応成立しますが、ソフトウェアアップデートが「設計されている」目的として optimize の方が圧倒的に自然です。 ( B ) 正解。optimize はIT・ソフトウェアの文脈で「最適化する・パフォーマンスを最大化する」という意味で使われ、user experience（UX）を向上させるという目的に最も合う動詞です。 ( C ) originate は「起源を持つ・始まる」という意味で、通常自動詞として使われます。「ユーザー体験を発生させる」という他動詞用法は一般的ではありません。 ( D ) oscillate は「振動する・揺れ動く」という意味の技術的な語です。「ユーザー体験を揺れ動かす」という表現は意味をなしません。 覚え方のコツ optimize の派生語：optimization（最適化）、optimal（最適な）、optimum（最適値・最適の）。IT 分野の頻出コロケーション：optimize performance / search results / loading speed / resource allocation。SEO（検索エンジン最適化）は Search Engine Optimization の略です。 例文 The engineering team worked to optimize the app's loading speed for users on slow connections. エンジニアリングチームは低速接続ユーザー向けにアプリの読み込み速度を最適化するよう取り組んだ。 Businesses must continuously optimize their supply chains to remain competitive. 企業は競争力を維持するためにサプライチェーンを継続的に最適化しなければならない。 The website was optimized for mobile devices after a surge in smartphone traffic. スマートフォンからのトラフィック急増を受け、ウェブサイトはモバイルデバイス向けに最適化された。",
+      "tags": [
+        "語彙",
+        "IT"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 366,
+      "number": 366
+    },
+    {
+      "id": "vocabulary-7-017",
+      "set_id": "vocabulary-7",
+      "set_number": 17,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-7-017",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/7",
+      "question": "The ______ center processes over 500 customer calls per day.",
+      "choices": [
+        "calm",
+        "care",
+        "case",
+        "call"
+      ],
+      "answer": 4,
+      "explanation": "正解 D 「call center = コールセンター」。コールセンターは1日500件以上の顧客からの電話を処理している。 詳しい解説 call center は「コールセンター」を意味する複合名詞で、顧客からの電話（call）を一括して受け付け・対応する施設や部門を指します。近年は電話だけでなくメールやチャットも扱う contact center という表現も普及しています。本問では「processes over 500 customer calls per day（1日500件以上の顧客からの電話を処理する）」という文脈から、大量の電話対応を専門に行う施設を指す call center が正解です。 選択肢ごとの検討 ( A ) calm は「穏やかな・静かな」という意味の形容詞・動詞です。calm center という表現は存在せず、施設名としては機能しません。 ( B ) care は「世話・ケア」という意味の名詞・動詞です。care center（ケアセンター）という表現は医療・介護の文脈では使われますが、顧客電話対応の文脈では call center が正しい表現です。 ( C ) case は「事例・ケース・箱」という意味の名詞です。case center という表現は存在せず、この文脈には合いません。 ( D ) 正解。call center は顧客からの電話を受け付けて対応する専用施設を指し、「500件以上の電話を処理する」という文脈に完全に合致します。 覚え方のコツ call center の関連語：call center agent / representative（コールセンター担当者）、inbound call（着信）、outbound call（発信）、contact center（コンタクトセンター）。TOEIC Part7 では顧客対応の状況について書かれたメールや告知文が頻出で、call center への連絡を促す表現がよく使われます。 例文 The call center operates 24 hours a day, seven days a week, to assist customers worldwide. コールセンターは世界中の顧客を支援するために年中無休、24時間稼働しています。 Customer satisfaction scores at the call center improved after the new training program was introduced. 新しい研修プログラム導入後、コールセンターの顧客満足度スコアが向上した。 The company plans to expand its call center operations by hiring 200 additional staff. 同社はスタッフをさらに200名採用してコールセンターの業務を拡大する計画です。",
+      "tags": [
+        "語彙"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 367,
+      "number": 367
+    },
+    {
+      "id": "vocabulary-7-018",
+      "set_id": "vocabulary-7",
+      "set_number": 18,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-7-018",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/7",
+      "question": "The company's ______ to quality has earned it numerous industry awards.",
+      "choices": [
+        "compartment",
+        "commitment",
+        "compliment",
+        "contentment"
+      ],
+      "answer": 2,
+      "explanation": "正解 B 「commitment = 取り組み、献身」。品質への取り組みが会社に数々の業界賞をもたらした。compartmentは「区画」、complimentは「褒め言葉」、contentmentは「満足」。 詳しい解説 commitment は「取り組み・誓約・献身・約束」という意味の名詞です。ビジネス英語では commitment to quality（品質への取り組み）、commitment to excellence（卓越性への献身）、show commitment（取り組みを示す）のように使われます。本問では「commitment to quality has earned it numerous industry awards（品質への取り組みが多数の業界賞をもたらした）」という文脈で、企業姿勢を示す語として commitment が最適です。commitment to ... という前置詞句も TOEIC で頻出です。 選択肢ごとの検討 ( A ) compartment は「区画・仕切り・コンパートメント」という意味の名詞です。compartment to quality という表現は存在せず、文意が成立しません。 ( B ) 正解。commitment to quality は「品質への取り組み・品質へのこだわり」という意味で、企業が業界賞を受賞するような姿勢を表す表現として最もふさわしいです。 ( C ) compliment は「褒め言葉・称賛」という意味の名詞です。compliment to quality という表現は意味をなしません。また compliment と complement（補完するもの）、complimentary（無料の・称賛の）との混同も注意が必要です。 ( D ) contentment は「満足・充足感」という意味の名詞です。contentment to quality という表現は存在せず、品質に対する企業姿勢を表す語としては不適切です。 覚え方のコツ commitment の関連表現：show / demonstrate commitment（取り組みを示す）、commitment to customer satisfaction（顧客満足への取り組み）、make a commitment（約束する・誓約する）。動詞形 commit は commit to doing（〜することを約束する）という形で TOEIC Part5 にも登場します。 例文 The company's commitment to environmental sustainability has attracted eco-conscious consumers. 環境持続可能性への取り組みが、環境意識の高い消費者を引きつけています。 Management praised the team for its commitment to delivering the project ahead of schedule. 経営陣はプロジェクトを予定より早く納品しようとするチームの取り組みを称えた。 Our commitment to providing quality service is reflected in our consistently high customer ratings. 質の高いサービスを提供するという取り組みは、一貫して高い顧客評価に反映されています。",
+      "tags": [
+        "語彙"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 368,
+      "number": 368
+    },
+    {
+      "id": "vocabulary-7-019",
+      "set_id": "vocabulary-7",
+      "set_number": 19,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-7-019",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/7",
+      "question": "Travelers should ______ their hotel reservations at least 24 hours in advance.",
+      "choices": [
+        "confine",
+        "confront",
+        "confirm",
+        "confuse"
+      ],
+      "answer": 3,
+      "explanation": "正解 C 「confirm = 確認する」。旅行者は少なくとも24時間前にホテルの予約を確認すべきである。confineは「制限する」、confuseは「混乱させる」、confrontは「直面する」。 詳しい解説 confirm は他動詞で「確認する・確かめる・承認する」という意味です。ビジネスや旅行の文脈では confirm a reservation / booking（予約を確認する）、confirm attendance（出席を確認する）、confirm receipt（受領を確認する）のように使われます。本問では「their hotel reservations at least 24 hours in advance（少なくとも24時間前にホテルの予約を）」という目的語と文脈から、予約の事前確認を促す confirm が正解です。 選択肢ごとの検討 ( A ) confine は「閉じ込める・制限する」という意味の動詞です。「ホテルの予約を制限する」という文意は成立しません。 ( B ) confront は「直面する・対峙する」という意味の動詞です。「ホテルの予約に直面する」という表現は不自然で、この文脈では使われません。 ( C ) 正解。confirm a reservation は「予約を確認する」という旅行・ホテル業界の定番表現で、「at least 24 hours in advance（少なくとも24時間前に）」という時間的条件とも自然に合います。 ( D ) confuse は「混乱させる・困惑させる」という意味の動詞です。「ホテルの予約を混乱させる」という表現は意味をなしません。 覚え方のコツ confirm の関連表現：confirmation（確認・確認書）、confirmation number（確認番号）、confirm in writing（書面で確認する）、please confirm receipt（受領をご確認ください）。TOEIC Part7 のメール問題では「Please confirm your attendance by...（〜までに出席をご確認ください）」という表現が頻出です。 例文 Please confirm your reservation by calling the hotel directly at least 48 hours before arrival. 到着の少なくとも48時間前に直接ホテルに電話して予約を確認してください。 The HR department sent an email asking employees to confirm their attendance at the training session. 人事部門は研修への出席を確認するよう従業員にメールを送った。 We will send a confirmation number to your email address once the booking is complete. 予約完了後、確認番号をメールアドレスにお送りします。",
+      "tags": [
+        "語彙"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 369,
+      "number": 369
+    },
+    {
+      "id": "vocabulary-7-020",
+      "set_id": "vocabulary-7",
+      "set_number": 20,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-7-020",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/7",
+      "question": "The quality control team found that the ______ rate had decreased significantly.",
+      "choices": [
+        "recollection",
+        "reception",
+        "recreation",
+        "rejection"
+      ],
+      "answer": 4,
+      "explanation": "正解 D 「rejection rate = 不良率、不合格率」。品質管理チームは不良率が大幅に減少したことを発見した。receptionは「受付」、recreationは「レクリエーション」、recollectionは「回想」。 詳しい解説 rejection rate は「不良品率・不合格率・却下率」を意味する複合名詞です。製造業では検査で不合格となった製品の割合を指し、quality control（品質管理）の重要指標です。本問では「quality control team（品質管理チーム）」が「found that the ______ rate had decreased significantly（〜の率が大幅に減少したことを発見した）」という文脈から、品質管理指標として rejection rate が最適です。 選択肢ごとの検討 ( A ) recollection は「記憶・回想」という意味の名詞です。recollection rate という表現は存在せず、品質管理文脈には合いません。 ( B ) reception は「受付・歓迎・(電波の)受信」という意味です。reception rate（受信率）という表現は通信分野で使われますが、品質管理チームが追跡する指標としては不自然です。 ( C ) recreation は「レクリエーション・気晴らし」という意味です。recreation rate という表現は一般的ではなく、製造の品質管理文脈には全く合いません。 ( D ) 正解。rejection rate は「不良品率・不合格率」を意味し、品質管理チームが追跡・改善を目指す重要指標として文脈に完全に合います。 覚え方のコツ 製造・品質管理の頻出語：rejection rate（不良品率）、defect rate（欠陥率）、quality control / QC（品質管理）、inspection（検査）、compliance（基準への準拠）。TOEIC では製造業を舞台にした Part7 の表やレポート問題で数値・率に関する語が頻出します。 例文 The new production process reduced the rejection rate from 5 percent to less than 1 percent. 新しい生産プロセスにより、不良品率が5パーセントから1パーセント未満に低下した。 Regular quality inspections are essential to keeping the rejection rate low. 不良品率を低く保つためには定期的な品質検査が不可欠です。 The quality control team monitors rejection rates daily to identify any emerging issues. 品質管理チームは新たな問題を特定するために不良品率を毎日監視しています。",
+      "tags": [
+        "語彙"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 370,
+      "number": 370
+    },
+    {
+      "id": "vocabulary-7-021",
+      "set_id": "vocabulary-7",
+      "set_number": 21,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-7-021",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/7",
+      "question": "The CEO will ______ the keynote speech at the annual technology summit.",
+      "choices": [
+        "descend",
+        "deliver",
+        "deviate",
+        "deprive"
+      ],
+      "answer": 2,
+      "explanation": "正解 B 「deliver a speech = スピーチをする」。CEOは年次テクノロジーサミットで基調講演を行う。descendは「下る」、deviateは「逸脱する」、depriveは「奪う」。 詳しい解説 deliver は多義動詞ですが、ビジネス・イベントの文脈では deliver a speech / presentation / keynote address（スピーチ・プレゼン・基調講演を行う）という使い方が重要です。「届ける」という意味の他に、「（言葉・内容を）伝える・行う」という意味もあります。本問では「the keynote speech at the annual technology summit（年次テクノロジーサミットでの基調講演）」という目的語から、公式な場でスピーチを行うという文脈に合う deliver が正解です。 選択肢ごとの検討 ( A ) descend は「下る・降りる」という意味の動詞です。階段や坂を下る場面で使い、the keynote speech を目的語にすると意味をなしません。 ( B ) 正解。deliver a speech / keynote は「スピーチ・基調講演を行う」という意味の定型表現で、CEO がサミットで公式に講演するという文脈に最も適切です。 ( C ) deviate は「逸脱する・外れる」という意味の自動詞で、通常 deviate from...（〜から逸脱する）という形を取ります。「基調講演から逸脱する」という意味にはなりますが、「行う」という文意とは合いません。 ( D ) deprive は「奪う・剥奪する」という意味で、deprive + 人 + of...（人から〜を奪う）という構文をとります。「基調講演を奪う」という表現は文意として不自然です。 覚え方のコツ deliver の多義性を整理しましょう。① 配達する（deliver a package）② スピーチ・プレゼンを行う（deliver a speech / presentation）③ 成果を出す（deliver results）④ 約束を果たす（deliver on a promise）。名詞形 delivery も「配達」と「プレゼンのやり方・話し方」の両方の意味で使われます。 例文 The chairwoman will deliver her opening remarks at the start of the conference. 議長は会議の冒頭で開会の挨拶を述べる予定です。 Mr. Watanabe delivered an inspiring presentation on innovation in the automotive industry. 渡辺氏は自動車産業におけるイノベーションについて感動的なプレゼンテーションを行った。 The company has consistently delivered strong financial results over the past five years. 同社はここ5年間、一貫して力強い財務成果を上げてきた。",
+      "tags": [
+        "語彙"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 371,
+      "number": 371
+    },
+    {
+      "id": "vocabulary-7-022",
+      "set_id": "vocabulary-7",
+      "set_number": 22,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-7-022",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/7",
+      "question": "The shipment was ______ due to severe weather conditions in the region.",
+      "choices": [
+        "delegated",
+        "deleted",
+        "delighted",
+        "delayed"
+      ],
+      "answer": 4,
+      "explanation": "正解 D 「delay = 遅延させる」。その地域の悪天候のため出荷が遅延した。deletedは「削除された」、delegatedは「委任された」、delightedは「喜んだ」。 詳しい解説 delay は「遅らせる・遅延する」という意味の動詞です。受動態 be delayed（遅れる・遅延する）の形が特に頻出で、The shipment was delayed（出荷が遅延した）、The flight was delayed（フライトが遅れた）のように使われます。本問では「due to severe weather conditions（悪天候のため）」という理由節から、外的要因による遅延を表す delayed が正解です。名詞形 delay（遅延）も「without delay（遅滞なく）」「cause a delay（遅延を引き起こす）」と覚えておきましょう。 選択肢ごとの検討 ( A ) delegated は delegate（委任する・代表者として派遣する）の過去分詞です。「出荷が委任された」という表現は不自然です。 ( B ) deleted は delete（削除する）の過去分詞です。「出荷が削除された」という表現は意味をなしません。 ( C ) delighted は delight（喜ばせる）の過去分詞で、形容詞として「喜んだ・うれしい」という意味で使います。「出荷が喜んだ」という表現は意味をなしません。 ( D ) 正解。was delayed は「遅延した・遅れた」という受動態で、悪天候という外的要因により出荷が遅れたという文脈に完全に合います。 覚え方のコツ delay の関連表現：cause a delay（遅延を引き起こす）、without delay（遅滞なく）、due to delays（遅延のため）、delay in delivery（配送の遅延）、shipping delay（出荷遅延）。TOEIC Part7 では物流・配送トラブルのメールで「We regret to inform you that your shipment has been delayed.」という表現がよく登場します。 例文 The delivery was delayed by three days due to a customs inspection at the port. 港での税関検査により、配送が3日間遅延した。 We apologize for any inconvenience caused by the unexpected delay in processing your order. ご注文処理の予期せぬ遅延によるご不便をお詫び申し上げます。 Passengers were informed that their flight had been delayed due to a technical issue. 乗客は技術的な問題によりフライトが遅延したことを知らされた。",
+      "tags": [
+        "語彙",
+        "物流・貿易"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 372,
+      "number": 372
+    },
+    {
+      "id": "vocabulary-7-023",
+      "set_id": "vocabulary-7",
+      "set_number": 23,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-7-023",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/7",
+      "question": "The bank offers competitive interest rates on ______ accounts.",
+      "choices": [
+        "savings",
+        "solving",
+        "serving",
+        "sewing"
+      ],
+      "answer": 1,
+      "explanation": "正解 A 「savings account = 普通預金口座」。銀行は普通預金口座に競争力のある金利を提供している。 詳しい解説 savings account は「普通預金口座・貯蓄口座」を意味する複合名詞で、元本を預けて利子を受け取るタイプの銀行口座を指します。金融の文脈では interest rates on savings accounts（普通預金口座の金利）、open a savings account（普通預金口座を開設する）のように使われます。本問では「competitive interest rates（競争力のある金利）」という表現から、利息を生む預金口座として savings account が正解です。 選択肢ごとの検討 ( A ) 正解。savings account は「普通預金口座・貯蓄口座」を意味し、「interest rates（金利）」と組み合わせた文脈に完全に合致します。銀行が提供する代表的な金融商品です。 ( B ) solving は solve（解決する）の現在分詞です。solving account という表現は存在せず、金融文脈では機能しません。 ( C ) serving は serve（サービスする・提供する）の現在分詞または名詞（1人前）です。serving account という表現は存在せず、銀行口座の種類として使われません。 ( D ) sewing は「縫製・裁縫」という意味の名詞・形容詞です。sewing account という表現は存在せず、銀行の文脈には全く合いません。 覚え方のコツ 銀行口座の種類：savings account（普通預金口座・貯蓄口座）、checking account（当座預金口座）、current account（当座預金口座、英国英語）、money market account（マネーマーケット口座）。TOEIC では banking の話題で interest rate（金利）、deposit（預金）、withdrawal（引き出し）も頻出です。 例文 Open a savings account today and start earning interest on your deposits immediately. 本日普通預金口座を開設し、すぐに預金の利息を受け取り始めましょう。 The bank raised interest rates on savings accounts to attract more depositors. 銀行は預金者をさらに呼び込むため普通預金口座の金利を引き上げた。 Transferring funds between your checking and savings accounts can be done instantly online. 当座預金口座と普通預金口座間の資金移動はオンラインで即座に行えます。",
+      "tags": [
+        "語彙"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 373,
+      "number": 373
+    },
+    {
+      "id": "vocabulary-7-024",
+      "set_id": "vocabulary-7",
+      "set_number": 24,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-7-024",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/7",
+      "question": "The company has ______ implemented a remote work policy for all employees.",
+      "choices": [
+        "sumptuously",
+        "successfully",
+        "superstitiously",
+        "suspiciously"
+      ],
+      "answer": 2,
+      "explanation": "正解 B 「successfully = 成功裡に」。会社は全従業員を対象とするリモートワーク方針を成功裡に導入した。superstitiouslyは「迷信的に」、sumptuouslyは「豪華に」、suspiciouslyは「疑わしく」。 詳しい解説 successfully は形容詞 successful（成功した）の副詞形で「うまく・成功裡に」という意味です。ビジネス文書では successfully implemented（成功裡に導入した）、successfully completed（無事完了した）、successfully launched（成功裡に立ち上げた）のように動詞を修飾する形で頻出します。本問では「implemented a remote work policy（リモートワーク方針を導入した）」という動詞句を修飾する副詞として successfully が最適です。 選択肢ごとの検討 ( A ) sumptuously は「豪華に・贅沢に」という意味の副詞で、食事や装飾の様子を表します。「豪華にリモートワーク方針を導入した」は意味をなしません。 ( B ) 正解。successfully implemented は「成功裡に導入した」という意味で、会社がリモートワーク方針をうまく導入できたという文脈に最も適切です。 ( C ) superstitiously は「迷信的に・迷信深く」という意味の副詞です。「迷信的にリモートワーク方針を導入した」は意味をなしません。 ( D ) suspiciously は「疑わしく・不審に」という意味の副詞です。「疑わしくリモートワーク方針を導入した」という表現は意味をなしません。 覚え方のコツ successfully と混同しやすい副詞：successively（連続して）、sufficiently（十分に）、subsequently（その後）、substantially（大幅に）。いずれも su- で始まりますが、成否を表すのは successfully だけです。TOEIC Part5 の副詞選択問題で頻出のパターンです。 例文 The IT team successfully migrated all company data to the new cloud platform. ITチームはすべての社内データを新しいクラウドプラットフォームに成功裡に移行した。 The new product was successfully introduced in three international markets simultaneously. 新製品は3つの国際市場で同時に成功裡に導入された。 The company successfully negotiated a contract extension with its largest supplier. 同社は最大のサプライヤーとの契約延長を成功裡に交渉した。",
+      "tags": [
+        "語彙",
+        "人事"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 374,
+      "number": 374
+    },
+    {
+      "id": "vocabulary-7-025",
+      "set_id": "vocabulary-7",
+      "set_number": 25,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-7-025",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/7",
+      "question": "The lease includes a ______ for annual rent increases of up to three percent.",
+      "choices": [
+        "progression",
+        "profession",
+        "provision",
+        "promotion"
+      ],
+      "answer": 3,
+      "explanation": "正解 C 「provision = 条項、規定」。賃貸契約には年間最大3％の家賃引き上げに関する条項が含まれている。professionは「職業」、progressionは「進行」、promotionは「昇進」。 詳しい解説 provision は「条項・規定・準備・備蓄」という多義の名詞です。法律・契約の文脈では「契約書や法律の中に盛り込まれた特定の取り決め（条項）」という意味で使われ、a provision for...（〜に関する条項）という形が典型的です。本問では「lease（賃貸契約）」に含まれる「annual rent increases（年間家賃引き上げ）に関する規定」という文脈から、法的文書の条項を意味する provision が正解です。 選択肢ごとの検討 ( A ) progression は「進行・前進・昇進」という意味の名詞です。「年間家賃引き上げに関する進行」という表現は契約書の文脈では不自然です。 ( B ) profession は「職業・専門職」という意味の名詞です。「年間家賃引き上げに関する職業」という表現は意味をなしません。 ( C ) 正解。provision は「（契約・法律の）条項・規定」を意味し、a provision for annual rent increases（年間家賃引き上げに関する条項）という表現は契約書の文脈で自然かつ適切です。 ( D ) promotion は「昇進・宣伝・販促」という意味の名詞です。「年間家賃引き上げに関する昇進」という表現は意味をなしません。 覚え方のコツ provision の多義性に注意しましょう。① 法律・契約の条項（a provision in the contract）② 供給・提供（provision of services）③ 食糧・補給品（この意味では通常 provisions と複数形で使う）。TOEIC では契約書の文脈でよく出題されます。ただし条項の意味でも the provisions of the contract のように複数形は普通に使われるので、複数形だから食糧、と決めつけないでください。 例文 The contract includes a provision that allows either party to terminate the agreement with 30 days' notice. 契約には30日前通知でいずれの当事者も契約を解除できるという条項が含まれている。 Under the provisions of the new law, all employers must provide paid sick leave. 新法の条項のもと、すべての雇用主は有給の病気休暇を提供しなければならない。 The insurance policy has a provision covering damage caused by natural disasters. 保険証書には自然災害による損害をカバーする条項がある。",
+      "tags": [
+        "語彙",
+        "法務・契約"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 375,
+      "number": 375
+    },
+    {
+      "id": "vocabulary-8-001",
+      "set_id": "vocabulary-8",
+      "set_number": 1,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-8-001",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/8",
+      "question": "The company plans to ______ its market share in the Asia-Pacific region.",
+      "choices": [
+        "expand",
+        "expend",
+        "expose",
+        "express"
+      ],
+      "answer": 1,
+      "explanation": "正解 A 「expand = 拡大する」。会社はアジア太平洋地域での市場シェアを拡大する予定だ。expendは「費やす」、exposeは「さらす」、expressは「表現する」。 詳しい解説 expand は「拡大する・拡張する・広げる」という意味の動詞です。ビジネス文脈では expand market share（市場シェアを拡大する）、expand operations（事業を拡大する）、expand into new markets（新市場に進出する）のように頻繁に使われます。本問では「its market share in the Asia-Pacific region（アジア太平洋地域の市場シェア）」という目的語から、事業の成長・拡大を示す expand が正解です。 選択肢ごとの検討 ( A ) 正解。expand market share は「市場シェアを拡大する」というビジネス戦略の定番表現で、企業が新たな地域での存在感を高めるという文脈に最も適切です。 ( B ) expend は「（費用・エネルギーを）費やす・消費する」という意味の動詞です。「市場シェアを費やす」という文意は成立しません。expand と綴りが似ているため注意が必要です。 ( C ) expose は「さらす・暴露する」という意味の動詞です。「市場シェアをさらす」という表現は意味をなしません。 ( D ) express は「表現する・急行の」という意味の動詞・形容詞です。「市場シェアを表現する」という表現は文意として不自然です。 覚え方のコツ expand の派生語：expansion（拡張・拡大）、expansive（広大な・開放的な）。ビジネス戦略の頻出表現：expand into new markets（新市場に参入する）、expand the product line（製品ラインを拡充する）、rapid expansion（急速な拡大）。expand と expend（費やす）の混同に注意してください。 例文 The retail chain plans to expand into Southeast Asia by opening 50 new stores over the next three years. その小売チェーンは今後3年間で50店舗を新規出店し、東南アジアに進出する計画です。 Customer demand encouraged the company to expand its range of eco-friendly products. 顧客需要に後押しされ、同社は環境に優しい製品ラインを拡充した。 The startup expanded rapidly after receiving significant venture capital funding. そのスタートアップは多額のベンチャーキャピタル資金を調達した後、急速に拡大した。",
+      "tags": [
+        "語彙"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 376,
+      "number": 376
+    },
+    {
+      "id": "vocabulary-8-002",
+      "set_id": "vocabulary-8",
+      "set_number": 2,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-8-002",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/8",
+      "question": "The IT team conducted a ______ assessment of the company's cybersecurity measures.",
+      "choices": [
+        "thorough",
+        "thrifty",
+        "thirsty",
+        "thankful"
+      ],
+      "answer": 1,
+      "explanation": "正解 A 「thorough = 徹底的な」。IT部門は会社のサイバーセキュリティ対策の徹底的な評価を実施した。thirstyは「のどが渇いた」、thankfulは「感謝している」、thriftyは「倹約な」。 詳しい解説 thorough は「徹底的な・念入りな・完全な」という意味の形容詞です。ビジネス文書では a thorough assessment（徹底的な評価）、a thorough review（念入りな見直し）、a thorough investigation（徹底した調査）のように、物事を細部まで丁寧に行うというニュアンスを持ちます。本問では「cybersecurity measures（サイバーセキュリティ対策）の assessment（評価）」という文脈から、IT 監査・審査の性質を表す thorough が正解です。 選択肢ごとの検討 ( A ) 正解。thorough assessment は「徹底的な評価・詳細な審査」という意味で、IT チームがサイバーセキュリティ対策を細部まで入念に評価するという文脈に最も適切です。 ( B ) thrifty は「倹約な・節約上手な」という意味の形容詞で、人の性格や購買行動を表します。assessment を修飾する語としては不適切です。 ( C ) thirsty は「のどが渇いた・渇望している」という意味の形容詞です。人や生き物の状態を表す語で、assessment を修飾すると意味をなしません。 ( D ) thankful は「感謝している」という意味の形容詞で、通常 be thankful for...（〜に感謝する）という形で使います。名詞 assessment を修飾する用法は不自然です。 覚え方のコツ thorough の副詞形は thoroughly（徹底的に）で、他の選択肢との区別が重要です。thorough（徹底的な）、thirsty（のどが渇いた）、thankful（感謝している）、thrifty（倹約な）はいずれも th- で始まります。TOEIC では thorough review / inspection / analysis が頻出コロケーションです。 例文 A thorough review of the financial statements revealed several discrepancies. 財務諸表の徹底的な見直しにより、いくつかの不一致が判明した。 The auditing firm conducted a thorough examination of the company's internal controls. 監査法人は会社の内部統制について徹底的な検査を実施した。 We recommend a thorough background check for all candidates before making a hiring decision. 採用決定前に全候補者について徹底的な身元調査を実施することをお勧めします。",
+      "tags": [
+        "語彙"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 377,
+      "number": 377
+    },
+    {
+      "id": "vocabulary-8-003",
+      "set_id": "vocabulary-8",
+      "set_number": 3,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-8-003",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/8",
+      "question": "The customer filed a ______ about the defective product she received.",
+      "choices": [
+        "complaint",
+        "completion",
+        "compliment",
+        "complement"
+      ],
+      "answer": 1,
+      "explanation": "正解 A 「complaint = 苦情」。顧客は受け取った欠陥製品について苦情を申し立てた。complimentは「褒め言葉」、complementは「補完物」、completionは「完成」。 詳しい解説 complaint は「苦情・クレーム・訴え」という意味の名詞です。ビジネスや顧客対応の文脈では file a complaint（苦情を申し立てる）、handle a complaint（苦情を処理する）、receive a complaint（苦情を受ける）のように使われます。本問では「filed a ______ about the defective product（欠陥製品について〜を申し立てた）」という文構造から、否定的な意見を公式に表明する complaint が正解です。compliment（褒め言葉）との混同が典型的な誤りです。 選択肢ごとの検討 ( A ) 正解。file a complaint は「苦情を申し立てる・クレームを入れる」という意味で、欠陥製品を受け取った顧客が行う行動として最も自然な表現です。 ( B ) completion は「完成・完了」という意味の名詞です。「欠陥製品について完成を申し立てた」という表現は意味をなしません。 ( C ) compliment は「褒め言葉・賞賛」という意味の名詞です。「欠陥製品について褒め言葉を申し立てた」という表現は文意と正反対で、complaint との混同が最もよくある誤りです。 ( D ) complement は「補完するもの・補足」という意味の名詞です。「欠陥製品について補完物を申し立てた」という表現は意味をなしません。 覚え方のコツ 混同しやすい3語を整理しましょう。complaint（苦情）、compliment（褒め言葉）、complement（補完するもの）。さらに complimentary（無料の・称賛の）と complementary（補完的な）も TOEIC で狙われます。「complaint → com-PLAIN（平坦でない・不満）」とイメージで覚えると効果的です。 例文 The customer filed a formal complaint about the long wait time at the service counter. 顧客はサービスカウンターでの長い待ち時間について正式なクレームを申し立てた。 Our customer service team handles all complaints within 24 hours of receiving them. 当社のカスタマーサービスチームは受領から24時間以内にすべてのクレームに対応します。 Despite receiving several complaints, the manager failed to take corrective action. 複数のクレームを受けたにもかかわらず、マネージャーは是正措置を取らなかった。",
+      "tags": [
+        "語彙"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 378,
+      "number": 378
+    },
+    {
+      "id": "vocabulary-8-004",
+      "set_id": "vocabulary-8",
+      "set_number": 4,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-8-004",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/8",
+      "question": "The board of directors will ______ the proposed merger at next week's meeting.",
+      "choices": [
+        "discuss",
+        "disperse",
+        "display",
+        "dispose"
+      ],
+      "answer": 1,
+      "explanation": "正解 A 「discuss = 議論する」。取締役会は来週の会議で提案された合併について議論する。disperseは「散らす」、displayは「展示する」、disposeは「処分する」。 詳しい解説 discuss は他動詞で「議論する・話し合う」という意味です。重要な点は discuss の後には直接目的語を置き、discuss about とは言わない点です（例：discuss the issue ○ / discuss about the issue ×）。ビジネス文脈では discuss a proposal（提案について話し合う）、discuss the budget（予算について議論する）のように使われます。本問では「the proposed merger（提案された合併）」という目的語と「at next week's meeting（来週の会議で）」という場面設定から discuss が正解です。 選択肢ごとの検討 ( A ) 正解。discuss は「〜について話し合う・議論する」という意味の他動詞で、取締役会が会議で合併案を検討するという文脈に完全に合います。 ( B ) disperse は「散らす・分散させる」という意味の動詞です。人の群れや物質などに使い、「合併を散らす」という表現は意味をなしません。 ( C ) display は「展示する・表示する」という意味の動詞です。「合併を展示する」という表現は意味をなしません。 ( D ) dispose は「処分する・捨てる」という意味の動詞です。「合併を処分する」という表現は意味をなしません。 覚え方のコツ discuss の使い方の注意点：discuss は他動詞なので discuss about〜とは言いません（× discuss about the issue → ○ discuss the issue）。名詞形 discussion（議論・討議）も重要で、have a discussion about...（〜について議論する）という形も覚えましょう。TOEIC Part7 のメールでは Please feel free to discuss this matter with your team. のような表現が頻出です。 例文 The management team will discuss the quarterly results during Thursday's board meeting. 経営チームは木曜日の取締役会で四半期業績について議論する予定です。 We scheduled a call to discuss the terms of the new supply agreement. 新しい供給契約の条件について話し合うための電話を設定した。 Employees are encouraged to discuss any workplace concerns with their direct supervisors. 従業員は職場に関するあらゆる懸念を直属の上司と話し合うことを奨励されている。",
+      "tags": [
+        "語彙"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 379,
+      "number": 379
+    },
+    {
+      "id": "vocabulary-8-005",
+      "set_id": "vocabulary-8",
+      "set_number": 5,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-8-005",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/8",
+      "question": "The pharmaceutical company invested heavily in research and ______.",
+      "choices": [
+        "deployment",
+        "development",
+        "department",
+        "departure"
+      ],
+      "answer": 2,
+      "explanation": "正解 B 「research and development = 研究開発」。製薬会社は研究開発に多額の投資をした。deploymentは「展開」、departmentは「部門」、departureは「出発」。 詳しい解説 research and development は「研究開発（R&D）」を意味する複合表現で、新製品・新技術・新サービスの創出を目的とした企業活動を指します。特に製薬・IT・製造業で重要な概念です。本問の空欄は research and ______（研究と〇〇）という形で、「研究」と対になる語として development（開発）が正解です。R&D 予算、R&D 投資という表現は TOEIC Part7 の年次報告書・プレスリリースで頻出します。 選択肢ごとの検討 ( A ) deployment は「展開・配備・導入」という意味の名詞です。research and deployment という表現は一般的ではなく、固定表現 R&D を構成しません。 ( B ) 正解。development は「開発・発展」という意味で、research and development（研究開発、R&D）という複合表現を完成させます。製薬会社が新薬開発に投資するという文脈に完全に合致します。 ( C ) department は「部門・学部」という意味の名詞です。research and department という表現は存在せず、意味をなしません。 ( D ) departure は「出発・辞任」という意味の名詞です。research and departure という表現は意味をなしません。 覚え方のコツ research and development は省略形 R&D として企業レポートや経済記事で頻繁に使われます。関連表現：R&D budget / investment / spending（R&D予算・投資・支出）、R&D department（研究開発部門）、R&D center（研究開発センター）。TOEIC Part7 の業績報告書でよく登場します。 例文 The pharmaceutical company allocated 15 percent of its revenue to research and development. その製薬会社は売上の15パーセントを研究開発に割り当てた。 Strong investment in research and development is essential for long-term competitiveness. 長期的な競争力のために、研究開発への積極的な投資は不可欠です。 The R&D department has been working on a new battery technology for electric vehicles. 研究開発部門は電気自動車向けの新しいバッテリー技術に取り組んでいる。",
+      "tags": [
+        "語彙"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 380,
+      "number": 380
+    },
+    {
+      "id": "vocabulary-8-006",
+      "set_id": "vocabulary-8",
+      "set_number": 6,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-8-006",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/8",
+      "question": "The company offers a generous ______ plan to help employees save for retirement.",
+      "choices": [
+        "pension",
+        "position",
+        "passion",
+        "portion"
+      ],
+      "answer": 1,
+      "explanation": "正解 A 「pension plan = 年金プラン」。会社は従業員の退職後の貯蓄を支援するために手厚い年金プランを提供している。passionは「情熱」、portionは「部分」、positionは「位置」。 詳しい解説 pension は「年金」を意味する名詞で、retirement（退職）と組み合わせた pension plan は TOEIC の HR・福利厚生分野で頻出の表現です。文中の generous（手厚い）が retirement savings を目的とする文脈を作っており、正答を絞り込む重要な手がかりになっています。選択肢はいずれも p で始まり -ion で終わる紛らわしい語群で、綴りの類似で混乱させる典型的な TOEIC 語彙問題のパターンです。 選択肢ごとの検討 ( A ) 正解。pension plan は「年金プラン・退職給付制度」を指し、help employees save for retirement（従業員の退職後貯蓄を支援する）という文意と完全に一致します。generous pension plan は企業の福利厚生を説明する典型的な表現です。 ( B ) position は「職位・立場」を意味する名詞です。position plan という組み合わせは意味をなさず、退職後の貯蓄支援という文脈には合いません。 ( C ) passion は「情熱・熱意」という意味の名詞です。passion plan という表現自体が存在せず、retirement savings を支援するという文脈にも合いません。音が似ているため誤りを誘う distractor です。 ( D ) portion は「部分・一部分」を意味する名詞です。portion plan という組み合わせは不自然で、文の内容とも整合しません。 覚え方のコツ pension の関連語：pensioner（年金受給者）、pension fund（年金基金）、pension scheme（年金制度、主に英国英語）。企業の福利厚生を説明する文では retirement plan / 401(k) plan / pension plan がセットで登場します。generous / comprehensive / competitive と組み合わせた表現も覚えておきましょう。 例文 The company's pension plan allows employees to contribute up to six percent of their salary. 会社の年金プランでは、従業員は給与の最大6パーセントを拠出できます。 Many employees are concerned about whether their pension plan will cover living expenses after retirement. 多くの従業員が、年金プランが退職後の生活費をカバーできるかどうかを心配しています。 The HR department offers a detailed overview of the pension plan during the new hire orientation. 人事部は新入社員オリエンテーションで年金プランの詳しい説明を行っています。",
+      "tags": [
+        "語彙",
+        "人事"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 381,
+      "number": 381
+    },
+    {
+      "id": "vocabulary-8-007",
+      "set_id": "vocabulary-8",
+      "set_number": 7,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-8-007",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/8",
+      "question": "The marketing team launched a social media ______ to promote the new product line.",
+      "choices": [
+        "complaint",
+        "campaign",
+        "contrast",
+        "companion"
+      ],
+      "answer": 2,
+      "explanation": "正解 B 「social media campaign = ソーシャルメディアキャンペーン」。マーケティングチームは新製品ラインを宣伝するためにソーシャルメディアキャンペーンを開始した。 詳しい解説 campaign は「キャンペーン・組織的な活動」を意味し、marketing / advertising / awareness と組み合わせて TOEIC マーケティング分野で頻繁に登場します。launch a campaign（キャンペーンを立ち上げる）は定番のコロケーションです。選択肢は同じ「c」で始まる名詞が並んでおり、意味の違いを正確に把握していないと迷いやすい構成になっています。 選択肢ごとの検討 ( A ) complaint は「苦情・クレーム」を意味します。launch a complaint という組み合わせも文法的には可能ですが（file a complaint が自然）、新製品を宣伝するという文脈に合いません。 ( B ) 正解。campaign は「キャンペーン・販促活動」を意味し、launch a social media campaign（ソーシャルメディアキャンペーンを開始する）は製品プロモーションの文脈で最も自然な表現です。 ( C ) contrast は「対比・コントラスト」を意味します。launch a contrast という表現は成立せず、文意とも全く合いません。 ( D ) companion は「仲間・同伴者」を意味する名詞です。social media companion という表現は不自然で、マーケティング活動を表す語としては機能しません。 覚え方のコツ campaign の頻出コロケーション：advertising campaign（広告キャンペーン）、awareness campaign（啓発キャンペーン）、fundraising campaign（募金キャンペーン）。動詞は launch / run / conduct / lead a campaign を覚えましょう。TOEIC Part 7 でも campaign の詳細が問われる広告文が出題されます。 例文 The agency was hired to design a targeted digital campaign for the product launch. その代理店は製品ローンチ向けのターゲティングデジタルキャンペーンを設計するために雇われました。 The awareness campaign resulted in a 30 percent increase in website traffic within a month. 啓発キャンペーンにより、1か月以内にウェブサイトのトラフィックが30パーセント増加しました。 We are planning to run a campaign across multiple social media platforms simultaneously. 複数のソーシャルメディアプラットフォームで同時にキャンペーンを展開する予定です。",
+      "tags": [
+        "語彙",
+        "マーケティング"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 382,
+      "number": 382
+    },
+    {
+      "id": "vocabulary-8-008",
+      "set_id": "vocabulary-8",
+      "set_number": 8,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-8-008",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/8",
+      "question": "The accounting department must ______ all financial records for the annual audit.",
+      "choices": [
+        "moderate",
+        "maintain",
+        "maximize",
+        "manifest"
+      ],
+      "answer": 2,
+      "explanation": "正解 B 「maintain = 維持する、管理する」。経理部門は年次監査のためにすべての財務記録を管理しなければならない。manifestは「示す」、maximizeは「最大化する」、moderateは「抑制する」。 詳しい解説 maintain は「維持する・継続して管理する」を意味する動詞で、records / files / equipment / relationships など多様な名詞と組み合わせられます。特に maintain financial records（財務記録を管理する）は会計・監査の文脈で必須の表現です。選択肢は m で始まる似た形の動詞が並んでおり、それぞれの意味の違いを理解しているかが問われます。 選択肢ごとの検討 ( A ) moderate は「抑制する・司会をする」を意味します。financial records を moderate するという表現は不自然で、文脈に合いません。 ( B ) 正解。maintain は「維持・管理する」を意味し、annual audit（年次監査）に備えて財務記録を保持し続けるという文意に完全に合います。maintain records は経理・法務文書で非常に頻出の表現です。 ( C ) maximize は「最大化する」を意味します。maximize financial records という組み合わせは意味をなさず、文の論理に合いません。 ( D ) manifest は「明示する・現れる」を意味する動詞です。manifest records という組み合わせは不自然で、監査に備えて記録を管理するという文脈には合いません。 覚え方のコツ maintain の重要コロケーション：maintain records（記録を管理する）、maintain quality（品質を維持する）、maintain relationships（関係を維持する）、maintain equipment（機器を整備する）。名詞形は maintenance（維持管理）で、machine maintenance / facility maintenance としても頻出です。 例文 All departments are required to maintain accurate records of their expenditures. 全部門は支出の正確な記録を管理することが求められています。 The IT team is responsible for maintaining the company's server infrastructure. IT チームは会社のサーバーインフラの維持管理を担当しています。 It is important to maintain open communication with clients throughout the project. プロジェクト全体を通じてクライアントとのオープンなコミュニケーションを維持することが重要です。",
+      "tags": [
+        "語彙",
+        "財務・会計"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 383,
+      "number": 383
+    },
+    {
+      "id": "vocabulary-8-009",
+      "set_id": "vocabulary-8",
+      "set_number": 9,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-8-009",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/8",
+      "question": "The flight was ______ canceled due to a mechanical issue with the aircraft.",
+      "choices": [
+        "unfashionably",
+        "unconditionally",
+        "unexpectedly",
+        "undeniably"
+      ],
+      "answer": 3,
+      "explanation": "正解 C 「unexpectedly = 予期せず」。航空機の機械的な問題により、フライトは予期せずキャンセルされた。unfashionablyは「流行遅れに」、undeniablyは「否定できないほど」、unconditionallyは「無条件に」。 詳しい解説 unexpectedly は「予期せずに・突然」を意味する副詞で、canceled / delayed / changed など予測外の出来事を表す動詞とよく組み合わさります。文中に「mechanical issue（機械的問題）」という原因が示されており、それが引き起こす突発的な状況を表すのに unexpectedly が最も適切です。選択肢はすべて「un」で始まる長い副詞で、接頭辞と語幹の意味を正確に把握することが重要です。 選択肢ごとの検討 ( A ) unfashionably は「流行遅れに・時代遅れに」という意味の副詞です。「流行遅れにキャンセルされた」は意味をなしません。 ( B ) unconditionally は「無条件に・絶対的に」を意味します。unconditionally canceled という表現は意味的に不自然で、この文脈には合いません。 ( C ) 正解。unexpectedly は「予期せずに・突然」を意味し、機械的な問題による突発的なフライトキャンセルという文脈に最も自然に合います。canceled unexpectedly は航空・旅行関連の文書で頻出の表現です。 ( D ) undeniably は「否定できないほど・明らかに」を意味します。undeniably canceled という組み合わせはやや不自然で、突発的なキャンセルの状況を表すには適切ではありません。 覚え方のコツ unexpected / unexpectedly は TOEIC 全 Part で頻出です。related 語：unexpected delay（予期せぬ遅延）、unexpected change（突然の変更）、unexpected visitor（予期せぬ訪問者）。反意語は expected（予期された）/ anticipated（予想された）。due to an unexpected issue（予期せぬ問題により）という表現もビジネスメールで定番です。 例文 The factory shutdown unexpectedly disrupted the supply chain for several weeks. 工場の突然の閉鎖により、数週間にわたりサプライチェーンが混乱した。 The CEO unexpectedly resigned, leaving the board to appoint an interim leader. CEO が突然辞任し、取締役会は暫定的なリーダーを任命することになった。 The project was unexpectedly delayed due to permit approval issues with the local authority. 地方当局の許可承認の問題により、プロジェクトが予期せず遅延した。",
+      "tags": [
+        "語彙"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 384,
+      "number": 384
+    },
+    {
+      "id": "vocabulary-8-010",
+      "set_id": "vocabulary-8",
+      "set_number": 10,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-8-010",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/8",
+      "question": "The warehouse uses an automated ______ system to track all incoming and outgoing goods.",
+      "choices": [
+        "inventory",
+        "intention",
+        "incentive",
+        "interval"
+      ],
+      "answer": 1,
+      "explanation": "正解 A 「inventory system = 在庫管理システム」。倉庫はすべての入出荷品を追跡するために自動在庫管理システムを使用している。incentiveは「インセンティブ」、intentionは「意図」、intervalは「間隔」。 詳しい解説 inventory は「在庫・棚卸し資産」を意味する名詞で、物流・倉庫管理の文脈では核心的な語彙です。文中の warehouse（倉庫）・automated（自動化された）・track incoming and outgoing goods（入出荷品を追跡する）が、在庫管理システムという文脈を強く示しています。選択肢は「in」で始まる名詞が並んでおり、語の意味をしっかり区別する力が求められます。 選択肢ごとの検討 ( A ) 正解。inventory system は「在庫管理システム」を意味し、倉庫が入出荷品を追跡するために使用するという文脈に完全に合います。automated inventory system（自動在庫管理システム）は物流業界の標準的な表現です。 ( B ) intention は「意図・意思」を意味する名詞です。automated intention system という組み合わせは意味をなさず、物流管理の文脈に合いません。 ( C ) incentive は「奨励策・インセンティブ」を意味します。incentive system という表現は文法的には可能ですが、倉庫で入出荷品を追跡するという文脈には合いません。 ( D ) interval は「間隔・休憩」を意味します。interval system という表現は一般的ではなく、倉庫の在庫追跡という文脈にも合いません。 覚え方のコツ inventory の重要表現：take inventory（棚卸しをする）、inventory management（在庫管理）、inventory control（在庫統制）、inventory turnover（在庫回転率）。TOEIC Part 7 では倉庫・物流の手順書や報告書でよく登場します。stock と同義で使われることも多いです（在庫切れ：out of stock / out of inventory）。 例文 The new inventory system reduced stock discrepancies by over 40 percent. 新しい在庫管理システムにより、在庫の不一致が40パーセント以上減少しました。 Staff must update the inventory database every time goods are received or shipped out. 商品を受け取るか出荷するたびに、スタッフは在庫データベースを更新しなければなりません。 Conducting a full inventory at the end of each quarter is mandatory for all branch locations. 各四半期末に全棚卸しを実施することは、全支店で義務付けられています。",
+      "tags": [
+        "語彙",
+        "IT",
+        "物流・貿易"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 385,
+      "number": 385
+    },
+    {
+      "id": "vocabulary-8-011",
+      "set_id": "vocabulary-8",
+      "set_number": 11,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-8-011",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/8",
+      "question": "The negotiations between the two companies have reached a ______.",
+      "choices": [
+        "statement",
+        "sentiment",
+        "stalemate",
+        "supplement"
+      ],
+      "answer": 3,
+      "explanation": "正解 C 「stalemate = 行き詰まり」。2社間の交渉は行き詰まりに達した。statementは「声明」、supplementは「補足」、sentimentは「感情」。 詳しい解説 stalemate は「行き詰まり・膠着状態」を意味する名詞で、もともとチェスの用語（引き分け状態）がビジネス交渉の文脈に転用されたものです。reach a stalemate（行き詰まりに達する）は高難度の TOEIC 語彙として出題されます。他の選択肢はいずれも s で始まる似た形の名詞ですが、negotiations が reach する対象としては意味が合いません。 選択肢ごとの検討 ( A ) statement は「声明・陳述」を意味します。reach a statement という表現は不自然で、交渉の結果を表す語としては使いません。make a statement（声明を出す）が正しいコロケーションです。 ( B ) sentiment は「感情・意見」という意味の名詞です。「交渉が感情に達した」という表現は意味をなしません。意味で区別することが重要です。 ( C ) 正解。stalemate は「交渉の行き詰まり・膠着状態」を意味し、reach a stalemate（行き詰まりに達する）は交渉が進展しなくなった状態を表します。2社間の交渉という文脈に完全に合います。 ( D ) supplement は「補足・サプリメント」を意味します。negotiations が supplement に達するという表現は意味をなしません。 覚え方のコツ stalemate は難語ですが、交渉・労使関係の文脈で TOEIC 上級問題に登場します。類似表現：deadlock（行き詰まり）、impasse（行き詰まり）。対義語：breakthrough（突破口）、resolution（解決）。「reach / hit a stalemate」「break the stalemate」の形でよく使われます。 例文 Talks between the union and management reached a stalemate after three weeks of negotiations. 労働組合と経営陣の協議は3週間の交渉の後、行き詰まりに達した。 Both sides agreed to bring in a mediator to break the stalemate. 双方は行き詰まりを打開するために仲介者を呼ぶことで合意した。 The trade dispute hit a stalemate when neither government was willing to make concessions. どちらの政府も譲歩する意思がなく、貿易紛争は膠着状態に陥った。",
+      "tags": [
+        "語彙"
+      ],
+      "difficulty": 3,
+      "difficulty_label": "応用",
+      "global_number": 386,
+      "number": 386
+    },
+    {
+      "id": "vocabulary-8-012",
+      "set_id": "vocabulary-8",
+      "set_number": 12,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-8-012",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/8",
+      "question": "The product ______ includes a one-year limited warranty.",
+      "choices": [
+        "packaging",
+        "patronage",
+        "passenger",
+        "paragraph"
+      ],
+      "answer": 1,
+      "explanation": "正解 A 「packaging = 梱包、パッケージ」。製品のパッケージには1年間の限定保証が含まれている。paragraphは「段落」、patronageは「後援」、passengerは「乗客」。 詳しい解説 packaging は「梱包材・製品パッケージ」を意味する名詞（不可算）です。product packaging includes a warranty（製品パッケージに保証が含まれる）は消費財・製造業の文脈で頻出の表現です。動詞 package（梱包する）の動名詞から名詞化した語で、TOEIC では製品仕様や広告の文書に登場します。 選択肢ごとの検討 ( A ) 正解。packaging は「製品の梱包・パッケージ」を意味し、limited warranty（限定保証）が製品パッケージに含まれるという文意に合います。product packaging は製造・小売の文脈での標準的な表現です。 ( B ) patronage は「後援・贔屓」を意味する名詞です。product patronage というコロケーションは存在せず、保証を含むパッケージという文脈に合いません。 ( C ) passenger は「乗客」を意味する名詞です。product passenger は意味をなさず、製造・消費財の文脈とは全く関係がありません。 ( D ) paragraph は「段落」を意味する名詞です。product paragraph という組み合わせは意味をなさず、文の内容にも合いません。 覚え方のコツ packaging の関連表現：eco-friendly packaging（環境配慮型梱包）、product packaging（製品パッケージ）、packaging materials（梱包材）、packaging design（パッケージデザイン）。TOEIC では limited warranty（限定保証）/ one-year warranty（1年保証）という保証条件の表現もセットで覚えておきましょう。 例文 The packaging clearly lists all ingredients and nutritional information on the back panel. 梱包の裏面にはすべての成分と栄養情報が明記されています。 We are redesigning the packaging to make it more environmentally sustainable. 私たちはより環境に配慮した梱包にするためにパッケージを再設計しています。 Customers should retain the original packaging to qualify for a warranty replacement. 保証による交換を受けるには、元の梱包材を保管しておく必要があります。",
+      "tags": [
+        "語彙"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 387,
+      "number": 387
+    },
+    {
+      "id": "vocabulary-8-013",
+      "set_id": "vocabulary-8",
+      "set_number": 13,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-8-013",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/8",
+      "question": "The customer service representative handled the ______ with professionalism and patience.",
+      "choices": [
+        "infancy",
+        "industry",
+        "infantry",
+        "inquiry"
+      ],
+      "answer": 4,
+      "explanation": "正解 D 「inquiry = 問い合わせ」。カスタマーサービス担当者はプロ意識と忍耐力をもって問い合わせに対応した。infantryは「歩兵」、infancyは「幼児期」、industryは「産業」。 詳しい解説 inquiry は「問い合わせ・照会」を意味する名詞で、TOEIC カスタマーサービス分野の最重要語の一つです。handle an inquiry（問い合わせに対応する）・respond to an inquiry（問い合わせに返答する）は定番のコロケーションです。文中の customer service representative と professionalism and patience が問い合わせ対応の文脈を明確に示しています。 選択肢ごとの検討 ( A ) infancy は「幼児期・初期段階」を意味します。handle an infancy という組み合わせは意味をなさず、カスタマーサービスの文脈に合いません。 ( B ) industry は「産業・業界」を意味します。handle an industry という表現は不自然で、担当者が個別に対応するという文意にも合いません。 ( C ) infantry は「歩兵・歩兵隊」を意味する軍事用語です。カスタマーサービスの文脈とは全く無関係で、誤りです。inquiry との音の類似（in + f）で混乱させる distractor です。 ( D ) 正解。inquiry は「問い合わせ・質問」を意味し、カスタマーサービス担当者がプロ意識と忍耐力をもって対応したという文脈に完全に合います。handle an inquiry はサービス業務の標準表現です。 覚え方のコツ inquiry（米）= enquiry（英）：どちらも「問い合わせ」を意味します。TOEIC では米式スペルが主流。関連表現：make an inquiry（問い合わせる）、respond to an inquiry（問い合わせに答える）、sales inquiry（販売に関する問い合わせ）、general inquiry（一般的な問い合わせ）。メールの件名で「Inquiry regarding...」も頻出です。 例文 Please direct all product-related inquiries to our customer support team. 製品に関するお問い合わせはすべてカスタマーサポートチームにお送りください。 We received over 500 inquiries within the first hour of the announcement. 発表から最初の1時間で500件以上の問い合わせがありました。 The sales department handles general inquiries while the technical team manages complex issues. 一般的な問い合わせは営業部門が対応し、複雑な問題はテクニカルチームが担当します。",
+      "tags": [
+        "語彙"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 388,
+      "number": 388
+    },
+    {
+      "id": "vocabulary-8-014",
+      "set_id": "vocabulary-8",
+      "set_number": 14,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-8-014",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/8",
+      "question": "The company's annual ______ meeting will be held on March 15th.",
+      "choices": [
+        "subscribers'",
+        "shoppers'",
+        "spectators'",
+        "shareholders'"
+      ],
+      "answer": 4,
+      "explanation": "正解 D 「shareholders' meeting = 株主総会」。会社の年次株主総会は3月15日に開催される。 詳しい解説 shareholders' meeting は「株主総会」を意味し、annual shareholders' meeting（年次株主総会）は上場企業の経営・財務文書で必ず登場する表現です。shareholders'（株主たちの）という所有格の形に注目することも重要です。選択肢はいずれも s で始まる複数所有格の名詞が並んでおり、各語の意味を正確に把握しているかが問われます。 選択肢ごとの検討 ( A ) subscribers' は subscriber（購読者・加入者）の複数所有格です。subscribers' meeting という表現は一般的ではなく、株主総会の文脈には合いません。 ( B ) shoppers' は shopper（買い物客）の複数所有格です。shoppers' meeting という表現は存在せず、企業の年次総会の文脈には合いません。 ( C ) spectators' は spectator（観客・観覧者）の複数所有格です。spectators' meeting という組み合わせは不自然で、企業経営の文脈に合いません。 ( D ) 正解。shareholders' は shareholders（株主たち）の所有格で、shareholders' meeting は「株主総会」を意味します。会社の年次行事として annual shareholders' meeting は最も自然な表現です。 覚え方のコツ shareholders' meeting = annual general meeting（AGM）とも呼ばれます。関連語：shareholder（株主）、shareholding（株式保有）、majority shareholder（大株主）、minority shareholder（少数株主）。TOEIC Part 7 では会議の議題や通知書の読み取り問題で登場します。stockholder（米）と shareholder（英・米共通）はほぼ同義です。 例文 The annual shareholders' meeting will be held at the company's headquarters in downtown Chicago. 年次株主総会はシカゴのダウンタウンにある本社で開催される予定です。 Shareholders are encouraged to submit questions in advance of the annual meeting. 株主は年次総会前に事前に質問を提出することが推奨されます。 The board presented its strategic plan for the next five years at the shareholders' meeting. 取締役会は株主総会で今後5年間の戦略計画を発表した。",
+      "tags": [
+        "語彙"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 389,
+      "number": 389
+    },
+    {
+      "id": "vocabulary-8-015",
+      "set_id": "vocabulary-8",
+      "set_number": 15,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-8-015",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/8",
+      "question": "The contractor must ______ with all local building codes and regulations.",
+      "choices": [
+        "comply",
+        "compute",
+        "conceal",
+        "convey"
+      ],
+      "answer": 1,
+      "explanation": "正解 A 「comply with = 〜に準拠する」。請負業者はすべての地方の建築基準法と規制に準拠しなければならない。computeは「計算する」、conveyは「伝える」、concealは「隠す」。 詳しい解説 comply with は「〜に従う・準拠する」を意味する句動詞で、法律・規制・規則を目的語に取ります。文中の building codes and regulations（建築基準法と規制）が comply with の典型的な目的語であり、legal / regulatory compliance（法的・規制遵守）の文脈で TOEIC 全 Part を通じて頻出です。前置詞 with を伴う句動詞であることも重要なポイントです。 選択肢ごとの検討 ( A ) 正解。comply with は「〜に従う・準拠する」を意味し、local building codes and regulations（地方の建築基準法と規制）という法的義務の目的語と完全に合います。must comply with は法令遵守の文書で定番の表現です。 ( B ) compute は「計算する」を意味する動詞です。compute with という形は一般的ではなく、建築基準法に「計算する」という文意は成立しません。 ( C ) conceal は「隠す・秘密にする」を意味します。conceal with という句動詞は一般的ではなく、建築基準法に「隠す」という文意は論理的に不自然です。 ( D ) convey は「伝える・輸送する」を意味します。convey with という句動詞は存在せず、規制に準拠するという文意にも合いません。 覚え方のコツ comply with の名詞形 compliance は TOEIC 最頻出語の一つです。in compliance with（〜に準拠して）/ non-compliance（不遵守）/ compliance officer（コンプライアンス担当者）も必須表現。「comply with regulations / laws / standards / policies / requirements」というコロケーションをまとめて覚えましょう。 例文 All vendors must comply with the company's data privacy standards before accessing internal systems. すべてのベンダーは社内システムにアクセスする前に、会社のデータプライバシー基準に準拠しなければなりません。 The restaurant was fined for failing to comply with health and safety regulations. そのレストランは健康・安全規制に違反したとして罰金を科された。 New employees receive training to ensure they comply with the organization's code of conduct. 新入社員は組織の行動規範に準拠するための研修を受けます。",
+      "tags": [
+        "語彙",
+        "法務・契約"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 390,
+      "number": 390
+    },
+    {
+      "id": "vocabulary-8-016",
+      "set_id": "vocabulary-8",
+      "set_number": 16,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-8-016",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/8",
+      "question": "The technology company filed a ______ for its innovative battery design.",
+      "choices": [
+        "pattern",
+        "patrol",
+        "patent",
+        "patron"
+      ],
+      "answer": 3,
+      "explanation": "正解 C 「patent = 特許」。テクノロジー企業は革新的なバッテリー設計の特許を出願した。patternは「パターン」、patrolは「巡回」、patronは「常連客」。 詳しい解説 patent は「特許（権）」を意味する名詞・動詞で、file a patent（特許を出願する）は知的財産・テクノロジー分野の必須表現です。innovative（革新的な）という形容詞が技術的な発明の文脈を示しており、知的財産保護を意味する patent が最適です。選択肢はすべて「pat」で始まる語で、視覚的な類似性で誤答を誘う構成です。 選択肢ごとの検討 ( A ) pattern は「パターン・型・模様」を意味します。file a pattern という表現は一般的ではなく、技術的発明を保護するという文意にも合いません。 ( B ) patrol は「巡回・パトロール」を意味します。file a patrol という表現は存在せず、知的財産の文脈に全く合いません。 ( C ) 正解。patent は「特許（権）」を意味し、file a patent（特許を出願する）は発明を法的に保護するための手続きを表します。innovative battery design（革新的なバッテリー設計）という文脈に最も適切です。 ( D ) patron は「後援者・常連客」を意味します。file a patron という組み合わせは意味をなさず、テクノロジー企業の文脈にも合いません。 覚え方のコツ patent の重要表現：file a patent application（特許出願する）、patent pending（特許出願中）、patent infringement（特許侵害）、patent holder（特許権者）。動詞としても使え、「The company patented its invention.（会社はその発明を特許取得した）」という形も覚えましょう。trademark（商標）・copyright（著作権）とセットで整理すると効率的です。 例文 The research team filed a patent application for their new water purification technology. 研究チームは新しい水質浄化技術の特許を出願した。 The company holds over 200 patents related to wireless communication systems. その会社は無線通信システムに関する200件以上の特許を保有している。 Developers must ensure that their software does not infringe on existing patents. 開発者は自社ソフトウェアが既存の特許を侵害していないことを確認しなければなりません。",
+      "tags": [
+        "語彙"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 391,
+      "number": 391
+    },
+    {
+      "id": "vocabulary-8-017",
+      "set_id": "vocabulary-8",
+      "set_number": 17,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-8-017",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/8",
+      "question": "The office ______ includes desks, chairs, and filing cabinets for all employees.",
+      "choices": [
+        "furniture",
+        "function",
+        "fraction",
+        "frontier"
+      ],
+      "answer": 1,
+      "explanation": "正解 A 「office furniture = オフィス家具」。オフィス家具には全従業員用のデスク、椅子、ファイリングキャビネットが含まれる。functionは「機能」、frontierは「国境」、fractionは「分数」。 詳しい解説 furniture は「家具（総称・不可算名詞）」を意味し、office furniture は「オフィス家具」を指します。不可算名詞であるため a furniture とは言わないことに注意が必要です。文中の desks, chairs, filing cabinets（デスク・椅子・ファイリングキャビネット）がそのまま家具の具体例を示しており、答えを導く明確な手がかりになっています。 選択肢ごとの検討 ( A ) 正解。furniture は「家具（不可算名詞）」を意味し、desks / chairs / filing cabinets という具体例と完全に一致します。office furniture は職場環境の文書で非常に頻出の表現です。 ( B ) function は「機能・役割」を意味します。office function という表現は文法的には可能ですが（社内イベントの意味）、デスクや椅子を含む具体的な物品リストとは合いません。 ( C ) fraction は「分数・わずかな部分」を意味します。office fraction という表現は存在せず、家具の文脈に合いません。 ( D ) frontier は「国境・最前線」を意味します。office frontier という組み合わせは意味をなさず、文の内容とも全く合いません。 覚え方のコツ furniture は不可算名詞です（×a furniture、×furnitures）。piece of furniture（家具一点）という表現を使います。関連語：furnish（家具を備え付ける）、furnished apartment（家具付きアパート）、furnishings（調度品・家具類）。TOEIC Part 7 の オフィス移転や備品購入の文脈で登場します。 例文 The company placed an order for new office furniture ahead of the building renovation. 建物の改装に先立ち、会社は新しいオフィス家具を発注した。 Ergonomic office furniture can significantly reduce workplace injuries over time. 人間工学に基づいたオフィス家具は、長期的に職場での怪我を大幅に減らすことができます。 All office furniture must be approved by the facilities manager before purchase. 購入前にすべてのオフィス家具は施設管理者の承認を受けなければなりません。",
+      "tags": [
+        "語彙",
+        "人事"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 392,
+      "number": 392
+    },
+    {
+      "id": "vocabulary-8-018",
+      "set_id": "vocabulary-8",
+      "set_number": 18,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-8-018",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/8",
+      "question": "The board has ______ a new policy regarding employee social media use.",
+      "choices": [
+        "adopted",
+        "admired",
+        "adapted",
+        "admitted"
+      ],
+      "answer": 1,
+      "explanation": "正解 A 「adopt = 採用する」。取締役会は従業員のソーシャルメディア使用に関する新しい方針を採用した。adaptedは「適応させた」、admittedは「認めた」、admiredは「称賛した」。 詳しい解説 adopt は「採用する・取り入れる」を意味する動詞で、policy / strategy / approach / resolution などの名詞と組み合わせて経営・行政の文脈で頻出です。adapt（適応させる）との混同が最大の罠で、adopt は「新しいものを取り入れる」、adapt は「既存のものを状況に合わせて変える」という違いを明確に押さえる必要があります。 選択肢ごとの検討 ( A ) 正解。adopted は adopt（採用する・導入する）の過去分詞で、取締役会が新しいポリシーを正式に採択したことを表します。has adopted a new policy（新しい方針を採用した）は企業の意思決定を表す定番表現です。 ( B ) admired は admire（称賛する）の過去分詞です。admired a policy という表現は意味的に不自然で、取締役会の意思決定行為を表す語としては不適切です。 ( C ) adapted は adapt（適応させる・改作する）の過去分詞です。adapt a policy という表現も可能ですが、これは「既存のポリシーを修正・適応させる」意味になり、「新しい方針を導入した」という文意とは異なります。 ( D ) admitted は admit（認める・入場を許可する）の過去分詞です。admitted a policy という組み合わせは一般的ではなく、文意に合いません。 覚え方のコツ adopt vs. adapt の混同注意：adopt = 新しいものを取り入れる（adopt a policy / strategy / approach）、adapt = 既存のものを変化に合わせて調整する（adapt to changes / adapt a plan）。adopt の名詞形は adoption（採用・養子縁組）。technology adoption（技術導入）も TOEIC 頻出表現です。 例文 The committee adopted a new framework for evaluating vendor performance. 委員会はベンダーの業績を評価するための新しい枠組みを採用した。 The school district adopted a flexible learning policy in response to changing student needs. 学区は変化する生徒のニーズに対応して柔軟な学習方針を採用した。 Several countries have adopted stricter data protection regulations over the past decade. 過去10年間で多くの国がより厳しいデータ保護規制を採用している。",
+      "tags": [
+        "語彙",
+        "人事"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 393,
+      "number": 393
+    },
+    {
+      "id": "vocabulary-8-019",
+      "set_id": "vocabulary-8",
+      "set_number": 19,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-8-019",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/8",
+      "question": "The goods were ______ through the Panama Canal to reduce shipping time.",
+      "choices": [
+        "transformed",
+        "transported",
+        "transmitted",
+        "transplanted"
+      ],
+      "answer": 2,
+      "explanation": "正解 B 「transport = 輸送する」。配送時間を短縮するために、商品はパナマ運河を通じて輸送された。transformedは「変形した」、transplantedは「移植した」、transmittedは「送信した」。 詳しい解説 transport は「輸送する・運ぶ」を意味する動詞で、goods / cargo / passengers を目的語に取ります。受動態 were transported（輸送された）の形で、パナマ運河を経由した物流ルートを説明する文です。選択肢はすべて「trans」で始まる動詞の過去分詞で、接頭辞 trans-（横切る・変える）の意味の違いをどう使い分けるかが問われています。 選択肢ごとの検討 ( A ) transformed は transform（変形させる・変革する）の過去分詞です。goods were transformed という表現は、商品の形状や性質が変わったことを意味し、輸送ルートの説明という文脈には合いません。 ( B ) 正解。transported は transport（輸送する）の過去分詞で、goods were transported through the Panama Canal（商品がパナマ運河を通じて輸送された）という物流の文脈に完全に合います。 ( C ) transmitted は transmit（送信する・伝達する）の過去分詞です。データや信号の送受信に使う動詞であり、物理的な貨物の輸送を表す語としては不適切です。 ( D ) transplanted は transplant（移植する・移転させる）の過去分詞です。goods が transplanted されるという表現は非常に不自然で、物流の文脈には適していません。 覚え方のコツ transport の関連語：transportation（輸送・交通手段）、transporter（輸送業者・運搬車）。freight / cargo / shipment（貨物）を transport / ship / deliver（輸送・配送）するという表現は TOEIC 物流問題の核心語彙です。via（〜経由で）/ through（〜を通じて）という前置詞とのコロケーションも確認しましょう。 例文 The cargo was transported by rail from the factory to the port. 貨物は工場から港まで鉄道で輸送された。 Fresh produce is transported in refrigerated containers to maintain quality during transit. 生鮮食品は輸送中の品質を維持するために冷蔵コンテナで輸送されます。 The company transported over 10,000 units to distribution centers across the region last quarter. 同社は前四半期に1万点以上の商品を地域内の物流センターに輸送した。",
+      "tags": [
+        "語彙",
+        "物流・貿易"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 394,
+      "number": 394
+    },
+    {
+      "id": "vocabulary-8-020",
+      "set_id": "vocabulary-8",
+      "set_number": 20,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-8-020",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/8",
+      "question": "The firm's ______ income for the fiscal year was reported at $2.5 million.",
+      "choices": [
+        "new",
+        "net",
+        "neat",
+        "next"
+      ],
+      "answer": 2,
+      "explanation": "正解 B 「net income = 純利益」。同社の会計年度の純利益は250万ドルと報告された。 詳しい解説 net は「純〜・差し引き後の」を意味する形容詞で、gross（総〜）の対義語です。net income は税金・費用を差し引いた後の「純利益」を指し、財務報告書の最重要指標の一つです。fiscal year（会計年度）という語が財務報告の文脈を明確に示しており、財務用語の知識があれば確実に解ける問題です。 選択肢ごとの検討 ( A ) new は「新しい」を意味する形容詞ですが、new income という表現は財務報告では使いません。文法的には可能でも、財務用語としての意味を持たないため不適切です。 ( B ) 正解。net は「純〜（費用・税金を差し引いた後）」を意味し、net income は「純利益」を表します。reported at $2.5 million（250万ドルと報告された）という財務報告の文脈に完全に合います。 ( C ) neat は「整然とした・きれいな」を意味する形容詞です。neat income という財務用語は存在せず、文意に合いません。 ( D ) next は「次の」を意味する形容詞です。next income という表現は意味をなさず、財務報告の文脈に合いません。 覚え方のコツ net の重要コロケーション：net income（純利益）、net profit（純利益）、net loss（純損失）、net sales（純売上高）、net worth（純資産）。対義語 gross：gross income（総収入）、gross profit（粗利益）、gross margin（粗利率）。TOEIC の財務報告・決算書の問題では必ず登場します。 例文 The company's net income grew by 15 percent compared to the previous fiscal year. 同社の純利益は前会計年度比15パーセント増加した。 Investors closely monitor net income figures to assess a company's financial health. 投資家は企業の財務状況を評価するために純利益の数字を注意深く監視します。 After deducting taxes and operating expenses, the net income was lower than initially projected. 税金と営業費用を差し引いた後、純利益は当初の予測を下回った。",
+      "tags": [
+        "語彙",
+        "財務・会計"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 395,
+      "number": 395
+    },
+    {
+      "id": "vocabulary-8-021",
+      "set_id": "vocabulary-8",
+      "set_number": 21,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-8-021",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/8",
+      "question": "The company's ______ policies are outlined in the employee handbook.",
+      "choices": [
+        "oppositional",
+        "occasional",
+        "operational",
+        "optional"
+      ],
+      "answer": 3,
+      "explanation": "正解 C 「operational policies = 業務方針」。会社の業務方針は従業員ハンドブックに記載されている。optionalは「任意の」、oppositionalは「対立的な」、occasionalは「時々の」。 詳しい解説 operational は「業務上の・運営に関する」を意味する形容詞で、policies（方針）と組み合わせた operational policies（業務方針）は、会社の日常的な業務運営を規定する規則を指します。employee handbook（従業員ハンドブック）に記載されるという文脈が、会社の内部規定を示しており、「業務上の」という意味の operational が最適です。 選択肢ごとの検討 ( A ) oppositional は「対立的な・反対の」を意味します。oppositional policies という組み合わせは一般的ではなく、社内規則の文脈に合いません。 ( B ) occasional は「時々の・たまの」を意味します。occasional policies という表現は意味をなさず、ハンドブックに記載される継続的な方針を表す語としては不適切です。 ( C ) 正解。operational は「業務上の・運営上の」を意味し、operational policies（業務方針・運営方針）は従業員ハンドブックに記載されるような社内ルールを表す適切な表現です。 ( D ) optional は「任意の・選択できる」を意味します。optional insurance policy（任意加入の保険）のように使える語ですが、従業員ハンドブックに明記される会社の運営ルール全体を指す語としては文脈に合いません。 覚え方のコツ operational の関連表現：operational costs（運営コスト）、operational efficiency（業務効率）、operational procedures（業務手順）、daily operations（日常業務）。名詞形 operation は単数・複数両方で使われます（business operation / manufacturing operations）。TOEIC Part 7 の社内規定・マニュアル問題で頻出です。 例文 All operational policies must be reviewed and updated at least once every two years. すべての業務方針は少なくとも2年に1度は見直し・更新されなければなりません。 The new manager reviewed the operational policies before implementing any changes. 新しいマネージャーは変更を実施する前に業務方針を確認した。 Employees are expected to familiarize themselves with operational policies during the onboarding process. 従業員は入社プロセス中に業務方針を熟知することが求められます。",
+      "tags": [
+        "語彙",
+        "人事"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 396,
+      "number": 396
+    },
+    {
+      "id": "vocabulary-8-022",
+      "set_id": "vocabulary-8",
+      "set_number": 22,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-8-022",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/8",
+      "question": "Please ______ the enclosed form and return it to our office within ten business days.",
+      "choices": [
+        "compare",
+        "complain",
+        "complete",
+        "compete"
+      ],
+      "answer": 3,
+      "explanation": "正解 C 「complete = 記入する、完成する」。同封のフォームに記入し、10営業日以内に当事務所に返送してください。competeは「競争する」、complainは「不満を言う」、compareは「比較する」。 詳しい解説 complete はここでは「（フォームに）記入する・完成させる」を意味する動詞として使われています。complete a form / complete an application（申請書に記入する）はビジネス・行政の文脈で最頻出の表現の一つです。please で始まる依頼文の形式と enclosed form（同封のフォーム）という目的語が、フォームへの記入という文脈を明確に示しています。 選択肢ごとの検討 ( A ) compare は「比較する」を意味します。compare the form という表現は文法的には可能ですが（フォームを比較する）、依頼文の内容と全く合いません。 ( B ) complain は「不満を言う・苦情を申し立てる」を意味します。complain the form という組み合わせは文法的に不正確で（complain about が正しい形）、文意にも合いません。 ( C ) 正解。complete は「（フォームに）記入する・完成させる」を意味し、please complete the enclosed form（同封のフォームにご記入ください）はビジネスレターや案内状の定番表現です。 ( D ) compete は「競争する・競い合う」を意味します。compete the form という表現は存在せず（compete は自動詞）、フォーム記入という文意に合いません。 覚え方のコツ complete a form の同義表現：fill in / fill out a form（フォームに記入する）。TOEIC では complete / fill in / fill out のいずれも出題されます。ten business days（10営業日）という表現も頻出です（business days は土日・祝日を除いた日数）。enclosed（同封の）は手紙・メールでの定番語です。 例文 Please complete the registration form and submit it online before the deadline. 登録フォームに記入し、期限前にオンラインで提出してください。 Applicants are required to complete a background check consent form before starting employment. 応募者は就業開始前に身元調査同意書に記入することが求められます。 Once you complete the survey, you will receive a confirmation email within 24 hours. 調査に回答いただくと、24時間以内に確認メールが届きます。",
+      "tags": [
+        "語彙"
+      ],
+      "difficulty": 1,
+      "difficulty_label": "基礎",
+      "global_number": 397,
+      "number": 397
+    },
+    {
+      "id": "vocabulary-8-023",
+      "set_id": "vocabulary-8",
+      "set_number": 23,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-8-023",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/8",
+      "question": "The executive ______ for the new vice president position include a corner office and a company car.",
+      "choices": [
+        "pests",
+        "peers",
+        "perks",
+        "peaks"
+      ],
+      "answer": 3,
+      "explanation": "正解 C 「perks = 特典、福利厚生」。新しい副社長職の役員特典にはコーナーオフィスと社用車が含まれる。peaksは「頂上」、peersは「同僚」、pestsは「害虫」。 詳しい解説 perks は perk（特典・役得）の複数形で、「職業上の付随的な特典・福利厚生」を意味します。特に上位職に付随する特別な待遇（専用駐車場・社用車・コーナーオフィスなど）を指すことが多く、文中の executive perks（役員特典）という表現に最も適しています。選択肢は「pe」で始まる短い名詞が並んでおり、音の類似で誤答を誘う構成です。 選択肢ごとの検討 ( A ) pests は pest（害虫・厄介者）の複数形です。executive pests という表現は意味をなさず、HR の文脈に全く合いません。 ( B ) peers は peer（同僚・同格の人）の複数形です。executive peers という組み合わせは文法的には可能ですが（同格の役員たち）、コーナーオフィスや社用車を含むという文意には合いません。 ( C ) 正解。perks は「（職業上の）特典・役得」を意味し、corner office（コーナーオフィス）と company car（社用車）という具体的な特典と完全に一致します。executive perks（役員特典）はビジネス HR 分野の定番表現です。 ( D ) peaks は peak（頂上・最高点）の複数形です。executive peaks という表現は存在せず、文の内容とも合いません。 覚え方のコツ perks の類義語：benefits（福利厚生・手当）、incentives（インセンティブ）、privileges（特権）。TOEIC では employee benefits / perks / compensation package（報酬パッケージ）という形で HR 文書に登場します。また perk up（元気になる・値上がりする）という動詞・句動詞の用法もあります。 例文 One of the perks of working remotely is the flexibility to set your own schedule. リモートワークの特典の一つは、自分のスケジュールを自由に設定できることです。 The senior management team receives additional perks such as club memberships and travel allowances. 上級管理職チームはクラブ会員権や出張手当などの追加特典を受けます。 Job seekers increasingly consider company perks alongside salary when evaluating job offers. 求職者はオファーを評価する際、給与と同時に会社の特典を考慮するようになっています。",
+      "tags": [
+        "語彙"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 398,
+      "number": 398
+    },
+    {
+      "id": "vocabulary-8-024",
+      "set_id": "vocabulary-8",
+      "set_number": 24,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-8-024",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/8",
+      "question": "The data breach compromised the ______ information of thousands of customers.",
+      "choices": [
+        "controversial",
+        "conventional",
+        "consecutive",
+        "confidential"
+      ],
+      "answer": 4,
+      "explanation": "正解 D 「confidential = 機密の」。データ侵害により数千人の顧客の機密情報が漏洩した。conventionalは「従来の」、controversialは「物議を醸す」、consecutiveは「連続した」。 詳しい解説 confidential は「機密の・秘密の」を意味する形容詞で、data breach（データ侵害）という文脈で使われる重要な IT・法務系語彙です。compromised（漏洩・侵害された）という動詞が、情報が不正にアクセスされたことを示しており、その情報が「機密性」を持つことを表す confidential が最適です。 選択肢ごとの検討 ( A ) controversial は「物議を醸す・論争的な」を意味します。controversial information という表現は可能ですが、データ漏洩で問題になる情報の性質として controversial を使うのは不自然です。 ( B ) conventional は「従来の・慣習的な」を意味します。conventional information という表現は文法的には可能ですが、データ侵害の文脈で顧客情報の性質を表す語としては不適切です。 ( C ) consecutive は「連続した・継続的な」を意味します。consecutive information という組み合わせは意味をなさず、データ侵害の文脈に合いません。 ( D ) 正解。confidential は「機密の・部外秘の」を意味し、data breach によって漏洩した顧客情報の性質を表す最も適切な語です。confidential information（機密情報）は IT・法務文書での定番表現です。 覚え方のコツ confidential の関連表現：confidential document（機密文書）、keep information confidential（情報を機密に保つ）、confidentiality agreement / NDA（秘密保持契約）。反意語は public（公開の）/ non-confidential。TOEIC Part 7 では confidentiality clause（秘密保持条項）を含む契約書問題でも出題されます。 例文 Employees must not share confidential client data with any third parties without prior approval. 従業員は事前の承認なく、顧客の機密データを第三者と共有してはなりません。 All confidential documents must be stored in locked cabinets when not in use. すべての機密文書は使用しないときは施錠されたキャビネットに保管しなければなりません。 The non-disclosure agreement ensures that all confidential information remains protected. 秘密保持契約により、すべての機密情報が確実に保護されます。",
+      "tags": [
+        "語彙"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 399,
+      "number": 399
+    },
+    {
+      "id": "vocabulary-8-025",
+      "set_id": "vocabulary-8",
+      "set_number": 25,
+      "part": "Part 5",
+      "category": "語彙",
+      "group_id": "vocabulary-8-025",
+      "passage": "",
+      "source_url": "https://scordia.net/quiz/vocabulary/8",
+      "question": "The restaurant chain has ______ its menu to include healthier options.",
+      "choices": [
+        "revised",
+        "revoked",
+        "revived",
+        "resolved"
+      ],
+      "answer": 1,
+      "explanation": "正解 A 「revise = 改訂する」。レストランチェーンはより健康的なオプションを含めるようメニューを改訂した。revivedは「復活させた」、revokedは「取り消した」、resolvedは「解決した」。 詳しい解説 revise は「改訂する・修正する」を意味する動詞で、menu / plan / schedule / budget / policy などを目的語に取ります。文中の to include healthier options（より健康的な選択肢を含めるために）という目的節が、内容の修正・更新という方向性を明確に示しており、「改訂」を意味する revised が最適です。選択肢はいずれも re- で始まる過去分詞で、細かい意味の違いが問われています。 選択肢ごとの検討 ( A ) 正解。revised は revise（改訂する・修正する）の過去分詞で、レストランチェーンがメニューに新たな健康的選択肢を追加するよう更新したという文意に完全に合います。 ( B ) revoked は revoke（取り消す・撤回する）の過去分詞です。revoked the menu という表現は「メニューを廃止した」を意味し、内容を追加するという文意と正反対です。 ( C ) revived は revive（復活させる・蘇らせる）の過去分詞です。revived the menu という表現は「メニューを復活させた」を意味し、修正・追加という文意とは異なります。 ( D ) resolved は resolve（解決する・決意する）の過去分詞です。resolved the menu という組み合わせは一般的ではなく、メニューの修正という文意にも合いません。 覚え方のコツ revise の関連表現：revised edition（改訂版）、revised schedule（変更されたスケジュール）、revised budget（修正予算）、under revision（改訂中）。名詞形は revision（改訂・修正）。TOEIC では revised itinerary（変更された旅程）や revised terms（修正条件）などの形で Part 7 に頻出です。 例文 The editor asked the writer to revise the first draft before submitting it for publication. 編集者は執筆者に出版提出前に第一稿を修正するよう求めた。 The project timeline was revised after the client requested additional features. クライアントが追加機能を要求したため、プロジェクトのスケジュールが修正された。 All pricing information on the website has been revised to reflect the new tax rates. ウェブサイト上のすべての価格情報は新しい税率を反映するように改訂されました。",
+      "tags": [
+        "語彙"
+      ],
+      "difficulty": 2,
+      "difficulty_label": "標準",
+      "global_number": 400,
+      "number": 400
+    }
+  ]
+}

@@ -1,0 +1,1071 @@
+{
+  "@context": {
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "schema": "https://schema.org/",
+    "lg": "https://example.org/learner-graph#",
+    "ex": "https://example.org/instance#",
+    "label": "rdfs:label",
+    "name": "schema:name",
+    "heldBy": {
+      "@id": "lg:heldBy",
+      "@type": "@id"
+    },
+    "aboutConcept": {
+      "@id": "lg:aboutConcept",
+      "@type": "@id"
+    },
+    "prerequisiteOf": {
+      "@id": "lg:prerequisiteOf",
+      "@type": "@id"
+    },
+    "relatedTo": {
+      "@id": "lg:relatedTo",
+      "@type": "@id"
+    },
+    "hasGoal": {
+      "@id": "lg:hasGoal",
+      "@type": "@id"
+    },
+    "targetConcept": {
+      "@id": "lg:targetConcept",
+      "@type": "@id"
+    },
+    "hasConstraint": {
+      "@id": "lg:hasConstraint",
+      "@type": "@id"
+    },
+    "participatedIn": {
+      "@id": "lg:participatedIn",
+      "@type": "@id"
+    },
+    "partOf": {
+      "@id": "lg:partOf",
+      "@type": "@id"
+    },
+    "occursIn": {
+      "@id": "lg:occursIn",
+      "@type": "@id"
+    },
+    "fromUtterance": {
+      "@id": "lg:fromUtterance",
+      "@type": "@id"
+    },
+    "evidenceFor": {
+      "@id": "lg:evidenceFor",
+      "@type": "@id"
+    },
+    "hasMotivationState": {
+      "@id": "lg:hasMotivationState",
+      "@type": "@id"
+    },
+    "hasDialogueStyleObservation": {
+      "@id": "lg:hasDialogueStyleObservation",
+      "@type": "@id"
+    },
+    "usedBy": {
+      "@id": "lg:usedBy",
+      "@type": "@id"
+    },
+    "employsStrategy": {
+      "@id": "lg:employsStrategy",
+      "@type": "@id"
+    },
+    "basedOnUtterance": {
+      "@id": "lg:basedOnUtterance",
+      "@type": "@id"
+    },
+    "level": {
+      "@id": "lg:level",
+      "@type": "xsd:float"
+    },
+    "confidence": {
+      "@id": "lg:confidence",
+      "@type": "xsd:float"
+    },
+    "frequency": {
+      "@id": "lg:frequency",
+      "@type": "xsd:float"
+    },
+    "frequencyPerWeek": {
+      "@id": "lg:frequencyPerWeek",
+      "@type": "xsd:integer"
+    },
+    "deadline": {
+      "@id": "lg:deadline",
+      "@type": "xsd:date"
+    },
+    "updatedAt": {
+      "@id": "lg:updatedAt",
+      "@type": "xsd:dateTime"
+    },
+    "timestamp": {
+      "@id": "lg:timestamp",
+      "@type": "xsd:dateTime"
+    },
+    "inDomain": "lg:inDomain",
+    "timePerSession": "lg:timePerSession",
+    "trend": "lg:trend",
+    "text": "lg:text",
+    "direction": "lg:direction",
+    "rationale": "lg:rationale",
+    "changeTalkStrength": "lg:changeTalkStrength",
+    "commitmentLevel": "lg:commitmentLevel",
+    "styleValue": "lg:styleValue",
+    "diagnosticAxis": "lg:diagnosticAxis",
+    "selectedStrategy": "lg:selectedStrategy",
+    "verificationStatus": "lg:verificationStatus",
+    "stateValue": "lg:stateValue"
+  },
+  "metadata": {
+    "learner": "ex:Learner_A",
+    "session": "ex:Session_20260826_123004"
+  },
+  "@graph": [
+    {
+      "@id": "ex:Learner_A",
+      "@type": [
+        "lg:Learner",
+        "schema:Person"
+      ],
+      "name": "A",
+      "hasGoal": "ex:Goal_1",
+      "hasConstraint": "ex:Constraint_1",
+      "participatedIn": "ex:Session_20260826_123004"
+    },
+    {
+      "@id": "ex:Goal_1",
+      "@type": "lg:Goal",
+      "inDomain": "データ構造とアルゴリズム",
+      "targetDescription": "大学院試験合格",
+      "deadline": "10月1日"
+    },
+    {
+      "@id": "ex:Constraint_1",
+      "@type": "lg:SessionConstraint",
+      "timePerSession": "5時間",
+      "frequencyPerWeek": 6
+    },
+    {
+      "@id": "ex:Session_20260826_123004",
+      "@type": "lg:Session"
+    },
+    {
+      "@id": "ex:Utterance_1",
+      "@type": "lg:Utterance",
+      "partOf": "ex:Session_20260826_123004",
+      "occursIn": "lg:BodyPhase",
+      "prompt": "今回学びたい分野と、その分野をこれまでどのくらい学んだか教えてください。",
+      "text": "データ構造とアルゴリズム、大学3年間の間に1回授業を履修したため、半年間学習した",
+      "diagnosticAxis": "PRIOR_KNOWLEDGE",
+      "timestamp": "2026-08-26T12:30:04+09:00"
+    },
+    {
+      "@id": "ex:CoachingDecision_1",
+      "@type": "lg:CoachingDecision",
+      "basedOnUtterance": "ex:Utterance_1",
+      "selectedStrategy": "VERIFY_INFERENCE",
+      "rationale": "既有知識（PRIOR_KNOWLEDGE）の確信度が0.6と境界値であり、大学での半年間の学習経験から具体的にどのレベル（実装や計算量評価の可否）まで理解できているかという推論が不確実であるため。また、学習の方向性を決める重要適性であるモチベーション（MOTIVATION）も「不明」（確信度0.0）であり、これらを本人に明示して確認する必要があるため。",
+      "stateSnapshot": {
+        "states": {
+          "PRIOR_KNOWLEDGE": {
+            "value": "基礎",
+            "confidence": 0.6,
+            "evidence": "「大学3年間の間に1回授業を履修したため、半年間学習した」という発話から、体系的な講義を一度修了していることが明示されているため。"
+          },
+          "MOTIVATION": {
+            "value": "不明",
+            "change_talk": "低",
+            "commitment": "不明",
+            "confidence": 0.0,
+            "evidence": ""
+          },
+          "DIALOGUE_AGENCY": {
+            "value": "不明",
+            "confidence": 0.0,
+            "evidence": ""
+          }
+        },
+        "context": {
+          "CONSTRAINTS": {
+            "value": "余裕あり",
+            "confidence": 0.9,
+            "evidence": "プロフィールより、1回5時間、週6日（計30時間/週）の学習時間が確保可能であると示されているため。"
+          }
+        },
+        "coverage": {
+          "PRIOR_KNOWLEDGE": 0.33,
+          "MOTIVATION": 0.0,
+          "DIALOGUE_AGENCY": 0.0
+        },
+        "uncertain_inference": "大学の授業での半年間の学習により、基礎的なデータ構造（配列、リスト、木構造など）やソート・探索アルゴリズムの概念をどの程度理解しており、自力で実装や計算量の評価ができる段階にあるか。"
+      },
+      "updatedAt": "2026-08-26T12:30:21+09:00"
+    },
+    {
+      "@id": "ex:Utterance_2",
+      "@type": "lg:Utterance",
+      "partOf": "ex:Session_20260826_123004",
+      "occursIn": "lg:BodyPhase",
+      "prompt": "その分野で、現在は資料や他人の助けなしに何ができますか？具体例を教えてください。",
+      "text": "計算問題はいける",
+      "diagnosticAxis": "PRIOR_KNOWLEDGE",
+      "timestamp": "2026-08-26T12:30:21+09:00"
+    },
+    {
+      "@id": "ex:CoachingDecision_2",
+      "@type": "lg:CoachingDecision",
+      "basedOnUtterance": "ex:Utterance_2",
+      "selectedStrategy": "VERIFY_INFERENCE",
+      "rationale": "MOTIVATIONの確信度が0.0と極めて低く、適性―処遇の対応規則における「中核適性のconfidenceが0.6未満」に該当するため。また、PRIOR_KNOWLEDGEにおける「計算問題はいける」の具体的な範囲や実装レベルの不確実性を解消し、適切な学習支援へと繋げる必要があるため。",
+      "stateSnapshot": {
+        "states": {
+          "PRIOR_KNOWLEDGE": {
+            "value": "基礎",
+            "confidence": 0.7,
+            "evidence": "大学で半年間（授業1回分）の学習経験があり、資料や他人の助けなしで「計算問題はいける」と回答しているため、完全な初学者ではなく基礎的な知識を有していると推測される。"
+          },
+          "MOTIVATION": {
+            "value": "不明",
+            "change_talk": "低",
+            "commitment": "低",
+            "confidence": 0.0,
+            "evidence": "対話履歴において、学習に対する意欲、変化への構え、コミットメントに関する直接的な発言がまだないため。"
+          },
+          "DIALOGUE_AGENCY": {
+            "value": "受動的",
+            "confidence": 0.6,
+            "evidence": "システムからの質問に対して、自発的な問いかけや詳細な文脈の提示をせず、一言二言の極めて簡潔な回答に留まっているため。"
+          }
+        },
+        "context": {
+          "CONSTRAINTS": {
+            "value": "余裕あり",
+            "confidence": 0.8,
+            "evidence": "プロフィールより、1回5時間、週6回（週30時間）という、学習に割くための非常に潤沢な時間が確保されているため。"
+          }
+        },
+        "coverage": {
+          "PRIOR_KNOWLEDGE": 0.67,
+          "MOTIVATION": 0.0,
+          "DIALOGUE_AGENCY": 0.33
+        },
+        "uncertain_inference": "「計算問題はいける」という発言が、具体的にどの範囲（時間計算量の評価、木構造のトレースなど）を指しているのか、またプログラミングコードとしての実装も伴うのかについては、本人に具体例を確認する必要がある。"
+      },
+      "updatedAt": "2026-08-26T12:30:38+09:00"
+    },
+    {
+      "@id": "ex:Utterance_3",
+      "@type": "lg:Utterance",
+      "partOf": "ex:Session_20260826_123004",
+      "occursIn": "lg:BodyPhase",
+      "prompt": "最近の学習で解けなかった問題や理解できなかった内容と、どこでつまずいたかを教えてください。",
+      "text": "アルゴリズムのコードの穴埋めなどコード理解が困難",
+      "diagnosticAxis": "PRIOR_KNOWLEDGE",
+      "timestamp": "2026-08-26T12:30:38+09:00"
+    },
+    {
+      "@id": "ex:CoachingDecision_3",
+      "@type": "lg:CoachingDecision",
+      "basedOnUtterance": "ex:Utterance_3",
+      "selectedStrategy": "VERIFY_INFERENCE",
+      "rationale": "MOTIVATIONの確信度が0.2、DIALOGUE_AGENCYの確信度が0.3といずれも基準値0.6未満であり、プロフィール上の「週30時間」という高い学習頻度を維持するだけのコミットメントがあるかという不確実な推論を直接本人に確認する必要があるため。",
+      "stateSnapshot": {
+        "states": {
+          "PRIOR_KNOWLEDGE": {
+            "value": "基礎",
+            "confidence": 0.85,
+            "evidence": "大学の授業で半年間学習した経験があり、計算問題は自力で解けるものの、アルゴリズムのコード穴埋めやコード理解に困難を抱えていると具体的に述べているため。"
+          },
+          "MOTIVATION": {
+            "value": "不明",
+            "change_talk": "低",
+            "commitment": "中",
+            "confidence": 0.2,
+            "evidence": "プロフィール上では週30時間の学習を計画しているが、対話履歴の中に学習への熱意や目標に対する主体的な関わりを示す発話（change talk等）がまだ現れていないため。"
+          },
+          "DIALOGUE_AGENCY": {
+            "value": "不明",
+            "confidence": 0.3,
+            "evidence": "システムからの問いかけに対して簡潔に事実のみを回答しており、自発的な質問や能動的な対話のコントロールは確認できないが、受動的と断定するには情報が不足しているため。"
+          }
+        },
+        "context": {
+          "CONSTRAINTS": {
+            "value": "余裕あり",
+            "confidence": 0.9,
+            "evidence": "1回5時間、週6日（週30時間）という、学習に専念できる非常に潤沢な時間を確保できているため。"
+          }
+        },
+        "coverage": {
+          "PRIOR_KNOWLEDGE": 1.0,
+          "MOTIVATION": 0.0,
+          "DIALOGUE_AGENCY": 0.1
+        },
+        "uncertain_inference": "プロフィールに示された「1回5時間、週6回」という非常に高い学習頻度を、10月1日の試験まで無理なく維持・継続できるほどの強いコミットメントがあるか。"
+      },
+      "updatedAt": "2026-08-26T12:30:54+09:00"
+    },
+    {
+      "@id": "ex:Utterance_4",
+      "@type": "lg:Utterance",
+      "partOf": "ex:Session_20260826_123004",
+      "occursIn": "lg:BodyPhase",
+      "prompt": "その分野を学びたい理由と、学習によってどのような状態になりたいかを教えてください。",
+      "text": "大学院試験に合格するため、過去問をある程度解けるようにしたい",
+      "diagnosticAxis": "MOTIVATION",
+      "timestamp": "2026-08-26T12:30:54+09:00"
+    },
+    {
+      "@id": "ex:CoachingDecision_4",
+      "@type": "lg:CoachingDecision",
+      "basedOnUtterance": "ex:Utterance_4",
+      "selectedStrategy": "VERIFY_INFERENCE",
+      "rationale": "DIALOGUE_AGENCYの確信度が0.2と低く、自発的に対話を進めたい（能動的）か、ステップバイステップで解説を受け取りたい（受動的）かという対話の能動性の推定が不確かなため。",
+      "stateSnapshot": {
+        "states": {
+          "PRIOR_KNOWLEDGE": {
+            "value": "基礎",
+            "confidence": 0.9,
+            "evidence": "大学でデータ構造とアルゴリズムの授業を半年間履修した経験があり、計算問題は自力で解けるが、アルゴリズムのコード穴埋めやコード理解に具体的なつまずきを抱えているため。"
+          },
+          "MOTIVATION": {
+            "value": "高",
+            "change_talk": "中",
+            "commitment": "高",
+            "confidence": 0.8,
+            "evidence": "大学院試験合格という明確な目標を掲げ、「過去問をある程度解けるようにしたい」という変化への発話がある。また、プロフィールにおける週30時間（5時間×6日）の学習時間確保からも高いコミットメントが窺えるため。"
+          },
+          "DIALOGUE_AGENCY": {
+            "value": "不明",
+            "confidence": 0.2,
+            "evidence": "現時点では一問一答の質問に対して回答しているのみであり、自発的な質問や能動的な探索、直接解答への依存傾向を示す証拠が不足しているため。"
+          }
+        },
+        "context": {
+          "CONSTRAINTS": {
+            "value": "余裕あり",
+            "confidence": 0.9,
+            "evidence": "10月1日の期限に向けて、1回5時間・週6日（計週30時間）という非常に豊富な学習時間を確保できているため。"
+          }
+        },
+        "coverage": {
+          "PRIOR_KNOWLEDGE": 1.0,
+          "MOTIVATION": 0.67,
+          "DIALOGUE_AGENCY": 0.0
+        },
+        "uncertain_inference": "自発的に質問や提案を行いながら対話的に進めたい（能動的）か、あるいは提示されたカリキュラムや解説をステップバイステップで受け取りたい（受動的）かという対話の能動性。"
+      },
+      "updatedAt": "2026-08-26T12:31:09+09:00"
+    },
+    {
+      "@id": "ex:Utterance_5",
+      "@type": "lg:Utterance",
+      "partOf": "ex:Session_20260826_123004",
+      "occursIn": "lg:BodyPhase",
+      "prompt": "その目標に向けて学習を進めることに、迷い、不安、面倒さ、難しさはありますか？具体的に教えてください。",
+      "text": "範囲が多すぎるので試験日までに間に合うかが心配",
+      "diagnosticAxis": "MOTIVATION",
+      "timestamp": "2026-08-26T12:31:09+09:00"
+    },
+    {
+      "@id": "ex:CoachingDecision_5",
+      "@type": "lg:CoachingDecision",
+      "basedOnUtterance": "ex:Utterance_5",
+      "selectedStrategy": "VERIFY_INFERENCE",
+      "rationale": "DIALOGUE_AGENCY（対話の能動性）の確信度が0.4と低く、学習を能動的に進めたいか、あるいは受動的な支援を望むかという点について不確実な推論を直接本人に確認して検証する必要があるため。",
+      "stateSnapshot": {
+        "states": {
+          "PRIOR_KNOWLEDGE": {
+            "value": "基礎",
+            "confidence": 0.8,
+            "evidence": "大学で半年間の授業履修経験があり計算問題は自力で解けるものの、アルゴリズムのコード穴埋めなどのコード理解に課題を感じているため。"
+          },
+          "MOTIVATION": {
+            "value": "揺れ",
+            "change_talk": "高",
+            "commitment": "高",
+            "confidence": 0.8,
+            "evidence": "大学院試験合格に向けて過去問を解けるようにしたいという明確な目標があり、週30時間の学習を確保する意欲がある一方、試験までに範囲が間に合うかという強い不安を吐露しているため。"
+          },
+          "DIALOGUE_AGENCY": {
+            "value": "不明",
+            "confidence": 0.4,
+            "evidence": "現時点の対話履歴はシステムからの問いかけに対する一問一答のみであり、自発的な質問や探索、あるいは指示への依存を示す証拠が不足しているため。"
+          }
+        },
+        "context": {
+          "CONSTRAINTS": {
+            "value": "余裕あり",
+            "confidence": 0.9,
+            "evidence": "10月1日という明確な期限はあるものの、週6日・1回5時間（週30時間）という豊富な学習時間を確保できているため。"
+          }
+        },
+        "coverage": {
+          "PRIOR_KNOWLEDGE": 1.0,
+          "MOTIVATION": 1.0,
+          "DIALOGUE_AGENCY": 0.3
+        },
+        "uncertain_inference": "対話の能動性について：学習を進める際、AIから提示される手順や解説に沿って受動的に進めることを望むか、あるいは自身の疑問点をもとに能動的に質問を投げかけながら進めたいか。"
+      },
+      "updatedAt": "2026-08-26T12:31:23+09:00"
+    },
+    {
+      "@id": "ex:Utterance_6",
+      "@type": "lg:Utterance",
+      "partOf": "ex:Session_20260826_123004",
+      "occursIn": "lg:BodyPhase",
+      "prompt": "目標に近づくために、次に実行しようと考えている行動はありますか？いつ、何をするかを教えてください。",
+      "text": "今日から授業スライドの復習",
+      "diagnosticAxis": "MOTIVATION",
+      "timestamp": "2026-08-26T12:31:23+09:00"
+    },
+    {
+      "@id": "ex:CoachingDecision_6",
+      "@type": "lg:CoachingDecision",
+      "basedOnUtterance": "ex:Utterance_6",
+      "selectedStrategy": "VERIFY_INFERENCE",
+      "rationale": "DIALOGUE_AGENCYの確信度（confidence）が0.0と極めて低く、コードの穴埋めなどの難しい課題に直面した際の支援の好み（能動的か受動的・依存的か）が推測できないため、この不確かな適性推定を本人に明示して確認する必要がある。",
+      "stateSnapshot": {
+        "states": {
+          "PRIOR_KNOWLEDGE": {
+            "value": "基礎",
+            "confidence": 0.9,
+            "evidence": "大学で半年間（授業1回分）学習経験があり、計算問題は自力で解けるものの、アルゴリズムのコードの穴埋めなどのコード理解に具体的なつまずきを抱えているため。"
+          },
+          "MOTIVATION": {
+            "value": "高",
+            "change_talk": "高",
+            "commitment": "高",
+            "confidence": 0.9,
+            "evidence": "「今日から授業スライドの復習をする」という具体的な即時行動への言及（change talk/コミットメント）があり、大学院合格という明確な目標を持つ。「範囲が多すぎて間に合うか心配」という不安（sustain talk）もあるが、学習意欲は非常に高い。"
+          },
+          "DIALOGUE_AGENCY": {
+            "value": "不明",
+            "confidence": 0.0,
+            "evidence": "定型の質問に対する一問一答のみであり、自発的な質問、対話への関与、あるいは直接的な解答への依存傾向を示す発話が存在しないため。"
+          }
+        },
+        "context": {
+          "CONSTRAINTS": {
+            "value": "制約あり",
+            "confidence": 0.9,
+            "evidence": "10月1日の試験に向けて、週30時間（5時間×6日）という多大な時間を投資可能である一方、本人が「範囲が多すぎて間に合うか心配」と切迫感を感じているため。"
+          }
+        },
+        "coverage": {
+          "PRIOR_KNOWLEDGE": 1.0,
+          "MOTIVATION": 1.0,
+          "DIALOGUE_AGENCY": 0.0
+        },
+        "uncertain_inference": "コードの穴埋めなどの難しい問題に直面した際、自力で調べたり試行錯誤しながら学びたいか（能動的）、あるいは解説やヒントをステップバイステップで提示してほしいか（受動的・依存的）"
+      },
+      "updatedAt": "2026-08-26T12:31:38+09:00"
+    },
+    {
+      "@id": "ex:Utterance_7",
+      "@type": "lg:Utterance",
+      "partOf": "ex:Session_20260826_123004",
+      "occursIn": "lg:BodyPhase",
+      "prompt": "AIと学習するなら、最初に詳しい説明やロードマップを示してほしいですか？それとも、自分で質問しながら進めたいですか？理由も教えてください。",
+      "text": "はじめにロードマップを示してもらった方が助かる",
+      "diagnosticAxis": "DIALOGUE_AGENCY",
+      "timestamp": "2026-08-26T12:31:38+09:00"
+    },
+    {
+      "@id": "ex:CoachingDecision_7",
+      "@type": "lg:CoachingDecision",
+      "basedOnUtterance": "ex:Utterance_7",
+      "selectedStrategy": "CONSTRAINT_ADAPTATION",
+      "rationale": "10月1日の試験本番に向け「範囲が多すぎて間に合うか心配」という強い時間的制約とプレッシャーを抱えているため、週30時間という潤沢な学習時間を最大限活かしつつ、現実的に間に合うロードマップの提示と実行量の調整を行う必要があるため。",
+      "stateSnapshot": {
+        "states": {
+          "PRIOR_KNOWLEDGE": {
+            "value": "基礎",
+            "confidence": 0.9,
+            "evidence": "大学で半年間（1授業分）学習経験があり、計算問題は自力で解けるものの、アルゴリズムのコード穴埋めなどコードレベルの理解に課題を感じている。"
+          },
+          "MOTIVATION": {
+            "value": "高",
+            "change_talk": "高",
+            "commitment": "高",
+            "confidence": 0.8,
+            "evidence": "院試合格に向けて「今日から授業スライドの復習を始める」と具体的な行動を即座に予定している。一方で、試験範囲の広さと残り時間に対する不安も口にしている。"
+          },
+          "DIALOGUE_AGENCY": {
+            "value": "受動的",
+            "confidence": 0.8,
+            "evidence": "能動的に質問しながら進めるスタイルではなく、最初に全体像としてのロードマップを提示してもらう学習法を明確に希望している。"
+          }
+        },
+        "context": {
+          "CONSTRAINTS": {
+            "value": "制約あり",
+            "confidence": 0.9,
+            "evidence": "週6回・1回5時間という潤沢な学習時間を確保できているが、10月1日の試験本番に向けて「範囲が多すぎて間に合うか心配」という明確な時間的制約とプレッシャーを抱えている。"
+          }
+        },
+        "coverage": {
+          "PRIOR_KNOWLEDGE": 1.0,
+          "MOTIVATION": 1.0,
+          "DIALOGUE_AGENCY": 0.7
+        },
+        "uncertain_inference": "「コード理解が困難」とあるが、具体的にどのプログラミング言語（C, Java, Python等、あるいは疑似コード）を想定しているか。 "
+      },
+      "updatedAt": "2026-08-26T12:31:55+09:00"
+    },
+    {
+      "@id": "ex:Utterance_8",
+      "@type": "lg:Utterance",
+      "partOf": "ex:Session_20260826_123004",
+      "occursIn": "lg:BodyPhase",
+      "prompt": "AIの説明が分かりにくいとき、自分からどのように質問したり、別の方法で調べたりしますか？",
+      "text": "授業スライドやネットで調べなおす",
+      "diagnosticAxis": "DIALOGUE_AGENCY",
+      "timestamp": "2026-08-26T12:31:55+09:00"
+    },
+    {
+      "@id": "ex:CoachingDecision_8",
+      "@type": "lg:CoachingDecision",
+      "basedOnUtterance": "ex:Utterance_8",
+      "selectedStrategy": "DIRECT_INSTRUCTION",
+      "rationale": "DIALOGUE_AGENCYが「受動的」でロードマップを求めており、PRIOR_KNOWLEDGEが「基礎」段階でコードの理解や穴埋めに課題を感じているため、AI側から短い説明と具体例を提示する直接的な指導が適している。また、対象言語などの不確実な情報を補うため検証も並行する。",
+      "stateSnapshot": {
+        "states": {
+          "PRIOR_KNOWLEDGE": {
+            "value": "基礎",
+            "confidence": 0.85,
+            "evidence": "大学で半年間の学習経験があり計算問題は自力で解けるが、アルゴリズムのコード穴埋めやコード自体の理解に課題を感じているため。"
+          },
+          "MOTIVATION": {
+            "value": "高",
+            "change_talk": "高",
+            "commitment": "高",
+            "evidence": "大学院試験合格という明確な目標に向けて「今日から授業スライドの復習を始める」という即時的な行動意志があり、範囲の広さへの不安はあるものの高いコミットメントが見られるため。",
+            "confidence": 0.9
+          },
+          "DIALOGUE_AGENCY": {
+            "value": "受動的",
+            "confidence": 0.8,
+            "evidence": "学習開始時にまずロードマップの提示を求めており、AIの解説が分かりにくい場合もAIへの追加質問ではなく外部の授業スライドやネット等で自己解決を試みる傾向があるため。"
+          }
+        },
+        "context": {
+          "CONSTRAINTS": {
+            "value": "余裕あり",
+            "confidence": 0.85,
+            "evidence": "1回5時間、週6日（週30時間）という、学習に投下できる非常に豊富な時間リソースを持っているため。"
+          }
+        },
+        "coverage": {
+          "PRIOR_KNOWLEDGE": 1.0,
+          "MOTIVATION": 1.0,
+          "DIALOGUE_AGENCY": 1.0
+        },
+        "uncertain_inference": "自力で解けるとする「計算問題」の具体的なトピック範囲（計算量評価、各種アルゴリズムのトレースなど）と、理解が困難なコードの記述言語（C、Java、擬似コードなど）。"
+      },
+      "updatedAt": "2026-08-26T12:32:19+09:00"
+    },
+    {
+      "@id": "ex:Utterance_9",
+      "@type": "lg:Utterance",
+      "partOf": "ex:Session_20260826_123004",
+      "occursIn": "lg:BodyPhase",
+      "prompt": "新しい内容を学ぶとき、提示された答えを確認することと、疑問点や応用例を自分で探索することのどちらが多いですか？具体例を教えてください。",
+      "text": "まずは簡単な問題などを解き、回答解説を見ながら確認する",
+      "diagnosticAxis": "DIALOGUE_AGENCY",
+      "timestamp": "2026-08-26T12:32:19+09:00"
+    },
+    {
+      "@id": "ex:CoachingDecision_9",
+      "@type": "lg:CoachingDecision",
+      "basedOnUtterance": "ex:Utterance_9",
+      "selectedStrategy": "COLLABORATIVE_PLANNING",
+      "rationale": "「大学院試験合格」という高いモチベーションがあり、週30時間という豊富な学習時間を確保できているため、具体的な学習ロードマップを共同で作成するアプローチが最適である。その計画作成の過程において、本人が「自力で解ける」とする計算問題の具体的な範囲や難易度（アルゴリズムや計算量など）を問いかけ、不確かな前提を検証する。",
+      "stateSnapshot": {
+        "states": {
+          "PRIOR_KNOWLEDGE": {
+            "value": "基礎",
+            "confidence": 0.85,
+            "evidence": "大学で半年間学習し、計算問題は自力で解けるものの、アルゴリズムのコード穴埋めなど実装・コード理解の段階でつまずいているため、概念理解はできているが応用力が不足している基礎段階と判定。"
+          },
+          "MOTIVATION": {
+            "value": "高",
+            "change_talk": "中",
+            "commitment": "高",
+            "confidence": 0.9,
+            "evidence": "「大学院試験合格」という明確な目標に対し、不安（範囲が多すぎて間に合うか心配）を抱きつつも、「今日から授業スライドの復習をする」という即時かつ具体的な行動へのコミットメントを示しているため。"
+          },
+          "DIALOGUE_AGENCY": {
+            "value": "混合",
+            "confidence": 0.8,
+            "evidence": "「ロードマップを提示してほしい」「解説を確認する」という受動的・システム主導の学習を望む一方で、分からない時には「ネットやスライドで自ら調べ直す」という自発的な探索行動の意思も持っているため。"
+          }
+        },
+        "context": {
+          "CONSTRAINTS": {
+            "value": "余裕あり",
+            "confidence": 0.95,
+            "evidence": "1回5時間、週6回（週30時間）という、学習に投下できる時間が非常に多く確保されているため。"
+          }
+        },
+        "coverage": {
+          "PRIOR_KNOWLEDGE": 1.0,
+          "MOTIVATION": 1.0,
+          "DIALOGUE_AGENCY": 0.8
+        },
+        "uncertain_inference": "「計算問題はいける」としているが、具体的にどの難易度・どのアルゴリズム（計算量の導出、ハッシュやグラフの操作など）の計算までを指しているのか。"
+      },
+      "updatedAt": "2026-08-26T12:32:40+09:00"
+    },
+    {
+      "@id": "ex:Concept_データ構造とアルゴリズム",
+      "@type": "lg:Concept",
+      "label": "データ構造とアルゴリズム"
+    },
+    {
+      "@id": "ex:Mastery_1",
+      "@type": "lg:MasteryRecord",
+      "heldBy": "ex:Learner_A",
+      "aboutConcept": "ex:Concept_データ構造とアルゴリズム",
+      "level": 0.3,
+      "confidence": 0.7,
+      "trend": "不明",
+      "updatedAt": "2026-08-26T12:32:50+09:00"
+    },
+    {
+      "@id": "ex:Evidence_1",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_1",
+      "evidenceFor": "ex:Mastery_1",
+      "direction": "不明",
+      "rationale": "大学で半年間（1講義分）の学習経験があるとの自己申告から、基礎的な概念への接触経験はあると判断できるが、現在の具体的な定着度は不明であるため。"
+    },
+    {
+      "@id": "ex:Motivation_1",
+      "@type": "lg:MotivationState",
+      "changeTalkStrength": "不明",
+      "commitmentLevel": "中",
+      "confidence": 0.5,
+      "updatedAt": "2026-08-26T12:32:50+09:00"
+    },
+    {
+      "@id": "ex:Evidence_2",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_1",
+      "evidenceFor": "ex:Motivation_1",
+      "direction": "観測",
+      "rationale": "自ら学びたい分野として選択していることから一定の学習意欲（コミットメント）は伺えるが、具体的な目標や変化への動機（チェンジトーク）を測る表現は不足しているため。"
+    },
+    {
+      "@id": "ex:DialogueAgency_1",
+      "@type": "lg:DialogueStyleObservation",
+      "styleValue": "混合",
+      "confidence": 0.6,
+      "updatedAt": "2026-08-26T12:32:50+09:00"
+    },
+    {
+      "@id": "ex:Evidence_3",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_1",
+      "evidenceFor": "ex:DialogueAgency_1",
+      "direction": "観測",
+      "rationale": "システムの質問に対して過不足なく正確に回答しているものの、自発的な質問や要求などは見られず、現段階では能動性の高低を断定しにくいため。"
+    },
+    {
+      "@id": "ex:VerificationNeed_1",
+      "@type": "lg:VerificationNeed",
+      "fromUtterance": "ex:Utterance_1",
+      "verificationStatus": "未確認",
+      "question": "大学での半年間の講義では、具体的にどのようなテーマ（例：ソート、探索、スタックやキューなど）を扱いましたか？また、その中で「ここは理解できた」「ここは難しかった」という具体的なポイントがあれば教えていただけますか？"
+    },
+    {
+      "@id": "ex:Concept_データ構造とアルゴリズム_計算問題",
+      "@type": "lg:Concept",
+      "label": "データ構造とアルゴリズム（計算問題）"
+    },
+    {
+      "@id": "ex:Mastery_2",
+      "@type": "lg:MasteryRecord",
+      "heldBy": "ex:Learner_A",
+      "aboutConcept": "ex:Concept_データ構造とアルゴリズム_計算問題",
+      "level": 0.4,
+      "confidence": 0.3,
+      "trend": "不明",
+      "updatedAt": "2026-08-26T12:33:02+09:00"
+    },
+    {
+      "@id": "ex:Evidence_4",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_2",
+      "evidenceFor": "ex:Mastery_2",
+      "direction": "不明",
+      "rationale": "「計算問題はいける」という発話から、特定の計算を伴う課題を自力で解く既有知識があることは推測されるが、具体的な範囲や難易度までは特定できないため。"
+    },
+    {
+      "@id": "ex:DialogueAgency_2",
+      "@type": "lg:DialogueStyleObservation",
+      "styleValue": "受動的",
+      "confidence": 0.5,
+      "updatedAt": "2026-08-26T12:33:02+09:00"
+    },
+    {
+      "@id": "ex:Evidence_5",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_2",
+      "evidenceFor": "ex:DialogueAgency_2",
+      "direction": "観測",
+      "rationale": "具体例を求める問いに対して一言の簡潔な応答にとどまっており、能動的な情報の開示や自発的な探索の姿勢は現時点では見られないため。"
+    },
+    {
+      "@id": "ex:VerificationNeed_2",
+      "@type": "lg:VerificationNeed",
+      "fromUtterance": "ex:Utterance_2",
+      "verificationStatus": "未確認",
+      "question": "計算問題が得意とのこと、頼もしいですね！具体的には、時間計算量（O記法）の計算や、特定のアルゴリズムのトレースなどのことでしょうか？"
+    },
+    {
+      "@id": "ex:Concept_アルゴリズムのコード理解",
+      "@type": "lg:Concept",
+      "label": "アルゴリズムのコード理解"
+    },
+    {
+      "@id": "ex:Mastery_3",
+      "@type": "lg:MasteryRecord",
+      "heldBy": "ex:Learner_A",
+      "aboutConcept": "ex:Concept_アルゴリズムのコード理解",
+      "level": 0.3,
+      "confidence": 0.8,
+      "trend": "不明",
+      "updatedAt": "2026-08-26T12:33:11+09:00"
+    },
+    {
+      "@id": "ex:Evidence_6",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_3",
+      "evidenceFor": "ex:Mastery_3",
+      "direction": "不明",
+      "rationale": "「コードの穴埋めなどコード理解が困難」という発話から、アルゴリズムのプログラムコードとしての解釈やトレースに明確なつまずきを抱えていることが判断できるため。"
+    },
+    {
+      "@id": "ex:DialogueAgency_3",
+      "@type": "lg:DialogueStyleObservation",
+      "styleValue": "受動的",
+      "confidence": 0.6,
+      "updatedAt": "2026-08-26T12:33:11+09:00"
+    },
+    {
+      "@id": "ex:Evidence_7",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_3",
+      "evidenceFor": "ex:DialogueAgency_3",
+      "direction": "観測",
+      "rationale": "質問に対して最小限の表現で端的に回答するのみであり、自発的な質問の生成や、解決に向けた主体的・能動的な探索行動は観察されないため。"
+    },
+    {
+      "@id": "ex:VerificationNeed_3",
+      "@type": "lg:VerificationNeed",
+      "fromUtterance": "ex:Utterance_3",
+      "verificationStatus": "未確認",
+      "question": "コード理解が困難とのことですが、対象としているプログラミング言語（C、Java、Pythonなど）や、特に難しく感じるアルゴリズムの分野（ソート、探索、動的計画法など）があれば教えていただけますか？"
+    },
+    {
+      "@id": "ex:Motivation_4",
+      "@type": "lg:MotivationState",
+      "changeTalkStrength": "高",
+      "commitmentLevel": "中",
+      "confidence": 0.85,
+      "updatedAt": "2026-08-26T12:33:23+09:00"
+    },
+    {
+      "@id": "ex:Evidence_8",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_4",
+      "evidenceFor": "ex:Motivation_4",
+      "direction": "観測",
+      "rationale": "「大学院試験に合格するため」という非常に明確な目的（理由・必要性）が語られており、変化への動機づけ（change talk）は高い。一方で、「ある程度解けるようにしたい」という控えめな表現が含まれるため、現時点でのコミットメントは「中」程度と評価される。"
+    },
+    {
+      "@id": "ex:DialogueAgency_4",
+      "@type": "lg:DialogueStyleObservation",
+      "styleValue": "受動的",
+      "confidence": 0.8,
+      "updatedAt": "2026-08-26T12:33:23+09:00"
+    },
+    {
+      "@id": "ex:Evidence_9",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_4",
+      "evidenceFor": "ex:DialogueAgency_4",
+      "direction": "観測",
+      "rationale": "質問に対して簡潔に必要な情報を回答するに留まっており、自発的な質問の生成や、話題を自ら広げるような能動的な対話姿勢は観察されないため。"
+    },
+    {
+      "@id": "ex:VerificationNeed_4",
+      "@type": "lg:VerificationNeed",
+      "fromUtterance": "ex:Utterance_4",
+      "verificationStatus": "未確認",
+      "question": "大学院の試験に向けて、具体的にいつ頃までに、どの過去問をどの程度（例えば、自力で合格最低点を突破できるレベルなど）解けるようになることを目指していますか？"
+    },
+    {
+      "@id": "ex:Motivation_5",
+      "@type": "lg:MotivationState",
+      "changeTalkStrength": "中",
+      "commitmentLevel": "高",
+      "confidence": 0.8,
+      "updatedAt": "2026-08-26T12:33:35+09:00"
+    },
+    {
+      "@id": "ex:Evidence_10",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_5",
+      "evidenceFor": "ex:Motivation_5",
+      "direction": "観測",
+      "rationale": "大学院試験合格という強い目標へのコミットメントを維持しつつも、範囲の広さによる不安から、目標達成に向けた道筋に対して懸念を示している（Change talkにおける「準備・障壁」の表出）。"
+    },
+    {
+      "@id": "ex:DialogueAgency_5",
+      "@type": "lg:DialogueStyleObservation",
+      "styleValue": "受動的",
+      "confidence": 0.8,
+      "updatedAt": "2026-08-26T12:33:35+09:00"
+    },
+    {
+      "@id": "ex:Evidence_11",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_5",
+      "evidenceFor": "ex:DialogueAgency_5",
+      "direction": "観測",
+      "rationale": "システムからの問いかけに対して簡潔かつ実直に回答しているが、自発的な質問の生成や、主体的に対話を誘導するような発言は見られないため。"
+    },
+    {
+      "@id": "ex:StrategyUsage_5",
+      "@type": "lg:StrategyUsage",
+      "usedBy": "ex:Learner_A",
+      "employsStrategy": "lg:Planning",
+      "frequency": 0.0,
+      "confidence": 0.7,
+      "updatedAt": "2026-08-26T12:33:35+09:00"
+    },
+    {
+      "@id": "ex:Evidence_12",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_5",
+      "evidenceFor": "ex:StrategyUsage_5",
+      "direction": "観測",
+      "rationale": "試験日までの残り時間と学習範囲を照らし合わせ、スケジュール管理（プランニング）の必要性を強く認識しているものの、具体的な計画立案や優先順位付けはまだ実行できていない状態であるため。"
+    },
+    {
+      "@id": "ex:VerificationNeed_5",
+      "@type": "lg:VerificationNeed",
+      "fromUtterance": "ex:Utterance_5",
+      "verificationStatus": "未確認",
+      "question": "試験日までの具体的な期間と、現時点で把握している過去問の出題傾向や優先分野について教えていただけますか？"
+    },
+    {
+      "@id": "ex:Motivation_6",
+      "@type": "lg:MotivationState",
+      "changeTalkStrength": "高",
+      "commitmentLevel": "高",
+      "confidence": 0.85,
+      "updatedAt": "2026-08-26T12:33:46+09:00"
+    },
+    {
+      "@id": "ex:Evidence_13",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_6",
+      "evidenceFor": "ex:Motivation_6",
+      "direction": "観測",
+      "rationale": "「今日から」という即時的な開始時期と、「授業スライドの復習」という具体的な行動を自ら明確に宣言しており、行動変容に向けた高い準備性とコミットメント（チェンジトークの表明）が示されているため。"
+    },
+    {
+      "@id": "ex:DialogueAgency_6",
+      "@type": "lg:DialogueStyleObservation",
+      "styleValue": "混合",
+      "confidence": 0.75,
+      "updatedAt": "2026-08-26T12:33:46+09:00"
+    },
+    {
+      "@id": "ex:Evidence_14",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_6",
+      "evidenceFor": "ex:DialogueAgency_6",
+      "direction": "観測",
+      "rationale": "質問に答える形で自身の具体的な意思や計画を主体的に述べているが、システムに対して自発的に質問を生成したり、対話の流れを自ら牽引したりするような能動的な関与までは見られないため。"
+    },
+    {
+      "@id": "ex:StrategyUsage_6",
+      "@type": "lg:StrategyUsage",
+      "usedBy": "ex:Learner_A",
+      "employsStrategy": "lg:Planning",
+      "frequency": 0.7,
+      "confidence": 0.8,
+      "updatedAt": "2026-08-26T12:33:46+09:00"
+    },
+    {
+      "@id": "ex:Evidence_15",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_6",
+      "evidenceFor": "ex:StrategyUsage_6",
+      "direction": "観測",
+      "rationale": "「いつ（今日から）」「何を（授業スライドの復習）」という直近の学習活動を具体的に割り当て、実行に移そうとする計画（プランニング）方略が観察されるため。"
+    },
+    {
+      "@id": "ex:VerificationNeed_6",
+      "@type": "lg:VerificationNeed",
+      "fromUtterance": "ex:Utterance_6",
+      "verificationStatus": "未確認",
+      "question": "今日から授業スライドの復習を始められるのは素晴らしいですね。範囲が非常に広いとのことですが、まずはどの分野のスライドから手をつけるか決めていますか？"
+    },
+    {
+      "@id": "ex:DialogueAgency_7",
+      "@type": "lg:DialogueStyleObservation",
+      "styleValue": "受動的",
+      "confidence": 0.8,
+      "updatedAt": "2026-08-26T12:34:00+09:00"
+    },
+    {
+      "@id": "ex:Evidence_16",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_7",
+      "evidenceFor": "ex:DialogueAgency_7",
+      "direction": "観測",
+      "rationale": "「自分で質問しながら進める」という能動的な対話形式よりも、「最初にロードマップを提示してもらう」という、システム側から提示される構造や導きに依存する（システム主導を望む）受動的なスタイルを選択しているため。"
+    },
+    {
+      "@id": "ex:StrategyUsage_7",
+      "@type": "lg:StrategyUsage",
+      "usedBy": "ex:Learner_A",
+      "employsStrategy": "lg:Planning",
+      "frequency": 0.2,
+      "confidence": 0.7,
+      "updatedAt": "2026-08-26T12:34:00+09:00"
+    },
+    {
+      "@id": "ex:Evidence_17",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_7",
+      "evidenceFor": "ex:StrategyUsage_7",
+      "direction": "観測",
+      "rationale": "学習の道筋（ロードマップ）を求める姿勢から、学習計画（planning）の必要性を認識しているものの、自律的に計画を立てるよりは外部からのロードマップ提示（他者による計画設計）を強く望んでいる状態が伺えるため。"
+    },
+    {
+      "@id": "ex:VerificationNeed_7",
+      "@type": "lg:VerificationNeed",
+      "fromUtterance": "ex:Utterance_7",
+      "verificationStatus": "未確認",
+      "question": "ロードマップをはじめに確認したい理由について、例えば「試験日までに間に合わせるための効率的な学習ルートを知りたい」といった、スケジュール管理や範囲の広さに関する不安が背景にあるのでしょうか？"
+    },
+    {
+      "@id": "ex:Motivation_8",
+      "@type": "lg:MotivationState",
+      "changeTalkStrength": "高",
+      "commitmentLevel": "高",
+      "confidence": 0.85,
+      "updatedAt": "2026-08-26T12:34:12+09:00"
+    },
+    {
+      "@id": "ex:Evidence_18",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_8",
+      "evidenceFor": "ex:Motivation_8",
+      "direction": "観測",
+      "rationale": "大学院試験合格という明確な動機があり、「今日から授業スライドの復習をする」という具体的かつ即時的な行動へのコミットメントを示しているため。"
+    },
+    {
+      "@id": "ex:DialogueAgency_8",
+      "@type": "lg:DialogueStyleObservation",
+      "styleValue": "混合",
+      "confidence": 0.8,
+      "updatedAt": "2026-08-26T12:34:12+09:00"
+    },
+    {
+      "@id": "ex:Evidence_19",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_8",
+      "evidenceFor": "ex:DialogueAgency_8",
+      "direction": "観測",
+      "rationale": "AIに対して自発的に質問を重ねて解決を図るより、授業スライドやネットといった外部リソースを参照して自己解決（調べ直し）する傾向があるため。AIとの対話自体は受動的/回避的な側面もあるが、学習自体には能動的な問題解決行動が見られる。"
+    },
+    {
+      "@id": "ex:StrategyUsage_8",
+      "@type": "lg:StrategyUsage",
+      "usedBy": "ex:Learner_A",
+      "employsStrategy": "lg:Monitoring",
+      "frequency": 0.7,
+      "confidence": 0.75,
+      "updatedAt": "2026-08-26T12:34:12+09:00"
+    },
+    {
+      "@id": "ex:Evidence_20",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_8",
+      "evidenceFor": "ex:StrategyUsage_8",
+      "direction": "観測",
+      "rationale": "AIの説明が理解できないという状況において、自身の理解度を認識し、スライドやネットを使って「調べなおす」という理解の監視・修正行動（monitoring）を計画しているため。"
+    },
+    {
+      "@id": "ex:VerificationNeed_8",
+      "@type": "lg:VerificationNeed",
+      "fromUtterance": "ex:Utterance_8",
+      "verificationStatus": "未確認",
+      "question": "AIの説明が分かりにくいとき、AIに追加で質問するより、外部のネットやスライドで調べる方がスムーズに進めやすいと感じますか？"
+    },
+    {
+      "@id": "ex:Motivation_9",
+      "@type": "lg:MotivationState",
+      "changeTalkStrength": "中",
+      "commitmentLevel": "中",
+      "confidence": 0.7,
+      "updatedAt": "2026-08-26T12:34:25+09:00"
+    },
+    {
+      "@id": "ex:Evidence_21",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_9",
+      "evidenceFor": "ex:Motivation_9",
+      "direction": "観測",
+      "rationale": "試験日までの時間不足に対する不安（Sustain Talk）を口にしつつも、「今日から授業スライドの復習を始める」という具体的な行動意志（Change Talk）を表明しており、一定のコミットメントが認められるため。"
+    },
+    {
+      "@id": "ex:DialogueAgency_9",
+      "@type": "lg:DialogueStyleObservation",
+      "styleValue": "受動的",
+      "confidence": 0.8,
+      "updatedAt": "2026-08-26T12:34:25+09:00"
+    },
+    {
+      "@id": "ex:Evidence_22",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_9",
+      "evidenceFor": "ex:DialogueAgency_9",
+      "direction": "観測",
+      "rationale": "事前にロードマップを提示してほしいという要望に加え、新しい内容を学ぶ際も自発的な探索より「提示された解答解説を読み、確認する」プロセスを優先する傾向から、構造化された支援や情報の提示を好む受動的な傾向が強いと判断できるため。"
+    },
+    {
+      "@id": "ex:StrategyUsage_9",
+      "@type": "lg:StrategyUsage",
+      "usedBy": "ex:Learner_A",
+      "employsStrategy": "lg:Monitoring",
+      "frequency": 0.6,
+      "confidence": 0.7,
+      "updatedAt": "2026-08-26T12:34:25+09:00"
+    },
+    {
+      "@id": "ex:Evidence_23",
+      "@type": "lg:EvidenceLink",
+      "fromUtterance": "ex:Utterance_9",
+      "evidenceFor": "ex:StrategyUsage_9",
+      "direction": "観測",
+      "rationale": "「問題を解いて回答解説で確認する」というアプローチや、理解できない場合に「スライドやネットで調べ直す」という行動から、自身の理解状態を把握・修正しようとするモニタリング（Monitoring）方略が意識されているため。"
+    },
+    {
+      "@id": "ex:VerificationNeed_9",
+      "@type": "lg:VerificationNeed",
+      "fromUtterance": "ex:Utterance_9",
+      "verificationStatus": "未確認",
+      "question": "試験に向けて、今一番不安を感じていて、優先的にロードマップを作りたい具体的な科目や単元はありますか？"
+    }
+  ]
+}

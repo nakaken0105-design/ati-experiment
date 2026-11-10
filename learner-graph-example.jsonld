@@ -1,0 +1,25 @@
+{
+  "@context": {
+    "lg": "https://example.org/learner-graph#",
+    "ex": "https://example.org/instance#",
+    "schema": "https://schema.org/"
+  },
+  "@graph": [
+    {"@id": "ex:Concept_for文", "@type": "lg:Concept", "label": "for文", "prerequisiteOf": "ex:Concept_リスト内包表記"},
+    {"@id": "ex:Concept_リスト内包表記", "@type": "lg:Concept", "label": "リスト内包表記", "prerequisiteOf": "ex:Concept_ジェネレータ式"},
+    {"@id": "ex:Concept_ジェネレータ式", "@type": "lg:Concept", "label": "ジェネレータ式"},
+    {"@id": "ex:Learner_taro", "@type": ["lg:Learner", "schema:Person"], "name": "太郎", "hasGoal": "ex:Goal_1", "participatedIn": "ex:Session_1"},
+    {"@id": "ex:Goal_1", "@type": "lg:Goal", "inDomain": "Pythonプログラミング", "targetConcept": "ex:Concept_ジェネレータ式", "deadline": "2026-09-30"},
+    {"@id": "ex:Session_1", "@type": "lg:Session"},
+    {"@id": "ex:Mastery_t0", "@type": "lg:MasteryRecord", "heldBy": "ex:Learner_taro", "aboutConcept": "ex:Concept_リスト内包表記", "level": 0.1, "confidence": 0.2, "trend": "維持"},
+    {"@id": "ex:Utterance_17", "@type": "lg:Utterance", "partOf": "ex:Session_1", "occursIn": "lg:BodyPhase", "text": "for文で書いたコードをリスト内包表記に直してみたけど、なぜかエラーになりました。多分書き方を間違えたと思うので、正しい書き方を教えてください。"},
+    {"@id": "ex:Mastery_t1", "@type": "lg:MasteryRecord", "heldBy": "ex:Learner_taro", "aboutConcept": "ex:Concept_リスト内包表記", "level": 0.35, "confidence": 0.45, "trend": "上昇"},
+    {"@id": "ex:Motivation_t1", "@type": "lg:MotivationState", "changeTalkStrength": "中", "commitmentLevel": "中"},
+    {"@id": "ex:DialogueStyle_t1", "@type": "lg:DialogueStyleObservation", "styleValue": "能動的"},
+    {"@id": "ex:StrategyUsage_t1", "@type": "lg:StrategyUsage", "usedBy": "ex:Learner_taro", "employsStrategy": "lg:Elaboration", "frequency": 0.5, "confidence": 0.4},
+    {"@id": "ex:Evidence_1", "@type": "lg:EvidenceLink", "fromUtterance": "ex:Utterance_17", "evidenceFor": "ex:Mastery_t1", "direction": "上方修正", "rationale": "for文からの書き換えを自力で試みているため。"},
+    {"@id": "ex:Evidence_2", "@type": "lg:EvidenceLink", "fromUtterance": "ex:Utterance_17", "evidenceFor": "ex:Motivation_t1", "direction": "維持", "rationale": "自発的な試行があるため。"},
+    {"@id": "ex:Evidence_3", "@type": "lg:EvidenceLink", "fromUtterance": "ex:Utterance_17", "evidenceFor": "ex:DialogueStyle_t1", "direction": "観測", "rationale": "試行後に質問しているため能動的と判断。"},
+    {"@id": "ex:Evidence_4", "@type": "lg:EvidenceLink", "fromUtterance": "ex:Utterance_17", "evidenceFor": "ex:StrategyUsage_t1", "direction": "上方修正", "rationale": "既習のfor文を新構文に当てはめる精緻化が見られるため。"}
+  ]
+}

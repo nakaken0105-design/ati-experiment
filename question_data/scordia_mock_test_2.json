@@ -1,0 +1,461 @@
+{
+  "title": "TOEIC 予想問題 第2回（Part 5事後テストA用）",
+  "mock_number": 2,
+  "assessment_use": "事後テストA用",
+  "source_url": "https://scordia.net/mock-test/2",
+  "source_name": "Scordia",
+  "permission_note": "研究実験での利用許可を取得済み",
+  "question_count": 30,
+  "questions": [
+    {
+      "number": 1,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The company offers generous benefits, ______ health insurance and retirement plans.",
+      "choices": [
+        "inclusion",
+        "including",
+        "included",
+        "include"
+      ],
+      "answer": 2,
+      "explanation": "正解 B included は過去分詞（または過去形）。コンマの後で例を導く語ではなく、この位置では文が成り立ちません。 詳しい解説 including は前置詞または分詞として機能し、「〜を含む、〜などをはじめとして」という意味で具体例を列挙する際に用います。本問では generous benefits の内容を health insurance と retirement plans で例示しており、including がそのつなぎ役を担います。include（動詞原形）は別の主語・述語として機能してしまいます。included は「含まれている」という受動の意味になり例示には不自然、inclusion は名詞のため接続詞的な役割を果たせません。 選択肢ごとの検討 ( A ) inclusion は名詞「含めること、包含」。接続詞的な役割は果たせず、この位置に名詞を置いても文法的に機能しません。 ( B ) 正解。including は「〜を含む」という意味の前置詞的分詞。コンマの後に続けて具体例を列挙するTOEIC頻出パターンです。 ( C ) included は過去分詞（または過去形）。コンマの後で例を導く語ではなく、この位置では文が成り立ちません。 ( D ) include は動詞原形。文中にすでに offers という述語動詞があり、ここに再び動詞原形を置くと文構造が崩れます。 覚え方のコツ including ～「〜を含む」は列挙の定番表現で、such as / namely / for example と同様に具体例を導きます。Part 5 では including の品詞（前置詞）を問う問題が頻出です。後ろに名詞が続くことを確認しましょう。 例文 The benefits package includes various perks, including gym membership and flexible working hours. 福利厚生パッケージには、ジム会員権や柔軟な勤務時間など様々な特典が含まれています。 The conference will address several topics, including supply chain optimization and digital transformation. カンファレンスでは、サプライチェーンの最適化やデジタルトランスフォーメーションを含むいくつかのトピックを取り上げます。 The renovation project covered all common areas, including the lobby, conference rooms, and cafeteria. 改修プロジェクトは、ロビー、会議室、カフェテリアを含むすべての共用エリアを対象としました。"
+    },
+    {
+      "number": 2,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The annual report provides a ______ overview of the company's financial performance.",
+      "choices": [
+        "comprehensive",
+        "comprehensively",
+        "comprehension",
+        "comprehend"
+      ],
+      "answer": 1,
+      "explanation": "正解 A 名詞overviewを修飾する形容詞comprehensive「包括的な」が正解。a comprehensive overview「包括的な概要」。 詳しい解説 空欄は冠詞 a と名詞 overview の間にあり、名詞を前から修飾する形容詞が求められます。comprehensive は「包括的な、総合的な」という意味の形容詞で、a comprehensive overview「包括的な概要」という意味を作ります。comprehend は動詞（理解する）、comprehensively は副詞（包括的に）、comprehension は名詞（理解力）であり、名詞の前に置いて修飾する形容詞としては機能しません。語形識別の典型問題です。 選択肢ごとの検討 ( A ) 正解。comprehensive は形容詞「包括的な」。a comprehensive overview で「包括的な概要」という自然な名詞句を作ります。 ( B ) comprehensively は副詞「包括的に」。副詞は名詞を修飾できないため、この位置には不適です。 ( C ) comprehension は名詞「理解（力）」。名詞が連続する形になり、a comprehension overview は自然な英語表現ではありません。 ( D ) comprehend は動詞「理解する」。冠詞と名詞の間に動詞は置けません。 覚え方のコツ 語形問題では「冠詞（a/an/the）+ ______ + 名詞」のパターンが見えたら、空欄は形容詞と即断できます。comprehensive / detailed / substantial / thorough などの形容詞を形で覚えておくと素早く解答できます。 例文 The audit team delivered a comprehensive report on the company's financial health last quarter. 監査チームは先四半期、会社の財務状況に関する包括的なレポートを提出しました。 A comprehensive training program was introduced to improve staff performance across all departments. 全部門のスタッフのパフォーマンス向上を目的に、包括的な研修プログラムが導入されました。 The board requested a comprehensive overview of the proposed acquisition before voting. 取締役会は投票前に、提案された買収の包括的な概要を要求しました。"
+    },
+    {
+      "number": 3,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "______ the terms of the contract, the supplier must deliver all goods within ten business days.",
+      "choices": [
+        "Instead of",
+        "According to",
+        "Aside from",
+        "In spite of"
+      ],
+      "answer": 2,
+      "explanation": "正解 B According to ～「〜によれば、〜に従って」。契約条件に従い、というTOEIC頻出表現。 詳しい解説 According to ～ は「〜によれば、〜に従って」という意味の前置詞句で、情報源や規定を示す際に広く使われます。本問では the terms of the contract「契約条件」という規定を根拠として示しており、According to the terms of the contract 全体が副詞句として文頭に立っています。In spite of は「〜にもかかわらず」（逆接）、Instead of は「〜の代わりに」（代替）、Aside from は「〜はさておき、〜に加えて」という意味で、いずれも文意に合いません。 選択肢ごとの検討 ( A ) Instead of ～「〜の代わりに」。代替を示す表現で、契約条件を根拠として示す文意には使えません。 ( B ) 正解。According to ～「〜によれば、〜に従って」。契約条件に従い納品期限が設定されているという文意を自然に作ります。 ( C ) Aside from ～「〜はさておき、〜に加えて」。追加・除外を示す表現であり、規定を根拠として述べる文脈には不適です。 ( D ) In spite of ～「〜にもかかわらず」。逆接の意味を持ち、契約条件があっても納品義務を示す文脈とは論理が合いません。 覚え方のコツ According to ～ はビジネス文書で最頻出の前置詞句の一つです。情報源（レポート・規定・合意）を示す文脈で必ず使えるよう定着させましょう。Part 6 の文脈問題でも登場します。 例文 According to the service agreement, all maintenance requests must be submitted within 48 hours. サービス契約によれば、すべてのメンテナンス依頼は48時間以内に提出しなければなりません。 According to the latest sales report, revenue has grown by 15 percent year over year. 最新の売上報告によると、収益は前年比15%成長しています。 According to company policy, employees are entitled to 20 days of paid leave annually. 社内規定によれば、従業員は年間20日の有給休暇を取得する権利があります。"
+    },
+    {
+      "number": 4,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The marketing team has been working on the project ______ January.",
+      "choices": [
+        "during",
+        "from",
+        "for",
+        "since"
+      ],
+      "answer": 4,
+      "explanation": "正解 D 現在完了進行形と共に起点を表すにはsinceを使う。forは期間、duringは特定の期間中を表す。 詳しい解説 has been working（現在完了進行形）と組み合わせて「起点（〜以来ずっと）」を表すには since を使います。since January で「1月以来ずっとプロジェクトに取り組んでいる」という意味になります。for は「期間の長さ」を示し（for three months「3か月間」）、特定の時点名詞とは組み合わせません。during は「〜の期間中」を表し、during January は「1月の間に」の意味ですが、「1月から今まで続く」という起点を表せないため不可です。from は起点を示せますが、from ～ to ～ のようにペアで使うのが通例です。 選択肢ごとの検討 ( A ) during は「〜の期間中」を表しますが、現在完了との共起は一般的ではなく、during January は「1月の間ずっと」という単純な期間表現になります。 ( B ) from は起点を示しますが、from ～ to ～ または from ～ onward のようにペアまたは方向を示す表現が通例です。from January 単独では不完全です。 ( C ) for は「期間の長さ」を示す前置詞。for January という表現は英語として成立しません。for three months のように数量表現が続きます。 ( D ) 正解。since は「〜以来（起点）」を示す前置詞で、現在完了（進行）形と組み合わせて使います。since January「1月以来」が正しい表現です。 覚え方のコツ since と for の使い分けは現在完了の定番問題です。since の後は「時点（January / 2020 / last year）」、for の後は「期間（three months / a long time）」と覚えましょう。現在完了形が見えたら since か for の選択問題が来ると予測できます。 例文 The development team has been working on the new platform since the beginning of the year. 開発チームは年明けからずっと新しいプラットフォームの開発に取り組んでいます。 Our partnership with the supplier has continued since we signed the initial agreement in 2018. 2018年に最初の契約を締結して以来、サプライヤーとのパートナーシップは継続しています。 She has been managing the overseas accounts since her promotion to senior manager last April. 昨年4月にシニアマネージャーに昇進して以来、彼女は海外アカウントを管理しています。"
+    },
+    {
+      "number": 5,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "______ carefully reviewing the terms, the client signed the contract.",
+      "choices": [
+        "After",
+        "Until",
+        "During",
+        "While"
+      ],
+      "answer": 1,
+      "explanation": "正解 A After + -ing「〜した後」。条件を慎重に確認した後、契約書に署名した。 詳しい解説 After + 動名詞（-ing）は「〜した後に」という意味の時間表現を作ります。After carefully reviewing the terms「条件を慎重に検討した後」という副詞句が文頭に立っています。Until は「〜するまで」を表し、署名したという過去の出来事とは結びつかず、文が成り立ちません。While は同時進行（〜している間）、During は特定の期間中を示し、動名詞と組み合わせても「〜の間」という意味になるため文意に合いません。 選択肢ごとの検討 ( A ) 正解。After + -ing「〜した後」。条件を慎重に検討した後、契約書に署名したという時系列が自然に示されます。 ( B ) Until は「〜するまで」を表す語。Until carefully reviewing ～, the client signed では論理がつながりません。 ( C ) During + -ing は文法的に不自然です。During は通常、名詞の前に置かれます（during the review / during the meeting）。 ( D ) While + -ing は「〜している間（同時進行）」。While carefully reviewing the terms と結ぶと「条件を検討しながら署名した」という意味になり不自然です。 覚え方のコツ After / Upon / While + -ing は時間の副詞句を作る定番パターンです。After（後に）、Upon（すぐに）、While（している間）の意味の違いを整理しましょう。ビジネス文書では Upon receipt of ～「〜を受け取り次第」もよく登場します。 例文 After reviewing all the proposals, the committee selected the most cost-effective solution. 全提案を検討した後、委員会は最もコスト効率の良いソリューションを選定しました。 After completing the onboarding process, new employees will be assigned to their respective teams. オンボーディングプロセスを完了した後、新入社員はそれぞれのチームに配属されます。 After consulting with the legal department, management decided to proceed with the acquisition. 法務部門と協議した後、経営陣は買収を進める決定を下しました。"
+    },
+    {
+      "number": 6,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The investment is expected to yield a ______ return within the first two years.",
+      "choices": [
+        "substance",
+        "substantially",
+        "substantiate",
+        "substantial"
+      ],
+      "answer": 4,
+      "explanation": "正解 D 名詞returnを修飾する形容詞substantial「相当な」が正解。a substantial return「かなりのリターン」。 詳しい解説 空欄は冠詞 a と名詞 return の間にあり、名詞を修飾する形容詞が入ります。substantial は「相当な、かなりの」という意味の形容詞で、a substantial return「相当なリターン、大きな収益」という意味になります。substance は名詞（物質、中身）、substantially は副詞（かなり）、substantiate は動詞（実証する）であり、いずれも名詞修飾の形容詞位置には置けません。語尾 -tial に注目することで形容詞と識別できます。 選択肢ごとの検討 ( A ) substance は名詞「物質、実質」。名詞が連続する構造 a substance return は自然な英語表現ではありません。 ( B ) substantially は副詞「相当に、大幅に」。副詞は名詞を修飾できないため、return の前には置けません。 ( C ) substantiate は動詞「〜を実証する、裏付ける」。動詞を冠詞と名詞の間に置くことはできません。 ( D ) 正解。substantial は形容詞「相当な、かなりの」。a substantial return で「相当なリターン」という意味が成立します。 覚え方のコツ 語尾 -tial / -tial（e.g., substantial, potential, essential, confidential）は形容詞のサインです。語尾を素早く判断して品詞を絞り込む習慣をつけると語形問題の処理速度が上がります。 例文 The new product line is expected to generate a substantial profit margin within the first year. 新製品ラインは初年度から相当な利益率を生み出すことが期待されています。 Investing in employee training can lead to substantial improvements in workplace productivity. 従業員研修への投資は、職場の生産性の大幅な向上につながる可能性があります。 The company achieved a substantial increase in revenue after expanding into the Southeast Asian market. 東南アジア市場への進出後、同社は相当な収益増加を達成しました。"
+    },
+    {
+      "number": 7,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The technical manual provides ______ instructions on how to operate the machinery.",
+      "choices": [
+        "detailing",
+        "details",
+        "detail",
+        "detailed"
+      ],
+      "answer": 4,
+      "explanation": "正解 D 名詞instructionsを修飾する形容詞detailed「詳細な」が正解。detailed instructions「詳細な指示」。 詳しい解説 空欄は provides と名詞 instructions の間にあります。名詞の直前に入る修飾語は形容詞です。detailed は「詳細な」という意味の形容詞（detail の過去分詞が形容詞化したもの）で、detailed instructions「詳細な指示」という意味を作ります。detail は名詞・動詞、details は名詞の複数形、detailing は動名詞・現在分詞であり、いずれも instructions を修飾する形容詞位置には機能しません。 選択肢ごとの検討 ( A ) detailing は動名詞・現在分詞「詳述すること」。名詞を直接修飾する形容詞としては機能しません。 ( B ) details は名詞「詳細（複数）」。名詞が連続して details instructions となり自然な英語表現ではありません。 ( C ) detail は名詞「詳細」または動詞「詳述する」。形容詞として名詞を修飾する用法はありません。 ( D ) 正解。detailed は形容詞「詳細な」。detailed instructions で「詳細な指示」という意味が完成します。 覚え方のコツ detailed / qualified / experienced / skilled のように、動詞の過去分詞が形容詞として名詞を修飾するパターンはTOEICに頻出です。この形を「形容詞化した過去分詞」として認識し、語形問題で積極的に選べるようにしましょう。 例文 The project manager provided detailed instructions for each phase of the installation process. プロジェクトマネージャーは、インストールプロセスの各フェーズについて詳細な指示を提供しました。 Please refer to the detailed guide enclosed with your product for setup procedures. セットアップ手順については、製品に同梱されている詳細ガイドを参照してください。 The consultant submitted a detailed analysis of the current market conditions to the board. コンサルタントは現在の市場状況についての詳細な分析を取締役会に提出しました。"
+    },
+    {
+      "number": 8,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The museum's collection includes ______ paintings from the Renaissance period.",
+      "choices": [
+        "remark",
+        "remarkable",
+        "remarked",
+        "remarkably"
+      ],
+      "answer": 2,
+      "explanation": "正解 B 名詞paintingsを修飾する形容詞remarkable「注目すべき」が正解。 詳しい解説 空欄は includes と名詞 paintings の間にあります。名詞を前から修飾するのは形容詞です。remarkable は「注目すべき、素晴らしい」という意味の形容詞で、remarkable paintings「注目すべき絵画」という表現を作ります。remark は名詞・動詞、remarkably は副詞（著しく）、remarked は動詞の過去形・過去分詞であり、名詞修飾の形容詞位置には置けません。語尾 -able が形容詞の目印になります。 選択肢ごとの検討 ( A ) remark は名詞「発言、所見」または動詞「〜と述べる」。形容詞として名詞を修飾する用法はありません。 ( B ) 正解。remarkable は形容詞「注目すべき、素晴らしい」。remarkable paintings で「注目すべき絵画」という意味になります。 ( C ) remarked は動詞の過去形・過去分詞。形容詞位置に過去分詞を置く場合もありますが、remarked paintings という表現は自然な英語ではありません。 ( D ) remarkably は副詞「著しく、目覚ましく」。名詞を修飾できないため、paintings の前には置けません。 覚え方のコツ 語尾 -able / -ible（remarkable / notable / reliable / flexible）は形容詞のサインです。also 語尾 -al / -ive / -ous もあわせて形容詞として覚えておきましょう。語尾判断で品詞問題は30秒以内に解けるようになります。 例文 The exhibition featured a remarkable collection of contemporary art from Southeast Asia. その展覧会は、東南アジアの現代アートの注目すべきコレクションを展示していました。 The research team made remarkable progress in developing a new energy-saving technology. 研究チームは、新しい省エネ技術の開発において目覚ましい進歩を遂げました。 The presenter gave a remarkable speech that inspired the entire audience at the annual summit. 登壇者は年次サミットで参加者全員を奮起させる素晴らしいスピーチを行いました。"
+    },
+    {
+      "number": 9,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "All visitors must be accompanied by an authorized employee ______ they are on the premises.",
+      "choices": [
+        "since",
+        "during",
+        "while",
+        "until"
+      ],
+      "answer": 3,
+      "explanation": "正解 C while + 節「〜している間」。whileの後にSVが続く。duringの後は名詞。 詳しい解説 空欄の後には they are on the premises という「主語+動詞」の節が続いています。節（S+V）を導くのは接続詞であり、前置詞は後に名詞句を取るため節を導けません。while は接続詞「〜している間」で、while they are on the premises「彼らが施設内にいる間」という意味になります。during は前置詞のため名詞しか取れません。since は「〜以来」または「〜なので」という意味で、文意が合いません。until は「〜するまで」という意味で、施設内にいる間に同行が必要という文意には合いません。 選択肢ごとの検討 ( A ) since は「〜以来」または理由（〜なので）を表す接続詞。since they are on the premises では「彼らが施設内にいるので」という理由節になり、同行義務の説明として不自然です。 ( B ) during は前置詞「〜の間（中）」。後に名詞句が来ます（during the visit）。during they are ～ のように節を続けることはできません。 ( C ) 正解。while は接続詞「〜している間」。while they are on the premises で「施設内にいる間ずっと」という意味の副詞節を作ります。 ( D ) until は「〜するまで（の間）」。until they are on the premises では「施設内に入るまで」という意味になり、入場前の案内となって文意が逆転します。 覚え方のコツ while と during の使い分けはTOEICの定番問題です。while の後は「S + V」の節、during の後は名詞句（during the meeting / during the renovation）と覚えましょう。空欄の直後が代名詞など主語になりそうな語なら、接続詞の while を選びましょう。 例文 All visitors must wear identification badges while they are in the building. すべての来訪者は、建物内にいる間、識別バッジを着用しなければなりません。 Employees should keep their workstations tidy while working in the shared office space. 共有オフィスを使用している間、従業員は自分のワークステーションを整頓しておく必要があります。 Please refrain from using mobile phones while the presentation is in progress. プレゼンテーションが進行中の間は、携帯電話の使用をお控えください。"
+    },
+    {
+      "number": 10,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The company's new headquarters was designed by an ______ acclaimed architect.",
+      "choices": [
+        "internalize",
+        "internationalism",
+        "international",
+        "internationally"
+      ],
+      "answer": 4,
+      "explanation": "正解 D 過去分詞acclaimedを修飾するのは副詞internationally「国際的に」。internationally acclaimed「国際的に高く評価された」。 詳しい解説 空欄は an と過去分詞（形容詞）acclaimed の間にあり、過去分詞形容詞を修飾する副詞が入ります。internationally は「国際的に」という意味の副詞で、internationally acclaimed architect「国際的に高く評価された建築家」という表現を完成させます。international は形容詞（国際的な）で過去分詞を修飾できません。internalize は動詞（内面化する）、internationalism は名詞（国際主義）であり、いずれも不適です。副詞が形容詞・分詞を修飾するパターンの典型問題です。 選択肢ごとの検討 ( A ) internalize は動詞「内面化する、自分のものにする」。文中にすでに述語動詞 was designed があり、動詞をここに置くことはできません。 ( B ) internationalism は名詞「国際主義」です。冠詞 an と過去分詞 acclaimed の間に名詞を置いても意味が通らず、acclaimed を修飾する副詞の働きもありません。 ( C ) international は形容詞「国際的な」。形容詞は過去分詞 acclaimed を修飾する副詞位置には置けません。 ( D ) 正解。internationally は副詞「国際的に」。internationally acclaimed「国際的に高く評価された」という表現を完成させます。 覚え方のコツ 「冠詞 + 副詞 + 形容詞/過去分詞 + 名詞」のパターンはTOEIC頻出です。an internationally acclaimed architect / a widely recognized expert / a highly qualified candidate など、副詞が形容詞・分詞を修飾する形を集中して覚えましょう。 例文 The globally recognized brand expanded its operations to fifteen new countries last year. 世界的に認知されたそのブランドは、昨年15の新しい国に事業を拡大しました。 The firm hired a widely respected economist to advise on its long-term investment strategy. 同社は長期投資戦略について助言を得るために、広く尊敬されるエコノミストを採用しました。 The conference will feature a highly acclaimed keynote speaker from the technology sector. カンファレンスには、テクノロジー分野で高く評価されているキーノートスピーカーが登場します。"
+    },
+    {
+      "number": 11,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The CEO will step down at the end of the year, and the board has already begun searching for a ______.",
+      "choices": [
+        "successive",
+        "successor",
+        "success",
+        "succeed"
+      ],
+      "answer": 2,
+      "explanation": "正解 B 冠詞aの後には名詞が必要。successor「後継者」が正解。successは「成功」、successiveは「連続した」。 詳しい解説 searching for a ______ という表現で、冠詞 a の後には名詞が必要です。文脈は「CEO が退任するため後継者を探している」という内容ですから、successor「後継者」が正解です。succeed は動詞（後を継ぐ）、success は名詞ですが「成功」という意味であり後継者とは異なります。successive は形容詞「連続した」であり、名詞が必要な冠詞直後の位置に置けません。語形と文脈の両方から正解を導く問題です。 選択肢ごとの検討 ( A ) successive は形容詞「連続した、相次ぐ」。名詞が必要な冠詞 a の直後には形容詞だけを置くことはできず、さらに文意にも合いません。 ( B ) 正解。successor は名詞「後継者」。searching for a successor「後継者を探す」という文意に合致します。 ( C ) success は名詞「成功」。searching for a success では「成功を探している」となり、CEOの後継者を探すという文意に合いません。 ( D ) succeed は動詞「〜に後継する、成功する」。冠詞の直後に動詞原形は置けません。 覚え方のコツ succeed（動詞）/ success（名詞: 成功）/ successful（形容詞）/ successfully（副詞）/ successor（名詞: 後継者）/ successive（形容詞: 連続した）は同族語グループです。意味の違いをセットで覚えると語形問題と語彙問題の両方に対応できます。 例文 The board has identified three internal candidates as potential successors to the retiring president. 取締役会は、退任する社長の後継候補として3名の社内候補者を特定しました。 Selecting a successor with the right combination of skills and vision is crucial for the company's future. 適切なスキルとビジョンを持つ後継者の選出が、会社の将来にとって非常に重要です。 The outgoing CFO spent six months training her successor before officially stepping down. 退任するCFOは正式に退任する前の6か月間、後継者のトレーニングに費やしました。"
+    },
+    {
+      "number": 12,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The proposed changes are subject ______ approval by the regulatory committee.",
+      "choices": [
+        "to",
+        "for",
+        "with",
+        "of"
+      ],
+      "answer": 1,
+      "explanation": "正解 A be subject to ～「〜の対象である、〜次第である」。TOEIC頻出のコロケーション。 詳しい解説 be subject to ～ は「〜の対象である、〜に従う、〜次第である」という意味のTOEIC超頻出コロケーションです。本問では are subject to approval「承認を条件とする」という意味になります。for / with / of はいずれも subject とコロケーションを形成しません。subject for / subject with / subject of はそれぞれ意味が通らない組み合わせです。前置詞を丸ごとイディオムとして覚えることが重要です。 選択肢ごとの検討 ( A ) 正解。be subject to ～「〜に従う、〜の対象となる」。be subject to approval「承認を必要とする」はTOEICの定番表現です。 ( B ) subject for という表現はビジネス英語における標準的な慣用表現ではありません。the subject for discussion（議題）のように独立した名詞として使うことはありますが、be subject for ～ という熟語は存在しません。 ( C ) subject with という組み合わせは英語として成立しません。with は「〜と一緒に」「〜を使って」という意味で、subject とのコロケーションはありません。 ( D ) subject of は「〜の主語、〜の議題」の意味で使いますが、be subject of ～ という熟語は存在しません。 覚え方のコツ be subject to ～ はTOEIC Part 5・6 に繰り返し登場する重要イディオムです。「規則・承認・変更・料金の対象」という文脈で使われます。Prices are subject to change without notice.「価格は予告なく変更される場合があります」も定番表現です。 例文 All overseas business travel is subject to prior approval from the department head. 海外出張はすべて、部門長による事前承認が必要です。 The terms of the agreement are subject to revision upon mutual consent of both parties. 契約条件は、両当事者の合意により修正される可能性があります。 Refund requests are subject to a processing fee of five percent of the original transaction amount. 返金リクエストには、元の取引金額の5%の処理手数料が課されます。"
+    },
+    {
+      "number": 13,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "Employees must obtain written ______ from their supervisors before working overtime.",
+      "choices": [
+        "authorized",
+        "authorize",
+        "authorization",
+        "authorizing"
+      ],
+      "answer": 3,
+      "explanation": "正解 C 形容詞writtenの後には名詞が必要。written authorization「書面による許可」。 詳しい解説 obtain written ______ という構造で、形容詞 written（書面による）の直後には名詞が必要です。authorization は「許可、承認」という意味の名詞で、written authorization「書面による許可」という意味になります。authorize は動詞（許可する）、authorized は形容詞（許可された）、authorizing は動名詞・現在分詞であり、written の後に名詞として機能するのは authorization のみです。obtain は「〜を取得する、獲得する」という他動詞で、後に名詞の目的語を取ります。 選択肢ごとの検討 ( A ) authorized は形容詞「許可された、公認の」。written authorized のように形容詞が連続することは文法的に可能ですが、意味的に written authorized ______ という構造には名詞が続く必要があり、ここでは目的語として機能しません。 ( B ) authorize は動詞「〜を許可する、承認する」。written の後に動詞は置けません。 ( C ) 正解。authorization は名詞「許可、承認」。obtain written authorization「書面による許可を得る」は TOEIC 頻出表現です。 ( D ) authorizing は動名詞・現在分詞「許可すること」。written authorizing は不自然な連続であり、obtain の目的語としても意味が通じません。 覚え方のコツ obtain / require / seek + written ______ というパターンで空欄に入る名詞はTOEICに頻出です。written permission / written consent / written authorization / written approval の4つをセットで覚えましょう。 例文 Any changes to the contract must be made in writing and require written authorization from both parties. 契約への変更はすべて書面で行い、両当事者からの書面による承認が必要です。 Employees wishing to work remotely must obtain written approval from their line manager. 在宅勤務を希望する従業員は、直属の上司から書面による承認を得なければなりません。 The use of company vehicles for personal purposes requires written authorization from the fleet manager. 会社車両を個人目的で使用するには、フリートマネージャーからの書面による許可が必要です。"
+    },
+    {
+      "number": 14,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "All client information must be kept strictly ______.",
+      "choices": [
+        "confidentially",
+        "confidential",
+        "confide",
+        "confident"
+      ],
+      "answer": 2,
+      "explanation": "正解 B keep + O + 形容詞の形。kept confidential「機密に保たれる」。confidentは「自信がある」で意味が異なる。 詳しい解説 must be kept strictly ______ という構造で、keep + O + 形容詞の第5文型受動態です（be kept + 形容詞）。confidential は「機密の、秘密の」という意味の形容詞で、kept confidential「機密に保たれる」という意味を作ります。confide は動詞（打ち明ける）、confident は形容詞ですが「自信がある」という意味であり文意に合いません。confidentially は副詞（内密に）であり、be kept の後に補語として機能する形容詞とは品詞が異なります。 選択肢ごとの検討 ( A ) confidentially は副詞「内密に、秘密裏に」。keep + O + 補語の構造では補語は形容詞が必要です。副詞は補語にはなれません。 ( B ) 正解。confidential は形容詞「機密の」。be kept confidential「機密に保たれる」はビジネス文書の定番表現です。 ( C ) confide は動詞「打ち明ける、信頼して話す」。be kept の後に動詞原形を置くことはできません。 ( D ) confident は形容詞「自信がある」。意味は「自信に満ちた状態に保たれる」となり、client information に関する文脈には全く合いません。 覚え方のコツ keep + O + 形容詞（補語）のパターンはTOEIC頻出です。keep it confidential（機密に保つ）/ keep it updated（最新の状態にする）/ keep it accessible（アクセスしやすい状態にする）をセットで覚えましょう。confident（自信がある）と confidential（機密の）は混同しやすいため注意が必要です。 例文 All personnel records must be kept strictly confidential and stored in a secure location. 全従業員の記録は厳重に機密扱いとし、安全な場所に保管しなければなりません。 The merger negotiations were kept confidential until the final agreement was signed. 合併交渉は最終合意書が署名されるまで機密に保たれていました。 Please keep the project details confidential until the official announcement is made next month. 来月の公式発表があるまで、プロジェクトの詳細は機密扱いにしてください。"
+    },
+    {
+      "number": 15,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The accounting department is currently reviewing all ______ expenses for the fiscal year.",
+      "choices": [
+        "operational",
+        "operation",
+        "operationally",
+        "operate"
+      ],
+      "answer": 1,
+      "explanation": "正解 A 名詞expensesを修飾する形容詞operational「運営の」が正解。operational expenses「運営費」。 詳しい解説 空欄は all と名詞 expenses の間にあり、名詞を前から修飾する形容詞が入ります。operational は「運営の、業務上の」という意味の形容詞で、operational expenses「運営費、業務経費」という意味になります。operate は動詞（運営する）、operation は名詞（運営）、operationally は副詞（業務上）であり、名詞修飾の形容詞位置には置けません。語尾 -al が形容詞の目印です。 選択肢ごとの検討 ( A ) 正解。operational は形容詞「運営の、業務上の」。operational expenses「運営費」は会計・ビジネス文書のTOEIC頻出語句です。 ( B ) operation は名詞「運営、操業」。名詞が連続する operation expenses は自然な英語表現ではありません（operational expenses が正しい形）。 ( C ) operationally は副詞「業務上」。名詞 expenses を修飾できないため不適です。 ( D ) operate は動詞「運営する、操作する」。all の後に動詞は置けません。 覚え方のコツ operation（名詞）と operational（形容詞）の使い分けはTOEICでよく問われます。operational costs / operational efficiency / operational procedures など、-al をつけた形容詞形がビジネス文書では多用されます。名詞の前には形容詞が来るという原則を確認しましょう。 例文 The finance department is responsible for monitoring all operational costs on a monthly basis. 財務部門は月次ベースで全運営費を監視する責任を担っています。 Reducing operational expenses without compromising service quality is a key priority this year. サービス品質を損なわずに運営費を削減することが今年の重点課題です。 The new software system significantly improved operational efficiency across all divisions. 新しいソフトウェアシステムは、全部門の業務効率を大幅に向上させました。"
+    },
+    {
+      "number": 16,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The ______ between the estimated and actual costs was attributed to unexpected material price increases.",
+      "choices": [
+        "discrepant",
+        "discrepancies",
+        "discrepancy",
+        "discrepantly"
+      ],
+      "answer": 3,
+      "explanation": "正解 C 冠詞Theの後には名詞が必要。discrepancy「不一致、差異」が正解（単数形）。 詳しい解説 The ______ between A and B という構造で、冠詞 The の後に名詞が続き、between ～ and ～ が名詞を後置修飾しています。was attributed to（〜に起因した）が述語動詞であるため、主語となる名詞が必要です。discrepancy は「不一致、差異」という意味の単数名詞で、The discrepancy between the estimated and actual costs「見積もりと実際のコストの差異」という意味の主語を作ります。discrepant は形容詞（食い違いのある）、discrepancies は複数形（wasでなくwereが必要）、discrepantly は副詞（一致しない状態で）であり、冠詞直後の名詞位置には形容詞・副詞は不適です。 選択肢ごとの検討 ( A ) discrepant は形容詞「食い違いのある、矛盾した」。冠詞 The の後には名詞が必要であり、形容詞だけでは主語になれません。 ( B ) discrepancies は名詞の複数形。述語動詞が was（単数）であるため数の不一致が生じます。The discrepancies were ～ なら可能です。 ( C ) 正解。discrepancy は名詞「不一致、差異」（単数形）。述語動詞 was（単数）と数が一致しており、between A and B で内容が後置修飾されます。 ( D ) discrepantly は副詞「矛盾して」。冠詞 The の後に副詞を置いて主語を作ることはできません。 覚え方のコツ discrepancy は TOEIC Part 5・7 で頻出の語彙です。「見積もりと実際の数値の差」「請求書と発注書の食い違い」などのビジネス文脈で登場します。a discrepancy between A and B「AとBの不一致」という形でまるごと覚えましょう。 例文 There was a significant discrepancy between the budgeted and actual figures for the third quarter. 第3四半期の予算と実際の数値には大きな差異がありました。 The auditors identified a discrepancy in the financial records that required immediate investigation. 監査人は財務記録に不一致を発見し、即時調査が必要となりました。 Please contact our billing department if you notice any discrepancy in your invoice. 請求書に何らかの差異にお気づきの際は、請求部門までご連絡ください。"
+    },
+    {
+      "number": 17,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The executive team spent considerable time ______ the potential risks of the proposed merger.",
+      "choices": [
+        "evaluated",
+        "evaluating",
+        "evaluate",
+        "evaluation"
+      ],
+      "answer": 2,
+      "explanation": "正解 B spend time + -ing形「〜するのに時間を費やす」。evaluating「評価すること」。 詳しい解説 spent considerable time ______ という構造は「spend + 時間 + -ing（動名詞）」の典型パターンです。「〜するのに時間を費やす」という意味を持ちます。evaluating は動名詞「評価すること」で、spent considerable time evaluating「評価することにかなりの時間を費やした」という意味になります。evaluate は動詞原形、evaluated は過去形・過去分詞（二重述語になる）、evaluation は名詞（spent ～ evaluation では前置詞が必要）であり、いずれも spend time ～ の構文には合いません。 選択肢ごとの検討 ( A ) evaluated は過去形または過去分詞。spent と evaluated という過去形が続くと二重述語になるため不可です。 ( B ) 正解。evaluating は動名詞「評価すること」。spend time + -ing のパターンに合致します。 ( C ) evaluate は動詞原形。spend + 時間 + to不定詞の形は非標準的であり、-ing形が正しいパターンです。 ( D ) evaluation は名詞「評価」。spent considerable time evaluation では前置詞が抜けており、spent time on evaluation のような形にする必要があります。 覚え方のコツ spend + 時間・お金 + -ing は TOEIC の動名詞問題の定番パターンです。spend an hour reviewing / spend resources improving のように使います。enjoy / finish / avoid / consider なども動名詞を取る動詞として一緒に整理しましょう。 例文 The board spent the entire afternoon evaluating three competing proposals for the new headquarters. 取締役会は新本社に関する3つの競合提案を評価するのに、午後丸ごとを費やしました。 Our analysts spent considerable time reviewing customer feedback before finalizing the product design. 弊社のアナリストは製品デザインを最終決定する前に、顧客フィードバックの検討にかなりの時間を費やしました。 Management spent weeks assessing the financial risks before committing to the overseas expansion. 経営陣は海外展開を決定する前に、財務リスクの評価に数週間費やしました。"
+    },
+    {
+      "number": 18,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The environmental report found that the factory's emissions were well ______ the legal limits, so no penalty was imposed.",
+      "choices": [
+        "above",
+        "beyond",
+        "within",
+        "over"
+      ],
+      "answer": 3,
+      "explanation": "正解 C well within ～「〜の十分範囲内で」。so no penalty was imposed から、排出量は制限内だった。 詳しい解説 emissions were well ______ the legal limits という文で、排出量が法的制限との関係でどの位置にあるかを前置詞で示します。後半の so no penalty was imposed（罰則は科されなかった）から、排出量は制限内だったと分かるため、within が適切です。well within で「十分に〜の範囲内で、余裕をもって」という意味になります。above は「〜の上（超過）」、over も「超過」、beyond は「〜を越えて」という意味で、排出量が制限を超えている状態を表すため不適です。 選択肢ごとの検討 ( A ) above the legal limits は「法的制限を上回って」。制限超過となり、罰則が科されなかったという内容と矛盾します。 ( B ) beyond the legal limits は「法的制限を大きく超えて」。制限超過となり、罰則が科されなかったという内容と矛盾します。 ( C ) 正解。within the legal limits「法的制限の範囲内で」。well within で「十分に範囲内」という強調表現になります。 ( D ) over the legal limits は「法的制限を超えて」。above と同義で、罰則が科されなかったという内容と矛盾します。 覚え方のコツ well within ～「〜の十分範囲内で」は環境・安全・予算などの文脈でTOEICに登場します。within budget（予算内）/ within the deadline（期限内）/ within the limits（制限内）などの表現と合わせて覚えましょう。 例文 All noise levels at the construction site were well within the limits established by local authorities. 建設現場のすべての騒音レベルは、地方当局が定めた制限の十分範囲内でした。 The company's carbon emissions for the year remained well within the targets set by the environmental agency. 同社の年間二酸化炭素排出量は、環境省が設定した目標の十分範囲内に収まりました。 Our spending for the quarter came in well within the allocated budget, leaving a surplus for Q4. 当四半期の支出は割り当て予算の十分範囲内に収まり、第4四半期に繰り越し資金が生じました。"
+    },
+    {
+      "number": 19,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The architecture firm has gained a ______ for designing innovative and sustainable buildings.",
+      "choices": [
+        "reputable",
+        "reputedly",
+        "repute",
+        "reputation"
+      ],
+      "answer": 4,
+      "explanation": "正解 D 冠詞aの後には名詞が必要。reputation「評判」が正解。gain a reputation「評判を得る」。 詳しい解説 has gained a ______ for designing という構造で、冠詞 a の後には名詞が必要です。gain a reputation for ～ は「〜で評判を得る、〜で名声を確立する」という意味のTOEIC頻出コロケーションです。repute は名詞「評判」（やや古い語）ですが、TOEIC では reputation が標準的です。reputable は形容詞（評判の良い）、reputedly は副詞（評判では）であり、いずれも a の後に名詞として置けません。 選択肢ごとの検討 ( A ) reputable は形容詞「評判の良い、信頼できる」。冠詞 a の後に形容詞だけを置いて名詞句を作ることはできません。 ( B ) reputedly は副詞「評判では、巷では〜とされている」。名詞の代わりに副詞を冠詞直後に置くことはできません。 ( C ) repute は名詞「評判、名声」ですが、較古い語であり、現代ビジネス英語では reputation が使われます。TOEIC では reputation が正解です。 ( D ) 正解。reputation は名詞「評判、名声」。gain a reputation for ～「〜で評判を得る」はTOEIC頻出コロケーションです。 覚え方のコツ gain / build / establish / earn + a reputation for ～「〜の評判を得る」はTOEIC Part 5・7 の頻出表現です。また、have a good reputation（良い評判がある）/ damage a reputation（評判を傷つける）もあわせて覚えましょう。 例文 The consulting firm has built a strong reputation for delivering results-driven solutions to complex problems. そのコンサルティング会社は、複雑な問題に対して成果重視のソリューションを提供する強い評判を築いています。 Over decades, the hotel chain has earned a reputation for exceptional hospitality and attention to detail. 数十年にわたり、そのホテルチェーンは卓越したホスピタリティと細部への配慮で評判を確立してきました。 The startup quickly gained a reputation for innovation, attracting top talent from across the industry. そのスタートアップは革新性で素早く評判を得て、業界中からトップ人材を引き付けました。"
+    },
+    {
+      "number": 20,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The firm has a ______ of providing excellent service to its clients for over 50 years.",
+      "choices": [
+        "recorder",
+        "track record",
+        "tracking",
+        "track"
+      ],
+      "answer": 2,
+      "explanation": "正解 B a track record of ～「〜の実績」。50年以上の優れたサービス提供の実績がある。 詳しい解説 a ______ of providing excellent service という構造で、a の後には名詞が必要です。track record は「実績、業績」という意味の複合名詞（track + record）で、a track record of ～「〜の実績」という意味を作ります。track 単独では「軌道、経路」という意味になり、a track of providing は意味不明です。recorder は「記録係・録音機」を指す名詞で、a recorder of providing は意味をなしません。tracking は現在分詞・動名詞で名詞として機能できますが、a tracking of ～ はこの文脈では不自然です。 選択肢ごとの検討 ( A ) recorder は「記録係・録音機」を指す名詞。a recorder of providing excellent service は意味が通りません。 ( B ) 正解。track record は複合名詞「実績、過去の業績」。a track record of ～「〜の実績」はビジネス文書の定番表現です。 ( C ) tracking は動名詞・現在分詞「追跡すること」。a tracking of providing は非文的で意味が通じません。 ( D ) track 単独では「軌道、コース、追跡する」。a track of providing excellent service は自然な英語表現ではありません。 覚え方のコツ track record はTOEIC Part 5・7 に頻出の複合名詞です。a proven track record（実績のある）/ an impressive track record（申し分ない実績）のように形容詞と組み合わせた表現もよく登場します。採用・入札・パートナーシップの文脈で注意しましょう。 例文 The vendor has a strong track record of delivering software projects on time and within budget. そのベンダーは、ソフトウェアプロジェクトを期日内かつ予算内で納品する確かな実績を持っています。 Candidates with a proven track record in international sales are preferred for this position. このポジションには、国際営業で実績のある候補者が優先されます。 The investment firm built its reputation on an impressive track record of generating consistent returns. その投資会社は、安定したリターンを生み出す印象的な実績の上に評判を築いてきました。"
+    },
+    {
+      "number": 21,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The project was completed ______ by the collaborative efforts of the engineering and design teams.",
+      "choices": [
+        "solely",
+        "solitary",
+        "sole",
+        "solo"
+      ],
+      "answer": 1,
+      "explanation": "正解 A 動詞was completedを修飾するのは副詞solely「もっぱら」。 詳しい解説 was completed ______ by the collaborative efforts という構造で、空欄は受動態の述語動詞 was completed を修飾する副詞位置にあります。solely は「もっぱら、〜によってのみ」という意味の副詞で、was completed solely by ～「〜によってのみ完成した」という意味を作ります。sole は形容詞（唯一の）、solitary は形容詞（孤独な、単独の）、solo は形容詞・副詞として使うこともありますが、こうした文脈では solely が標準的です。 選択肢ごとの検討 ( A ) 正解。solely は副詞「もっぱら、〜のみによって」。was completed solely by ～「〜によってのみ完成した」という意味になります。 ( B ) solitary は形容詞「一人の、孤独な、単独の」。副詞位置に形容詞は機能しません。さらに意味的に collaborative（協力的な）と対比が強くなり文意が不自然です。 ( C ) sole は形容詞「唯一の」。副詞位置に形容詞は置けません。sole responsibility / sole purpose のように名詞の前に置きます。 ( D ) solo は形容詞・名詞「ソロの、単独の」。副詞的に使われることはありますが、ビジネス文書では solely が標準的であり、TOEIC では solely が正解です。 覚え方のコツ sole（形容詞）と solely（副詞）の対比はTOEICの語形問題で頻出です。動詞や形容詞・分詞を修飾するなら副詞 solely を選びましょう。solely responsible for ～（〜の責任をもっぱら負う）/ solely dedicated to ～（〜に専念している）も定番表現です。 例文 The success of the campaign was not solely dependent on budget; creative strategy played an equal role. キャンペーンの成功は予算だけに依存していたわけではなく、クリエイティブ戦略も同等の役割を果たしました。 The new division was created solely to handle client escalations and dispute resolution. 新設の部門は、顧客のエスカレーションと紛争解決を専門に扱うために設けられました。 Responsibility for the error rested solely with the data entry team, not the analysts. そのミスの責任はアナリストではなく、データ入力チームのみにあります。"
+    },
+    {
+      "number": 22,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The architect designed a building that is both functional ______ aesthetically pleasing.",
+      "choices": [
+        "or",
+        "but",
+        "and",
+        "nor"
+      ],
+      "answer": 3,
+      "explanation": "正解 C both A and Bの相関接続詞。「機能的かつ美的にも優れた」建物。 詳しい解説 both A ______ B という相関接続詞のパターンで、空欄には and が入ります。both A and B は「AとBの両方」という意味の相関接続詞で、本問では both functional and aesthetically pleasing「機能的かつ美的にも優れた」という意味になります。but は「しかし」という逆接、or は「または」という選択、nor は「〜もまた〜ではない」（neither ～ nor ～ の形）であり、いずれも both と組み合わせて相関接続詞を作ることはできません。 選択肢ごとの検討 ( A ) or は選択の接続詞。either A or B（AかBのどちらか）とは組み合わせますが、both A or B という構造は存在しません。 ( B ) but は逆接の接続詞。both A but B という相関接続詞は存在しません。not A but B（AではなくB）との混同に注意しましょう。 ( C ) 正解。and は並列の接続詞。both A and B「AもBも両方」という相関接続詞を完成させます。 ( D ) nor は否定の接続詞。neither A nor B（AもBも〜ない）と組み合わせますが、both A nor B という構造は英語として成立しません。 覚え方のコツ 相関接続詞はセットで覚えましょう。both A and B（両方）/ either A or B（どちらか）/ neither A nor B（どちらも〜ない）/ not only A but also B（AだけでなくBも）。TOEIC では both ～ and ～ と not only ～ but also ～ が特に頻出です。 例文 The new headquarters was designed to be both energy-efficient and visually impressive. 新本社は、エネルギー効率が良く、かつ視覚的にも印象的であるよう設計されました。 The software update is both faster and more secure than the previous version. そのソフトウェアアップデートは以前のバージョンよりも速く、かつ安全です。 The training program was both informative and engaging, receiving excellent feedback from all participants. 研修プログラムは有益でかつ魅力的であり、参加者全員から優れた評価を得ました。"
+    },
+    {
+      "number": 23,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "______ the project deadline has been extended, the team should continue working at the same pace.",
+      "choices": [
+        "Even though",
+        "So that",
+        "Because",
+        "Now that"
+      ],
+      "answer": 1,
+      "explanation": "正解 A 「締め切りが延長されたにもかかわらず、同じペースで働くべき」なので譲歩のEven thoughが適切。 詳しい解説 ______ the project deadline has been extended, the team should continue working at the same pace. という文では、前半の「締め切りが延長された」という事実と後半の「同じペースを維持すべき」という内容が論理的に対立しています。この「〜にもかかわらず」という譲歩の関係を表す接続詞は Even though です。Because は「〜なので」（理由）、Now that は「〜した今となっては」（状況変化を受けた結論）、So that は「〜するように」（目的）であり、それぞれ論理が逆または異なります。 選択肢ごとの検討 ( A ) 正解。Even though は「〜にもかかわらず」という譲歩を表す接続詞。締め切りが延長されたにもかかわらず同じペースで続けるべき、という文意を自然に作ります。 ( B ) So that は「〜するために、〜するように」という目的を表します。So that the project deadline has been extended という使い方は文法的に不自然です。 ( C ) Because は「〜なので」という理由を表します。Because the deadline has been extended, the team should continue at the same pace では「延長されたから続ける」となり論理が不自然です。 ( D ) Now that は「〜した今となっては」という状況変化を受けて結論を述べる表現。Now that the deadline has been extended では「延長された今、同じペースで続けるべき」となり、意味は通りますが「にもかかわらず」という逆接のニュアンスがありません。 覚え方のコツ 譲歩の接続詞 Even though / Although / Though の違いを整理しましょう。3つとも「〜にもかかわらず」という意味ですが、Even though が最も強調的です。Despite / In spite of は前置詞なので後に名詞句が来る点も確認しましょう。 例文 Even though the quarterly results were below target, management remained optimistic about the annual outlook. 四半期の結果が目標を下回ったにもかかわらず、経営陣は年間見通しについて楽観的でした。 Even though the new software has a steep learning curve, employees adjusted to it within a week. 新しいソフトウェアの習得には時間がかかるにもかかわらず、従業員は1週間以内に慣れました。 Even though the budget was reduced, the team delivered a high-quality product on schedule. 予算が削減されたにもかかわらず、チームは予定通りに高品質な製品を納品しました。"
+    },
+    {
+      "number": 24,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The company ______ have expanded so quickly without the support of its investors.",
+      "choices": [
+        "does not",
+        "did not",
+        "could not",
+        "must not"
+      ],
+      "answer": 3,
+      "explanation": "正解 C could not have + 過去分詞「〜できなかっただろう」。仮定法過去完了。without以下が仮定の条件。 詳しい解説 The company ______ have expanded so quickly without the support of its investors. という文は、「投資家の支援がなければ（without ～）、会社はこれほど迅速に拡大できなかったであろう」という仮定法過去完了の意味を持ちます。without ～「〜がなければ」が仮定の条件を示し、主節には could not have expanded「拡大できなかっただろう」が必要です。does not と did not は have の前に置けず、文法的に成立しません。must not have は「〜しなかったに違いない」という過去の推量で、without の仮定とは合いません。 選択肢ごとの検討 ( A ) does not have expanded は文法的に成り立ちません。does の後に have + 過去分詞は続けられません。 ( B ) did not have expanded は文法的に成り立ちません。did not の後には原形が続くため、have expanded とは結べません。 ( C ) 正解。could not have + 過去分詞「〜できなかっただろう」。without the support「支援がなければ」という仮定条件に対して、「不可能だったであろう」という能力・可能性の否定が最適です。 ( D ) must not have + 過去分詞は「〜しなかったに違いない」という過去の推量。支援がなければ実現しなかったという仮定の意味になりません。 覚え方のコツ 仮定法過去完了の文脈では、If / Without / But for などが条件節の代わりになります。could not have done（できなかっただろう）/ would not have done（しなかっただろう）/ should not have done（すべきでなかった）の意味の違いを整理しましょう。 例文 The company could not have entered the global market without strategic partnerships with local distributors. 現地ディストリビューターとの戦略的パートナーシップなしには、同社はグローバル市場に参入できなかっただろう。 The project could not have been completed on time without the dedication of every team member. チームの全メンバーの献身がなければ、プロジェクトは期日通りに完了できなかっただろう。 Without the new funding, the research team could not have continued its clinical trials. 新たな資金援助がなければ、研究チームは臨床試験を継続できなかっただろう。"
+    },
+    {
+      "number": 25,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The marketing director insisted that the advertising budget ______ increased to support the new campaign.",
+      "choices": [
+        "has been",
+        "is",
+        "be",
+        "was"
+      ],
+      "answer": 3,
+      "explanation": "正解 C insist that + S + (should) + 原形の仮定法現在。be increased「増額される」。 詳しい解説 insist that + S + (should) + 動詞原形 は仮定法現在（仮定法的用法）のパターンです。that 節中の動詞は should を省略した原形で表します。本問では the advertising budget ______ increased という受動態の形が必要なため、受動態の原形 be increased が正解です。is は直説法現在（仮定法ではない）、was は過去形（仮定法現在には不適）、has been は現在完了形（仮定法ではない）であり、いずれも insist that の後の仮定法現在パターンには合いません。 選択肢ごとの検討 ( A ) has been は現在完了形。仮定法現在では完了形は使わず、動詞の原形が求められます。 ( B ) is は直説法現在三人称単数。insist that の後は仮定法現在（原形）が必要であり、直説法は使いません。 ( C ) 正解。be は動詞原形。insist that + S + (should) be done の仮定法現在パターンで、be increased「増額される」という受動態の原形です。 ( D ) was は過去形。仮定法過去であれば might / could / would との組み合わせで使いますが、insist that の後の仮定法現在では原形が必要です。 覚え方のコツ insist / suggest / recommend / demand / request + that + S + (should) + 動詞原形 のパターンは TOEIC Part 5 で高頻度に出題されます。should は省略されることが多く、原形だけが残ります。受動態なら be done / be increased / be approved の形になります。 例文 The committee recommended that the proposal be reviewed by an independent panel before approval. 委員会は、提案が承認前に独立した委員会によって審査されるよう勧めました。 The lawyer suggested that all contract changes be documented in writing to avoid future disputes. 弁護士は、将来の紛争を避けるために契約上のすべての変更を書面で記録するよう提案しました。 Management demanded that the security breach be investigated and reported within 24 hours. 経営陣は、セキュリティ侵害を24時間以内に調査・報告するよう要求しました。"
+    },
+    {
+      "number": 26,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The factory has increased production ______ order to meet growing demand.",
+      "choices": [
+        "on",
+        "by",
+        "for",
+        "in"
+      ],
+      "answer": 4,
+      "explanation": "正解 D in order to ～「〜するために」。目的を表すTOEIC頻出表現。 詳しい解説 increased production ______ order to meet growing demand という文で、空欄は in order to という目的表現の一部です。in order to ～ は「〜するために」という目的を表す不定詞句を導く表現です。on order to / for order to / by order to はいずれも英語として存在しないイディオムです。in が唯一 order to の前に来る前置詞として機能します。なお、in order to は to不定詞だけにすることも可能ですが、形式として in order to がより明示的な目的を示します。 選択肢ごとの検討 ( A ) on order to という表現は存在しません。on order は「注文中」という意味ですが、on order to ～ は英語として成立しません。 ( B ) by order to という表現も存在しません。by は「〜によって、〜までに」という意味で使われますが、by order to のような構造はありません。 ( C ) for order to という表現は存在しません。for the purpose of ～（〜の目的で）のような別の表現が必要です。 ( D ) 正解。in order to ～「〜するために」。in ______ order to meet growing demand で「高まる需要を満たすために」という目的節を作ります。 覚え方のコツ in order to ～ は目的を表す標準的な表現で、TOEICのあらゆるパートに登場します。so as to ～ や to不定詞だけでも同様の目的を表せますが、in order to が最もフォーマルで明示的です。ビジネス文書では積極的に使われます。 例文 The company invested in automation in order to reduce labor costs and increase production efficiency. 同社は人件費を削減し生産効率を高めるために自動化に投資しました。 Employees are encouraged to attend the workshop in order to develop their leadership skills. 従業員はリーダーシップスキルを向上させるためにワークショップへの参加を勧められています。 In order to maintain compliance, all staff must complete the annual regulatory training by December. コンプライアンスを維持するために、全スタッフは12月までに年次規制研修を修了しなければなりません。"
+    },
+    {
+      "number": 27,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The city council approved the ______ of a new community center in the downtown area.",
+      "choices": [
+        "construct",
+        "constructed",
+        "constructive",
+        "construction"
+      ],
+      "answer": 4,
+      "explanation": "正解 D 冠詞theの後には名詞が必要。construction「建設」が正解。the construction of ～「〜の建設」。 詳しい解説 approved the ______ of a new community center という構造で、動詞 approved の目的語となる名詞が必要です。construction は「建設、建造」という意味の名詞で、the construction of a new community center「新しいコミュニティセンターの建設」という意味の名詞句を作ります。construct は動詞（建設する）、constructed は過去分詞・過去形、constructive は形容詞（建設的な）であり、いずれも the に続く名詞位置には合いません。語尾 -tion が名詞の目印です。 選択肢ごとの検討 ( A ) construct は動詞「建設する」。動詞 approved の後に the + 動詞原形を置くことはできません。 ( B ) constructed は過去分詞・過去形。the constructed of ～ という表現は英語として成立しません。 ( C ) constructive は形容詞「建設的な」。the constructive of ～ という表現は存在しません。また、approve the constructive では目的語として機能しません。 ( D ) 正解。construction は名詞「建設、建造」。the construction of ～「〜の建設」はビジネス・行政文書の定番表現です。 覚え方のコツ construct（動詞）/ construction（名詞）/ constructive（形容詞）/ constructively（副詞）という語族は語形問題の頻出グループです。the ______ of のように冠詞+空欄+前置詞のパターンが来たら名詞が正解です。 例文 The city council approved the construction of a new transit hub to ease congestion in the downtown area. 市議会は、市内中心部の渋滞緩和のため新しい交通ハブの建設を承認しました。 The construction of the new factory is expected to create over 500 jobs in the local community. 新工場の建設は、地域コミュニティに500以上の雇用を生み出すと期待されています。 The construction of the bridge was delayed due to unexpected geological conditions discovered during excavation. 橋の建設は、掘削中に発見された予期せぬ地質条件により遅延しました。"
+    },
+    {
+      "number": 28,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The trade delegation from Japan ______ of senior executives and government officials.",
+      "choices": [
+        "composed",
+        "composes",
+        "consisted",
+        "consisting"
+      ],
+      "answer": 3,
+      "explanation": "正解 C consist of ～「〜で構成される」。文の述語動詞として過去形consisted。composeは受動態be composed ofの形で使う。 詳しい解説 The trade delegation ______ of senior executives and government officials. という文で、「〜で構成されていた」という意味の動詞が必要です。consist of ～ は「〜で構成される」という意味の自動詞句で、受動態にはなりません。述語動詞として過去形 consisted が正解です。compose は「〜を構成する」という他動詞ですが、能動態では The executives composed the delegation のような使い方になり、この語順では不自然です。be composed of ～（受動態）が標準的な compose の使い方です。consisting は現在分詞で述語動詞になれません。 選択肢ごとの検討 ( A ) composed は過去形・過去分詞。The delegation was composed of ～（受動態）なら正しいですが、was なしで composed of だけでは述語動詞として機能しません。 ( B ) composes は三人称単数現在形。The delegation composes of ～ は文法的に誤りです。compose は他動詞として The team composes the delegation のように使い、of とは結びつきません。 ( C ) 正解。consisted は自動詞 consist の過去形。consist of ～「〜で構成される」は受動態不要の表現です。 ( D ) consisting は現在分詞。a delegation consisting of ～（〜から成る代表団）のように名詞を後置修飾する用法はありますが、単独では述語動詞になれません。 覚え方のコツ consist of ～（自動詞：〜で構成される）と be composed of ～（受動態：〜で構成される）は意味が同じですが構造が異なります。consist は受動態にできない点が重要です。TOEIC では consist of / be made up of / be comprised of も同義表現として問われます。 例文 The review committee consisted of five independent experts from academia and industry. 審査委員会は学術界と産業界からの5名の独立専門家で構成されていました。 The task force was composed of representatives from marketing, finance, and operations departments. タスクフォースは、マーケティング、財務、オペレーション部門の代表者で構成されていました。 The delegation that attended the summit consisted of senior diplomats and trade ministers. サミットに出席した代表団は、上級外交官と貿易大臣で構成されていました。"
+    },
+    {
+      "number": 29,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The deadline for the project is ______ and cannot be extended under any circumstances.",
+      "choices": [
+        "fixed",
+        "fix",
+        "fixedly",
+        "fixing"
+      ],
+      "answer": 1,
+      "explanation": "正解 A is + 形容詞/過去分詞の形。fixed「固定された」が正解。The deadline is fixed「締め切りは固定されている」。 詳しい解説 The deadline is ______ and cannot be extended という構造で、be 動詞の後には補語（形容詞）が必要です。fixed は「固定された、変更不可の」という意味の形容詞（過去分詞が形容詞化）で、The deadline is fixed「締め切りは固定されている」という意味を作ります。fix は動詞原形、fixing は現在分詞・動名詞、fixedly は副詞（じっと）であり、be 動詞の補語として機能する形容詞ではありません。cannot be extended という後続の内容も「延長不可」という文意を裏付けています。 選択肢ごとの検討 ( A ) 正解。fixed は形容詞「固定された、変更不可の」。is fixed「固定されている」は be 動詞 + 形容詞補語として機能し、cannot be extended という後続と論理的に一致します。 ( B ) fix は動詞「修理する、固定する」。be 動詞の後に動詞原形を補語として置くことはできません。 ( C ) fixedly は副詞「じっと、動かずに」。be 動詞の補語には形容詞が必要であり、副詞を補語に使うことはできません。 ( D ) fixing は現在分詞・動名詞。be fixing のような進行形にすると「修理しつつある」となり文意が変わります。また補語位置の動名詞では「〜することが締め切りだ」のような意味になり不自然です。 覚え方のコツ be 動詞の後に空欄があるとき、補語として形容詞（または名詞）を選びましょう。fixed / confirmed / finalized / approved / established などの過去分詞形容詞はTOEICのビジネス文書に頻出です。「変更不可・確定・最終決定」の文脈が出たら fixed / final / confirmed を候補にしましょう。 例文 The submission deadline is fixed and will not be extended under any circumstances. 提出期限は固定されており、いかなる状況でも延長されません。 The price quoted in the contract is fixed for the duration of the agreement. 契約書に記載された価格は、契約期間中固定されます。 Once the meeting schedule is fixed, all participants will receive a calendar invitation by email. 会議のスケジュールが確定すると、すべての参加者はメールでカレンダーの招待を受け取ります。"
+    },
+    {
+      "number": 30,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The human resources department handles all matters ______ to employee benefits.",
+      "choices": [
+        "pertains",
+        "pertaining",
+        "pertained",
+        "pertain"
+      ],
+      "answer": 2,
+      "explanation": "正解 B pertained は自動詞 pertain の過去形で、matters を後置修飾する形にはなりません。 詳しい解説 handles all matters ______ to employee benefits という構造で、名詞 matters を後置修飾する分詞が必要です。pertaining は現在分詞で、pertaining to ～「〜に関する」という意味で名詞を後置修飾します。all matters pertaining to employee benefits「従業員福利厚生に関するすべての事項」という意味になります。pertain は動詞原形（別途述語動詞が必要）です。pertained は自動詞 pertain の過去形で、matters を後置修飾する形にはなりません。pertains は三人称単数現在形（述語動詞の重複）です。後置修飾には pertaining が必要です。 選択肢ごとの検討 ( A ) pertains は三人称単数現在形。handles という述語動詞がすでにあるため、動詞を重ねることはできません。 ( B ) 正解。pertaining は現在分詞「〜に関する」。pertaining to employee benefits で matters を後置修飾する分詞句を作ります。 ( C ) pertained は自動詞の過去形。過去形は名詞を後置修飾できず、handles に続けると述語動詞が重複して文が成り立ちません。 ( D ) pertain は動詞原形「〜に関する、属する」。handles という述語動詞が既にあり、ここに再び動詞原形を置くと文構造が崩れます。 覚え方のコツ pertaining to ～「〜に関する」は relating to ～ / regarding ～ / concerning ～ と同義のフォーマルな前置詞表現です。ビジネス・法律文書に頻出で、名詞の後置修飾に使います。TOEIC Part 7 の文書読解でも頻繁に登場します。 例文 All queries pertaining to the renewal of your contract should be directed to the HR department. 契約更新に関するすべての問い合わせは、HR部門にご連絡ください。 The legal team reviewed all documents pertaining to the acquisition before submitting them to regulators. 法務チームは規制当局に提出する前に、買収に関するすべての書類を審査しました。 Please refer to Section 4 for information pertaining to the company's expense reimbursement policy. 会社の経費精算方針に関する情報は第4条を参照してください。"
+    }
+  ]
+}

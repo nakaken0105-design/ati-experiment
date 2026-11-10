@@ -1,0 +1,461 @@
+{
+  "title": "TOEIC 予想問題 第3回（Part 5事後テストB用）",
+  "mock_number": 3,
+  "assessment_use": "事後テストB用",
+  "source_url": "https://scordia.net/mock-test/3",
+  "source_name": "Scordia",
+  "permission_note": "研究実験での利用許可を取得済み",
+  "question_count": 30,
+  "questions": [
+    {
+      "number": 1,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The proposal includes ______ strategies for increasing the company's market share in Asia.",
+      "choices": [
+        "innovations",
+        "innovative",
+        "innovate",
+        "innovatively"
+      ],
+      "answer": 2,
+      "explanation": "正解 B 名詞strategiesを修飾する形容詞innovative「革新的な」が正解。 詳しい解説 空欄は名詞 strategies を直接修飾する位置にあり、形容詞が必要です。innovative は「革新的な」という意味の形容詞で、innovative strategies「革新的な戦略」という自然な名詞句を作ります。innovate は動詞、innovatively は副詞で名詞を修飾できません。innovations は名詞の複数形で、複数形の名詞が strategies を前から修飾する形は成り立ちません。品詞識別問題では空欄の直後にある語の品詞を確認する習慣をつけましょう。 選択肢ごとの検討 ( A ) innovations は名詞「革新（複数）」。innovations strategies のように名詞を並べても「革新的な戦略」の意味にならず、形容詞 innovative が必要です。 ( B ) 正解。innovative は形容詞「革新的な」。名詞 strategies を前から修飾し、innovative strategies「革新的な戦略」という適切な名詞句を完成させます。 ( C ) innovate は動詞「革新する」。名詞 strategies の前に置く修飾語として動詞は使えません。文の述語動詞 includes がすでにあるため、ここに動詞を追加すると構造が崩れます。 ( D ) innovatively は副詞「革新的に」。副詞は動詞・形容詞・他の副詞を修飾しますが、名詞を直接修飾することはできません。 覚え方のコツ 空欄の直後が名詞の場合は形容詞を選ぶのが基本方針です。語尾パターンで覚えると速い: -ive (innovative/effective)、-ous (various/numerous)、-al (additional/financial) は形容詞の典型的な語尾です。 例文 The startup has developed an innovative approach to supply chain management. そのスタートアップはサプライチェーン管理に対して革新的なアプローチを開発しました。 The firm is known for its innovative use of data analytics to improve customer satisfaction. その会社はデータ分析を革新的に活用して顧客満足度を向上させていることで知られています。 We need more innovative ideas to differentiate our products from those of our competitors. 競合他社の製品との差別化を図るには、より革新的なアイデアが必要です。"
+    },
+    {
+      "number": 2,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The company must comply ______ all applicable local and international regulations.",
+      "choices": [
+        "by",
+        "with",
+        "for",
+        "to"
+      ],
+      "answer": 2,
+      "explanation": "正解 B comply with ～「〜を遵守する」。TOEIC頻出のコロケーション。 詳しい解説 comply は「comply with ～」という形で「～を遵守する・～に従う」という意味を表す自動詞です。前置詞 with とのコロケーションはTOEICで最頻出の語法の一つであり、セットで記憶することが不可欠です。to は comply to という形では使わず、for / by も comply の後には来ません。法令遵守に関する文書で頻繁に登場する表現であるため、comply with regulations / rules / laws / standards という名詞との組み合わせを覚えておくと得点に直結します。 選択肢ごとの検討 ( A ) by は手段・方法・期限などを表す前置詞です。comply by という形はなく、comply with が唯一の正しい語法です。 ( B ) 正解。comply with ～「～を遵守する」が正しいコロケーションです。企業の規制遵守（compliance）の文脈で頻出する定番表現です。 ( C ) for は comply for という形では使いません。for は目的・理由・期間などを表す前置詞で、遵守の対象を示すには使えません。 ( D ) to は comply to という形では使いません。comply は「comply with」が固定の語法で、他の前置詞と組み合わせることはありません。 覚え方のコツ comply with / adhere to / conform to / abide by はいずれも「規則・規制に従う」という意味で同義です。前置詞が異なる点がTOEICでよく問われます。comply with と abide by を対比して覚えておくと効果的です。 例文 All vendors are required to comply with the company's code of conduct. すべての取引先は企業行動規範を遵守することが求められています。 The factory was fined for failing to comply with environmental regulations. その工場は環境規制を遵守しなかったとして罰金を科されました。 Employees must comply with data protection policies when handling customer information. 従業員は顧客情報を取り扱う際にデータ保護方針を遵守しなければなりません。"
+    },
+    {
+      "number": 3,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The manager emphasized the ______ of meeting deadlines consistently.",
+      "choices": [
+        "importance",
+        "importantly",
+        "import",
+        "important"
+      ],
+      "answer": 1,
+      "explanation": "正解 A 冠詞theの後には名詞が必要。importance「重要性」が正解。the importance of ～「〜の重要性」。 詳しい解説 空欄は定冠詞 the の直後にあり、前置詞 of が続いています。the ～ of という構造では空欄に名詞が入ります。importance は「重要性」という意味の名詞で、the importance of meeting deadlines「締め切りを守ることの重要性」という意味になります。import は名詞として使えますが「輸入」の意味が強く文脈に合いません。important は形容詞、importantly は副詞で the の後には置けません。 選択肢ごとの検討 ( A ) 正解。importance は名詞「重要性」。the importance of ～「～の重要性」は TOEIC で頻出の名詞句パターンで、emphasized の目的語として適切です。 ( B ) importantly は副詞「重要なことに」。the の後に副詞を置くことはできません。More importantly などの形では文頭修飾に使います。 ( C ) import は名詞「輸入」または動詞「輸入する」として使われます。「重要性」の意味では古い文語的用法で現代ビジネス英語では使いません。文脈に合いません。 ( D ) important は形容詞「重要な」。定冠詞 the の後に形容詞を置くと後ろに名詞が必要ですが、続く of との接続が不自然になります。形容詞単体で the の後には来られません。 覚え方のコツ 定冠詞 the の直後が空欄の場合、名詞か形容詞が入りますが、the ～ of ～ というパターンは名詞が来るサインです。-ance / -ence / -tion / -ity / -ment などの語尾は名詞の典型的なパターンです。 例文 The director stressed the importance of maintaining confidentiality in all client communications. 部長は全クライアントとのやり取りにおいて守秘義務を守ることの重要性を強調しました。 We cannot overstate the importance of clear communication within the team. チーム内での明確なコミュニケーションの重要性はいくら強調しても足りません。 The training session highlighted the importance of workplace safety procedures. 研修セッションでは職場の安全手順の重要性が強調されました。"
+    },
+    {
+      "number": 4,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "All employees are entitled to a minimum of 20 days of ______ leave per year.",
+      "choices": [
+        "paid",
+        "paying",
+        "payment",
+        "pay"
+      ],
+      "answer": 1,
+      "explanation": "正解 A 名詞leaveを修飾する過去分詞paid。paid leave「有給休暇」はビジネス頻出表現。 詳しい解説 空欄は名詞 leave を前から修飾する位置にあります。paid leave「有給休暇」は固定のビジネス表現で、paid は過去分詞が形容詞化したものです。pay は動詞または名詞、paying は現在分詞（能動の意味を持つ形容詞として「賃金を払う」），payment は名詞でいずれも leave を適切に修飾しません。entitled to ～「～を受ける権利がある」という表現も合わせて覚えておくべきフレーズです。 選択肢ごとの検討 ( A ) 正解。paid は「支払われた」という意味の形容詞（過去分詞由来）。paid leave「有給休暇」はビジネス英語の必須表現で、annual paid leave「年次有給休暇」とも言います。 ( B ) paying は現在分詞「支払っている」。paying leave という表現は「支払いを行う休暇」という不自然な意味になり、ビジネス英語では使いません。 ( C ) payment は名詞「支払い」。名詞 leave の前に別の名詞を置くと複合名詞になりますが、payment leave という表現は存在しません。 ( D ) pay は名詞「給料」または動詞「支払う」。名詞が名詞を修飾する複合名詞の形は可能ですが、pay leave という表現は一般的でなく、paid leave が正しい慣用表現です。 覚え方のコツ 休暇の種類を表す複合語をまとめて覚えましょう。paid leave（有給休暇）、sick leave（病気休暇）、maternity leave（産休）、parental leave（育休）、annual leave（年次休暇）はTOEICで頻出のセット表現です。 例文 Full-time employees are entitled to 15 days of paid leave during their first year. 正社員は1年目に15日間の有給休暇を取得する権利があります。 The new policy allows employees to carry over unused paid leave to the following year. 新しい方針により、従業員は未使用の有給休暇を翌年に繰り越すことができます。 Employees are encouraged to use their paid leave to maintain a healthy work-life balance. 従業員は健全なワークライフバランスを保つために有給休暇を活用することが奨励されています。"
+    },
+    {
+      "number": 5,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The government has allocated substantial resources to ______ the country's aging infrastructure.",
+      "choices": [
+        "modernly",
+        "modernization",
+        "modernize",
+        "modern"
+      ],
+      "answer": 3,
+      "explanation": "正解 C modernization は名詞「近代化」。to の後に名詞を置くと前置詞 to になり、続く the country's aging infrastructure が目的語として余ります。 詳しい解説 空欄は前置詞 to の直後にあります。to の後には動詞の原形（to不定詞）が来るため、動詞 modernize「近代化する」が正解です。modern は形容詞「現代の」で動詞ではなく、modernization は名詞「近代化」、modernly は副詞でいずれも to 不定詞の形には使えません。resources を allocate する目的を示す to不定詞の構造で、空欄の位置を文法的に見極めることが重要です。 選択肢ごとの検討 ( A ) modernly は副詞「現代的に」。to の後に副詞を置くことはできません。 ( B ) modernization は名詞「近代化」。to の後に名詞を置くと前置詞 to になり、続く the country's aging infrastructure が目的語として余ります。 ( C ) 正解。modernize は動詞「近代化する」。to modernize「近代化するために」という to不定詞の形で、目的を表す副詞句として機能します。 ( D ) modern は形容詞「現代の、近代的な」。to の後に形容詞は置けません。modern facilities「現代的な施設」のように名詞の前に置く修飾語です。 覚え方のコツ 「to + 動詞の原形」は目的（〜するために）を表す to不定詞の副詞的用法で最頻出のパターンです。allocate / invest / spend / use resources to do ～「〜するためにリソースを使う」という構造はTOEICで繰り返し出題されます。 例文 The city has invested heavily to modernize its public transportation system. 市は公共交通システムを近代化するために多大な投資を行いました。 The foundation raised funds to modernize the community center's facilities. 財団はコミュニティセンターの施設を近代化するための資金を集めました。 Management plans to modernize the factory's production line by the end of the year. 経営陣は年末までに工場の生産ラインを近代化する計画を立てています。"
+    },
+    {
+      "number": 6,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The office building is conveniently ______ near public transportation and major highways.",
+      "choices": [
+        "located",
+        "locate",
+        "location",
+        "locating"
+      ],
+      "answer": 1,
+      "explanation": "正解 A is + 過去分詞の受動態。is located「位置している」。conveniently located「便利な場所にある」。 詳しい解説 空欄は be 動詞 is の後にあり、文の主語 The office building の補語または後置修飾として機能します。locate は動詞「〜を配置する」の原形、location は名詞「場所」、locating は現在分詞です。located は過去分詞で、is located「位置している」という受動態を形成します。ここでは「建物が場所に位置している」という状態の受動表現が適切です。conveniently located near ～「〜の近くの便利な場所に位置する」はビジネス英語でよく用いられる表現です。 選択肢ごとの検討 ( A ) 正解。located は過去分詞。is located「位置している」という受動態で、建物が特定の場所に位置している状態を表します。conveniently located near ～「〜の近くに便利に位置する」はビジネス不動産英語の定番表現です。 ( B ) locate は動詞の原形または三人称単数でない現在形。is locate という形は文法的に存在しません。locate は他動詞なので目的語が必要ですが、ここでは目的語がありません。 ( C ) location は名詞「場所、立地」。is location という形は存在せず、be動詞の後に名詞が来る場合は is a/the location のように冠詞が必要です。 ( D ) locating は現在分詞。is locating だと「今まさに〜を配置しているところ」という進行形になり、文意に合いません。 覚え方のコツ 地理的な位置を表す表現 is located / is situated / is positioned はいずれも受動態の形です。近接・遠隔・便利さを表す副詞（conveniently / centrally / strategically）と組み合わせた表現はTOEICでよく問われます。 例文 The new branch is conveniently located within walking distance of the main train station. 新支店は主要な鉄道駅から徒歩圏内の便利な場所にあります。 The hotel is strategically located in the heart of the business district. そのホテルはビジネス地区の中心という戦略的な立地にあります。 Our warehouse is centrally located to minimize delivery times across the region. 当社の倉庫は地域全体の配送時間を最小化するため、中央部に位置しています。"
+    },
+    {
+      "number": 7,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The audit committee found that the financial records were ______ maintained throughout the fiscal year.",
+      "choices": [
+        "proper",
+        "properly",
+        "propriety",
+        "property"
+      ],
+      "answer": 2,
+      "explanation": "正解 B 過去分詞maintainedを修飾するのは副詞properly「適切に」。 詳しい解説 空欄は過去分詞 maintained を直前から修飾する位置にあります。動詞（分詞）を修飾するのは副詞であるため、properly「適切に」が正解です。proper は形容詞「適切な」で動詞を修飾できません。property は名詞「財産・性質」、propriety は名詞「礼節・品位」でいずれも品詞が合いません。properly maintained「適切に維持管理された」は会計・監査の文書に頻出の表現です。 選択肢ごとの検討 ( A ) proper は形容詞「適切な」。形容詞は名詞を修飾しますが、動詞（分詞）を修飾することはできません。副詞形 properly が正しい選択です。 ( B ) 正解。properly は副詞「適切に」。過去分詞 maintained を修飾し、「適切に維持管理されていた」という意味を完成させます。財務記録の管理に関する文脈で自然です。 ( C ) propriety は名詞「礼儀正しさ、適切さ」。名詞であるため、動詞を修飾する位置には置けません。 ( D ) property は名詞「財産、特性」。副詞として機能しないため、動詞を修飾できません。文意にも合いません。 覚え方のコツ 副詞の位置を確認する問題では「何を修飾しているか」を先に特定しましょう。動詞・形容詞・副詞・分詞を修飾するのが副詞の役割です。-ly 語尾の副詞は品詞識別で頻出ですが、lonely / friendly / elderly などは形容詞なので注意が必要です。 例文 All confidential documents must be properly stored and disposed of according to company policy. 社内ポリシーに従って、すべての機密文書は適切に保管・廃棄されなければなりません。 The equipment was properly maintained, resulting in no unexpected breakdowns during the quarter. 機器は適切に整備されており、四半期中に予期せぬ故障は発生しませんでした。 Employees are expected to properly document any changes made to the financial system. 従業員は財務システムへの変更を適切に記録することが求められています。"
+    },
+    {
+      "number": 8,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The department's expenditures must be kept ______ the allocated budget for the fiscal year.",
+      "choices": [
+        "inside",
+        "among",
+        "between",
+        "within"
+      ],
+      "answer": 4,
+      "explanation": "正解 D within the budget「予算内に」。kept within「〜の範囲内に保つ」。 詳しい解説 「予算の範囲内に収める」という意味を表すには within the budget が正しい表現です。within は「〜の範囲内で」という意味を持ち、数量・時間・空間の範囲を示すのに使います。inside も「内側に」という意味ですが、抽象的な「予算内」という概念には within を使うのが慣用です。between は「2者の間」、among は「3者以上の間」を表す前置詞で、予算との組み合わせには使いません。 選択肢ごとの検討 ( A ) inside は物理的な「内側」を主に表す前置詞です。inside the office「オフィスの中に」のように空間に使いますが、within the budget という慣用表現の代わりには使いません。 ( B ) among は3者以上の「間」や「〜の中で」を表す前置詞です。among ～ は通常、複数の人・物・選択肢がある場合に使い、予算と経費の関係には使いません。 ( C ) between は2者または2つの地点の「間」を表します。expenditures と budget の間という意味では文意が成立しません。 ( D ) 正解。within は「〜の範囲内で、〜以内で」という意味で、抽象的な概念や数値の制限を表すのに適しています。keep ～ within the budget「〜を予算内に収める」はビジネス英語の必須表現です。 覚え方のコツ within を使った頻出表現をまとめて覚えましょう。within the budget（予算内で）、within the deadline（期限内に）、within 30 days（30日以内に）、within the scope（範囲内で）はTOEICで繰り返し出題されます。 例文 The project was completed within the allocated budget, exceeding all expectations. プロジェクトは割り当て予算内で完了し、すべての期待を上回りました。 Managers are responsible for ensuring that department costs remain within budget throughout the year. 部門の費用が1年を通じて予算内に収まるよう、マネージャーが責任を持って管理します。 The renovation was carried out efficiently and within the client's specified budget. リノベーションはクライアントが指定した予算内で効率よく実施されました。"
+    },
+    {
+      "number": 9,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "All employees must ______ their ID badges while in the building.",
+      "choices": [
+        "wearing",
+        "worn",
+        "wear",
+        "wore"
+      ],
+      "answer": 3,
+      "explanation": "正解 C 助動詞mustの後は動詞の原形が続く。「全従業員はビル内ではIDバッジを着用しなければならない。」 詳しい解説 must は助動詞であり、その後には動詞の原形が来るのが文法の原則です。wear「着用する」の原形が正解となります。wore は過去形、worn は過去分詞、wearing は現在分詞であり、いずれも助動詞の直後には置けません。ID バッジの着用義務というビジネス・オフィスの文脈はTOEICで頻出であり、must / are required to / shall などの義務表現と組み合わせて覚えましょう。 選択肢ごとの検討 ( A ) wearing は現在分詞。助動詞の後に現在分詞を置くことはできません。進行形にするには must be wearing となりますが、習慣的義務を表すにはこの文脈では不自然です。 ( B ) worn は wear の過去分詞。助動詞の後に過去分詞を置くと完了形（must have worn）や受動態（must be worn）になりますが、must worn という形は存在しません。 ( C ) 正解。wear は動詞の原形「着用する」。must の後には動詞の原形が来るという助動詞の基本ルールに従っています。must wear ID badges「IDバッジを着用しなければならない」は職場ルールの定番表現です。 ( D ) wore は wear の過去形。助動詞 must の後に過去形を置くことはできません。助動詞の後には常に原形が必要です。 覚え方のコツ 助動詞（must / should / can / will / may / shall）の直後は常に動詞の原形です。これは英文法の最も基本的なルールの一つで、TOEIC Part5 では頻繁に出題されます。形が変わった選択肢（過去形・過去分詞・現在分詞）は確実に誤りです。 例文 All visitors must wear a visitor badge when entering the facility. 施設に入る際は、すべての訪問者が来訪者バッジを着用しなければなりません。 Employees must wear protective equipment in designated areas of the warehouse. 従業員は倉庫の指定エリアでは保護具を着用しなければなりません。 Staff members must display their ID badges visibly at all times while on company premises. 社員は会社の敷地内では常にIDバッジを見えやすい位置に表示しなければなりません。"
+    },
+    {
+      "number": 10,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The memorandum was circulated to all department heads ______ the purpose of gathering feedback.",
+      "choices": [
+        "for",
+        "by",
+        "to",
+        "within"
+      ],
+      "answer": 1,
+      "explanation": "正解 A for the purpose of ～「〜の目的で」。フィードバックを集める目的で回覧された。 詳しい解説 for the purpose of ～「〜の目的で、〜のために」は目的を表す慣用表現です。for が正解で、この表現は前置詞 for + the purpose of という構造になっています。within は「〜以内に」を表す前置詞で、within the purpose of という表現はありません。to / by はこの熟語表現には使いません。ビジネス文書やメモ（memorandum）の文脈でよく使われる表現です。 選択肢ごとの検討 ( A ) 正解。for the purpose of ～「〜の目的で」は目的を表す慣用前置詞句です。for the purpose of gathering feedback「フィードバックを収集する目的で」という意味が自然に完成します。 ( B ) by は「〜によって・〜までに・〜のそばに」などを表します。by the purpose of という表現は存在しません。 ( C ) to は to the purpose of という形では使いません。to だと to gather feedback という to不定詞の形が自然ですが、the purpose of という構造には合いません。 ( D ) within は「〜の範囲内で」を表す前置詞。within the purpose of という表現は成り立ちません。 覚え方のコツ 目的を表す表現のバリエーションを整理しましょう。for the purpose of ～ / in order to do / so as to do / with the aim of ～ はいずれも「〜するために」という目的を示します。名詞句を続ける場合は for the purpose of / with the aim of を使います。 例文 The survey was conducted for the purpose of assessing employee satisfaction levels. その調査は従業員の満足度を評価する目的で実施されました。 A task force was established for the purpose of reviewing the company's procurement procedures. 会社の調達手順を見直す目的でタスクフォースが設置されました。 The data was collected for the purpose of identifying trends in consumer behavior. データは消費者行動のトレンドを特定する目的で収集されました。"
+    },
+    {
+      "number": 11,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The project cannot proceed ______ the funding has been officially approved.",
+      "choices": [
+        "since",
+        "because",
+        "although",
+        "unless"
+      ],
+      "answer": 4,
+      "explanation": "正解 D unless「〜しない限り」。資金が正式に承認されない限り、プロジェクトは進められない。 詳しい解説 「資金が正式に承認されない限り、プロジェクトは進められない」という意味を作る接続詞が必要です。unless「〜でない限り、〜しなければ」は条件の否定を表し、「承認されなければ進められない」という意味になります。since と because は理由・原因を表すため、文意が逆になります。although は「〜にもかかわらず」と逆接を表すため適切ではありません。条件節では未来の内容でも現在時制を使う点も確認しておきましょう。 選択肢ごとの検討 ( A ) since は「〜なので（理由）」または「〜以来（時間）」を表します。「資金が承認されたので進められない」では論理が成立しません。 ( B ) because は「〜なので」と理由を表します。「資金が承認されたから進められない」では意味が矛盾します。 ( C ) although は「〜にもかかわらず」という逆接を表します。「資金が承認されたにもかかわらず進められない」という意味になり、文脈に合いません。 ( D ) 正解。unless は「〜でない限り」という否定条件を表します。unless the funding has been approved「資金が承認されない限り」という意味で、proceed との組み合わせが自然です。 覚え方のコツ unless = if ～ not という言い換えで理解すると便利です。「unless A」は「if not A」と同義です。TOEIC では unless と if の区別、unless と until の混同（unless は条件、until は時間）がよく問われます。 例文 The construction cannot begin unless all permits have been obtained. すべての許可が取得されない限り、工事を開始することはできません。 The order will not be shipped unless payment is received by Friday. 金曜日までに支払いが確認されない限り、注文は発送されません。 The agreement will not take effect unless both parties sign the document. 両当事者が書類に署名しない限り、契約は発効しません。"
+    },
+    {
+      "number": 12,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The facility is equipped with state-of-the-______ technology for manufacturing precision instruments.",
+      "choices": [
+        "artisan",
+        "arts",
+        "artist",
+        "art"
+      ],
+      "answer": 4,
+      "explanation": "正解 D state-of-the-art「最先端の」。ハイフンでつないだ複合形容詞。art（単数形）が正解。 詳しい解説 state-of-the-art は「最先端の」という意味の複合形容詞で、ハイフンでつながれた固定表現です。この表現では art（技術・技芸）が最後の要素として来ます。arts（複数形）、artist（芸術家）、artisan（職人）はいずれもこの複合語の一部として機能しません。state-of-the-art technology「最先端技術」はTOEICやビジネス英語で非常に頻出の表現です。複合形容詞としての語形変化は起きず、常にこの形のままです。 選択肢ごとの検討 ( A ) artisan は「職人、工匠」という名詞。state-of-the-artisan という複合語は存在しません。 ( B ) arts は art の複数形。state-of-the-arts という形は存在しません。この複合形容詞は変化しない固定表現です。 ( C ) artist は「芸術家」という名詞。state-of-the-artist という複合語は存在しません。 ( D ) 正解。state-of-the-art は「最先端の」という意味の複合形容詞。art は「技芸・技術」という意味で、この複合語の最後に固定されています。名詞 technology を修飾します。 覚え方のコツ state-of-the-art 以外にも、ハイフンでつながれた複合形容詞はTOEICの頻出表現です。up-to-date（最新の）、well-known（よく知られた）、full-time（フルタイムの）、long-term（長期の）、high-quality（高品質の）などをセットで覚えておきましょう。 例文 The laboratory is equipped with state-of-the-art research equipment worth millions of dollars. その研究室は数百万ドル相当の最先端研究機器を備えています。 The hospital recently installed a state-of-the-art imaging system to improve diagnostic accuracy. 病院は診断精度を向上させるために最近、最先端の画像診断システムを導入しました。 Our manufacturing facility uses state-of-the-art automation to maintain consistent product quality. 当社の製造施設では、一貫した製品品質を維持するために最先端の自動化技術を使用しています。"
+    },
+    {
+      "number": 13,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The supply of raw materials has been ______ affected by the ongoing trade dispute.",
+      "choices": [
+        "adversely",
+        "adversity",
+        "adverse",
+        "adversary"
+      ],
+      "answer": 1,
+      "explanation": "正解 A 過去分詞affectedを修飾するのは副詞adversely「悪影響を及ぼすように」。adversely affected「悪影響を受けた」。 詳しい解説 空欄は過去分詞 affected を直前から修飾する位置にあります。動詞（分詞）を修飾するのは副詞であるため、adversely「悪影響を及ぼすように、逆に」が正解です。adverse は形容詞「不利な・有害な」で動詞を修飾できません。adversity は名詞「逆境」、adversary は名詞「敵対者」でいずれも品詞が合いません。adversely affected「悪影響を受けた」は経済・ビジネスレポートで頻出の表現です。 選択肢ごとの検討 ( A ) 正解。adversely は副詞「悪影響を及ぼすように」。adversely affected「悪影響を受けた」は経済・貿易・環境に関する文脈で非常によく使われる表現です。 ( B ) adversity は名詞「逆境、苦難」。副詞の位置に名詞を置くことはできません。 ( C ) adverse は形容詞「不利な、悪影響を与える」。adverse conditions / adverse effects のように名詞を修飾しますが、過去分詞 affected を直接修飾する副詞としては使えません。 ( D ) adversary は名詞「敵対者、競争相手」。副詞の位置に名詞を置くことはできません。意味も文脈に合いません。 覚え方のコツ 品詞識別問題では、空欄が「動詞・過去分詞・形容詞を修飾する」位置にあれば副詞（通常 -ly 語尾）が正解です。adversely / significantly / severely / negatively / positively + affected という組み合わせはTOEICの長文でも頻出です。 例文 The tourism industry was adversely affected by the prolonged travel restrictions. 観光業は長期間の渡航制限により悪影響を受けました。 Small businesses have been adversely affected by rising material costs and supply chain disruptions. 中小企業は原材料費の上昇とサプライチェーンの混乱によって悪影響を受けています。 The region's agricultural output was adversely affected by the severe drought last summer. その地域の農業生産量は昨年夏の深刻な干ばつにより悪影響を受けました。"
+    },
+    {
+      "number": 14,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "Not only did the company increase sales, ______ it also expanded into new markets.",
+      "choices": [
+        "but",
+        "so",
+        "and",
+        "or"
+      ],
+      "answer": 1,
+      "explanation": "正解 A Not only ～ but (also) ～「〜だけでなく〜も」の相関接続詞。 詳しい解説 Not only ～ but (also) ～「〜だけでなく〜も」は相関接続詞（correlative conjunction）と呼ばれる固定表現です。Not only で文が始まる場合は倒置（Not only did the company...）が起き、後半は but also ～ または but ～ also という構造になります。and / so / or はいずれも Not only との相関ペアになりません。この表現は情報を付け加えて強調する際に使われ、TOEICでも頻出です。 選択肢ごとの検討 ( A ) 正解。Not only ～ but (also) ～「〜だけでなく〜も」の固定相関接続詞表現。but の後に also が置かれることも多いですが、also は省略可能です。 ( B ) so は「だから（結果）」「とても」「そうする」などの意味を持ちますが、Not only との相関表現には使いません。 ( C ) and は「そして・〜と」という等位接続詞。Not only ～ and という相関表現は存在しません。and は等位接続詞として独立して使いますが、Not only とは対応しません。 ( D ) or は「または、あるいは」という選択を表す等位接続詞。Not only ～ or という相関表現は存在しません。 覚え方のコツ 相関接続詞のペアをまとめて覚えましょう。not only ～ but also ～（〜だけでなく〜も）、both ～ and ～（〜と〜の両方）、either ～ or ～（〜か〜のどちらか）、neither ～ nor ～（〜も〜もない）は TOEIC Part5 の頻出パターンです。 例文 Not only did she meet the deadline, but she also delivered exceptional results. 彼女は締め切りを守っただけでなく、卓越した成果も出しました。 Not only was the presentation well-organized, but it was also backed by solid data. プレゼンテーションはよく整理されていただけでなく、確かなデータに裏付けられていました。 Not only does the software reduce processing time, but it also minimizes human error significantly. そのソフトウェアは処理時間を短縮するだけでなく、人的ミスも大幅に削減します。"
+    },
+    {
+      "number": 15,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The lease agreement will automatically renew ______ the tenant gives 60 days' written notice.",
+      "choices": [
+        "when",
+        "unless",
+        "if",
+        "because"
+      ],
+      "answer": 2,
+      "explanation": "正解 B unless「〜しない限り」。60日前に書面通知しない限り自動更新される。 詳しい解説 「テナントが60日前に書面で通知しない限り、賃貸契約は自動的に更新される」という意味を作るには unless「〜でない限り」が正解です。if だと「もし通知すれば自動更新される」という逆の意味になり、when だと「通知したとき自動更新される」という時の表現になります。because は理由を表し、文意が成立しません。不動産・賃貸契約の文脈は TOEIC でよく登場します。 選択肢ごとの検討 ( A ) when は「〜するとき」という時間を表します。when the tenant gives notice だと「通知したときに自動更新される」という意味になり文意が合いません。 ( B ) 正解。unless は「〜でない限り、〜しなければ」という否定条件を表します。unless the tenant gives notice「テナントが通知しない限り」という意味で、自動更新のデフォルト条件を表す文章として自然です。 ( C ) if は「もし〜ならば」という条件を表します。if the tenant gives notice だと「テナントが通知すれば自動更新される」という意味になり、文意が逆転します。 ( D ) because は「〜なので」という理由を表します。「テナントが通知するから自動更新される」では論理が成立しません。 覚え方のコツ unless と if not の違いを確認しましょう。unless A = if not A（AでなければB）という書き換えが成立します。契約書・規約の文書では「〜しない限り」という条件表現が頻出で、unless が正解になるケースが多いです。 例文 The contract will be renewed automatically unless either party submits a termination notice. 双方いずれかが解除通知を提出しない限り、契約は自動的に更新されます。 The subscription will continue unless the customer cancels at least 14 days before the renewal date. 更新日の少なくとも14日前に顧客がキャンセルしない限り、サブスクリプションは継続されます。 The promotion will remain in effect unless otherwise stated by the marketing department. マーケティング部門から別途通知がない限り、プロモーションは引き続き有効です。"
+    },
+    {
+      "number": 16,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The consultant identified several areas ______ improvement could be made.",
+      "choices": [
+        "what",
+        "which",
+        "when",
+        "where"
+      ],
+      "answer": 4,
+      "explanation": "正解 D 先行詞areasに対して関係副詞where「〜において」。areas where improvement could be made「改善が可能な領域」。 詳しい解説 先行詞 areas「場所・分野」を受けて関係副詞として使うのは where です。areas where improvement could be made「改善が行えるような分野」という構造で、where は in which という前置詞＋関係代名詞で置き換えることができます。which は関係代名詞で主語・目的語になりますが、この場合は場所を示す副詞的な役割が必要です。what は先行詞を含む関係詞で、先行詞 areas と一緒には使えません。when は時間の先行詞に使います。 選択肢ごとの検討 ( A ) what は先行詞を含む関係詞「〜するもの・こと」。先行詞 areas がすでにあるため what を使うと二重になってしまいます。 ( B ) which は関係代名詞で、主語・目的語・前置詞の目的語として機能します。areas which improvement could be made だと、which の役割が不明確で非文となります。in which という形なら可能ですが、which 単独では不可。 ( C ) when は時間を表す関係副詞で、time / day / year などの時間を表す先行詞と共に使います。areas（場所・分野）には使いません。 ( D ) 正解。where は関係副詞で「〜において・〜する場所」を表します。areas where improvement could be made「改善が行える領域」という意味で、areas（場所・分野）を先行詞として受けます。 覚え方のコツ 関係副詞の使い分けを整理しましょう。where（場所の先行詞）、when（時間の先行詞）、why（reason が先行詞）、how（先行詞なし/the way）。場所を表す先行詞（area / place / field / region / country）の後は where が原則です。 例文 The report highlighted areas where the team's performance could be significantly improved. レポートはチームのパフォーマンスを大幅に改善できる分野を浮き彫りにしました。 The manager identified specific areas where additional training would be beneficial. マネージャーは追加のトレーニングが有益となる具体的な分野を特定しました。 The audit revealed several areas where internal controls needed to be strengthened. 監査の結果、内部統制を強化する必要がある分野がいくつか明らかになりました。"
+    },
+    {
+      "number": 17,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The company's customer service team handles complaints ______ and courteously.",
+      "choices": [
+        "efficiencies",
+        "efficiently",
+        "efficient",
+        "efficiency"
+      ],
+      "answer": 2,
+      "explanation": "正解 B 副詞courteouslyと並列。動詞handlesを修飾する副詞efficiently「効率的に」。 詳しい解説 空欄は courteously「礼儀正しく」と並列する位置にあります。courteously は副詞であるため、並列する語も副詞でなければなりません。efficiently「効率的に」が正解です。handles という動詞を修飾する副詞が並列して2つ並ぶ構造です。efficient は形容詞、efficiency は名詞、efficiencies は名詞の複数形でいずれも副詞の parallel structure を作れません。並列構造（parallel structure）の問題では、接続詞でつながれた要素の品詞が一致していることを確認します。 選択肢ごとの検討 ( A ) efficiencies は名詞の複数形。副詞の並列位置に名詞を置くことはできません。 ( B ) 正解。efficiently は副詞「効率的に」。courteously（副詞）と並列し、handles complaints efficiently and courteously「苦情を効率的かつ礼儀正しく処理する」という自然な構造を作ります。 ( C ) efficient は形容詞「効率的な」。副詞 courteously と並列する位置に形容詞を置くと並列構造が崩れます。動詞 handles を修飾するには副詞が必要です。 ( D ) efficiency は名詞「効率」。副詞の並列位置に名詞を置くことはできません。 覚え方のコツ 並列構造（parallel structure）の問題では、and / or / but でつながれた要素が同じ品詞・形でなければなりません。「副詞 and 副詞」「名詞 and 名詞」「動名詞 and 動名詞」のようなパターンを確認する習慣をつけましょう。 例文 The receptionist handled all inquiries professionally and courteously. 受付担当者はすべての問い合わせをプロフェッショナルかつ礼儀正しく対応しました。 The team completed the project efficiently and on schedule, despite limited resources. チームは限られたリソースにもかかわらず、効率的かつ予定通りにプロジェクトを完成させました。 Customer service representatives are trained to respond to complaints promptly and empathetically. カスタマーサービス担当者は、苦情に迅速かつ共感を持って対応するよう訓練されています。"
+    },
+    {
+      "number": 18,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The presentation was so ______ that several audience members asked for copies of the slides.",
+      "choices": [
+        "information",
+        "informative",
+        "inform",
+        "informatively"
+      ],
+      "answer": 2,
+      "explanation": "正解 B was so + 形容詞の形。informative「有益な」が正解。so ～ that構文。 詳しい解説 was so ______ that という so ～ that 構文では、so の後には形容詞または副詞が来て「とても〜なので〜だ」という結果を表します。ここでは was という be 動詞の後にあるため形容詞が入ります。informative「有益な、情報量の多い」が正解です。inform は動詞、information は名詞、informatively は副詞で be 動詞の後の補語にはなれません。プレゼンテーションやレポートの評価表現として informative はビジネス英語で頻出です。 選択肢ごとの検討 ( A ) information は名詞「情報」。be 動詞の後に名詞を置くと「プレゼンは情報だった」という不自然な文になります。 ( B ) 正解。informative は形容詞「有益な、ためになる」。was so informative that で「とても有益だったので〜した」という so ～ that 構文が完成します。プレゼンに対する好意的な評価として自然です。 ( C ) inform は動詞「知らせる、情報を提供する」。was inform という形は文法的に成立しません。was が be 動詞として存在するため、その後に別の動詞の原形を置くことはできません。 ( D ) informatively は副詞「有益に」。be 動詞の後の補語には形容詞が必要で、副詞は置けません。 覚え方のコツ so ～ that 構文では so の後の品詞に注意しましょう。so + 形容詞 + that（so good that / so informative that）と so + 副詞 + that（so quickly that）の2パターンがあります。be 動詞の後なら形容詞、一般動詞を修飾する場合は副詞です。 例文 The keynote speech was so informative that many attendees requested access to the recording. 基調講演はとても有益だったので、多くの参加者が録画へのアクセスを要望しました。 The annual report was so comprehensive that it took two hours to review thoroughly. 年次報告書はとても包括的だったので、徹底的に確認するのに2時間かかりました。 The product demonstration was so impressive that three clients placed orders on the spot. 製品デモはとても印象的だったので、3社のクライアントがその場で注文を入れました。"
+    },
+    {
+      "number": 19,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The company is seeking a candidate with ______ experience in digital marketing.",
+      "choices": [
+        "extension",
+        "extend",
+        "extensive",
+        "extensively"
+      ],
+      "answer": 3,
+      "explanation": "正解 C 名詞experienceを修飾する形容詞extensive「広範な」が正解。extensive experience「豊富な経験」。 詳しい解説 空欄は名詞 experience を直前から修飾する位置にあります。形容詞が必要であり、extensive「広範な、豊富な」が正解です。extend は動詞「延長する・広げる」、extension は名詞「延長・拡張」、extensively は副詞でいずれも名詞 experience を修飾できません。extensive experience in digital marketing「デジタルマーケティングにおける豊富な経験」は求人広告でよく見られる表現です。 選択肢ごとの検討 ( A ) extension は名詞「延長、拡張」。名詞が名詞を修飾する複合名詞パターンはありますが、extension experience という表現は一般的ではありません。 ( B ) extend は動詞「延長する、拡大する」。名詞 experience の前に動詞を置くことはできません。 ( C ) 正解。extensive は形容詞「広範な、豊富な」。extensive experience「豊富な経験」はビジネス・採用の文脈で非常によく使われる表現です。 ( D ) extensively は副詞「広範に、徹底的に」。副詞は名詞を直接修飾できません。extensively experienced という形容詞句にすれば可能ですが、選択肢の形ではありません。 覚え方のコツ 求人・採用関連のTOEIC文書でよく使われる形容詞表現を覚えましょう。extensive experience（豊富な経験）、relevant experience（関連経験）、proven track record（実績）、strong background（確かな背景）、solid understanding（確かな理解）が頻出です。 例文 The position requires a candidate with extensive experience in project management and stakeholder engagement. そのポジションはプロジェクト管理とステークホルダーとの関係構築に豊富な経験を持つ候補者を必要としています。 With her extensive background in finance, she was the ideal candidate for the CFO role. 財務における豊富な経歴を持つ彼女は、CFO職の理想的な候補者でした。 The company is seeking professionals with extensive experience in international trade compliance. 当社は国際貿易コンプライアンスに豊富な経験を持つ専門家を求めています。"
+    },
+    {
+      "number": 20,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The advertising campaign was designed to ______ brand awareness among younger consumers.",
+      "choices": [
+        "rise",
+        "risen",
+        "arise",
+        "raise"
+      ],
+      "answer": 4,
+      "explanation": "正解 D raise「〜を上げる」は他動詞で目的語brand awarenessを取る。riseは自動詞「上がる」。 詳しい解説 raise「（他動詞）〜を高める・増やす」と rise「（自動詞）上がる・増加する」の区別が問われています。空欄の後に brand awareness という目的語があるため、他動詞 raise が正解です。rise は自動詞なので目的語を取れません。arise は「生じる・発生する」という自動詞で意味も合いません。risen は rise の過去分詞で、to の後に置く動詞の原形としては使えません。raise / rise / arise の3語は TOEIC で最頻出の動詞混同問題です。 選択肢ごとの検討 ( A ) rise は自動詞「上がる、増加する」。目的語を取ることができないため、raise awareness のように目的語が続く場合には使えません。Prices rise.（価格が上がる）のように主語自身が変化する場合に使います。 ( B ) risen は rise の過去分詞。to の後には動詞の原形が必要であり、過去分詞の risen は置けません。 ( C ) arise は自動詞「生じる、起こる」。A problem arose.（問題が発生した）のように使い、目的語は取りません。意味も文脈に合いません。 ( D ) 正解。raise は他動詞「〜を高める、〜を増やす」。raise brand awareness「ブランド認知度を高める」という目的語をとる構造が正しく機能します。 覚え方のコツ raise / rise / arise の区別はTOEICの定番問題です。raise（他動詞：〜を上げる）→ raised / raised、rise（自動詞：上がる）→ rose / risen、arise（自動詞：生じる）→ arose / arisen。目的語があれば raise、なければ rise か arise を選びましょう。 例文 The marketing team launched a campaign to raise awareness of the company's new product line. マーケティングチームは会社の新製品ラインの認知度を高めるためのキャンペーンを開始しました。 The initiative aims to raise funds for community development projects in underserved areas. その取り組みは、支援の不十分な地域のコミュニティ開発プロジェクトのための資金調達を目指しています。 Managers are encouraged to raise concerns during team meetings rather than sending emails afterward. マネージャーは後でメールを送るのではなく、チームミーティング中に懸念点を提起することが奨励されています。"
+    },
+    {
+      "number": 21,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "Ms. Lee is one of the most ______ negotiators in the industry.",
+      "choices": [
+        "skillfully",
+        "skill",
+        "skilled",
+        "skillfulness"
+      ],
+      "answer": 3,
+      "explanation": "正解 C most + 形容詞 + 名詞の最上級。skilled「熟練した」が名詞 negotiators を修飾する。 詳しい解説 most ______ negotiators の最上級構造で、空欄には形容詞が必要です。skilled「熟練した」は過去分詞が形容詞化した語で、名詞 negotiators を前から修飾します。skill と skillfulness は名詞、skillfully は副詞なので最上級構造の形容詞位置には使えません。 選択肢ごとの検討 ( A ) skillfully は副詞「巧みに」。most の後に副詞を置いた場合、the most skillfully negotiators では名詞 negotiators を修飾できません。 ( B ) skill は名詞「技術、スキル」。the most skill negotiators という形では名詞と形容詞の関係が崩れます。最上級 most の後には形容詞が来ます。 ( C ) 正解。skilled は形容詞「熟練した」（過去分詞の形容詞化）。the most skilled negotiators「業界で最も熟練した交渉担当者」という最上級の表現が完成します。 ( D ) skillfulness は名詞「巧みさ」。名詞 negotiators を前から修飾する形容詞の位置には置けません。 覚え方のコツ 「最上級 + 名詞」の構造では the most + 形容詞 + 名詞という語順になります。skilled / experienced / qualified / talented などの形容詞が人を表す名詞の前に来るパターンは採用・人事関連の文書で頻出です。 例文 She is regarded as one of the most skilled mediators in the field of labor relations. 彼女は労使関係の分野で最も熟練した調停者の一人として評価されています。 The firm recruits the most skilled engineers available in the industry. その企業は業界で利用可能な最も優秀なエンジニアを採用しています。 Among the candidates, Mr. Santos proved to be the most skilled at cross-cultural communication. 候補者の中で、サントス氏が異文化間コミュニケーションにおいて最も優れていることが証明されました。"
+    },
+    {
+      "number": 22,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The research team ______ analyzing the data collected from the field study.",
+      "choices": [
+        "to currently",
+        "is currently",
+        "current",
+        "has current"
+      ],
+      "answer": 2,
+      "explanation": "正解 B is currently + analyzing で現在進行形の述語動詞が成立し、be 動詞と -ing の間には副詞 currently が入ります。 詳しい解説 文意は「研究チームは現在データを分析しているところだ」であり、現在進行形 is currently + 動詞-ing の構造が必要です。is currently「現在〜している」という形で、analyzing がその後に続きます。current は形容詞「現在の」で be 動詞の後の述語動詞としては機能しません。has current は文法的に誤りで、to currently は述語動詞にならず、主語 The research team の述語が欠けたままになります。 選択肢ごとの検討 ( A ) to currently は to 不定詞の形で述語動詞になりません。主語 The research team に対する述語動詞が欠けたままです。 ( B ) 正解。is currently は「現在〜しているところだ」という現在進行形の一部です。is currently analyzing「現在分析中だ」という構造で、研究の進行中の状態を表します。 ( C ) current は形容詞「現在の」。the current situation のように名詞を修飾しますが、is current analyzing という形では be 動詞の後に形容詞と分詞が並んで意味が崩れます。 ( D ) has current は文法的に存在しない形です。現在完了形は has analyzed、現在進行形は is analyzing となります。 覚え方のコツ 現在進行形（is/are + -ing）と現在完了形（has/have + 過去分詞）の使い分けはTOEICの基本です。現在進行形は「今まさに〜している」という動作の継続、現在完了形は「〜したことがある・〜し終えた」という完了・経験を表します。 例文 The quality control team is currently reviewing all submitted samples from the new supplier. 品質管理チームは現在、新しいサプライヤーから提出されたすべてのサンプルを審査中です。 Our IT department is currently upgrading the server infrastructure to improve system reliability. IT部門は現在、システムの信頼性を向上させるためにサーバーインフラのアップグレードを行っています。 The committee is currently evaluating proposals for the new headquarters construction project. 委員会は現在、新本社建設プロジェクトの提案を評価中です。"
+    },
+    {
+      "number": 23,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The shareholders expressed ______ about the company's declining market share.",
+      "choices": [
+        "concerned",
+        "concerted",
+        "concern",
+        "concerning"
+      ],
+      "answer": 3,
+      "explanation": "正解 C express + 名詞concern「懸念」。express concern about ～「〜について懸念を表明する」。 詳しい解説 express ______ about ～「〜について〜を表明する」の構造で、express の目的語として名詞が必要です。concern「懸念、心配」が正解で、express concern about ～「〜について懸念を表明する」は慣用表現です。concerned と concerted は形容詞、concerning は前置詞または形容詞で、目的語の位置には置けません。 選択肢ごとの検討 ( A ) concerned は形容詞「心配している、懸念している」。express the concerned のように使うのは非標準で、express concerned だと動詞の後に形容詞が置かれた不自然な構造になります。 ( B ) concerted は形容詞「協調した」。express の目的語になる名詞ではなく、この位置には置けません。 ( C ) 正解。concern は名詞「懸念、心配事」。express concern about ～「〜について懸念を表明する」はビジネス・金融の文脈で非常によく使われる慣用表現です。不可算名詞として使うと個人の感情的な懸念を表します。 ( D ) concerning は前置詞「〜に関して」または形容詞「懸念させるような」。目的語位置に置くのは適切ではありません。 覚え方のコツ express を使った慣用表現をまとめましょう。express concern（懸念を表明する）、express interest（関心を示す）、express appreciation（感謝を表す）、express satisfaction（満足を表す）はTOEICに頻出のコロケーションです。 例文 Several board members expressed concern about the potential risks associated with the new investment strategy. 複数の取締役が新しい投資戦略に関連する潜在的なリスクへの懸念を表明しました。 Customers have expressed concern about the recent changes to the company's return policy. 顧客は会社の返品ポリシーへの最近の変更について懸念を示しています。 The union expressed concern over the proposed changes to employee benefit packages. 組合は従業員の福利厚生パッケージへの変更提案に懸念を表明しました。"
+    },
+    {
+      "number": 24,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "Feedback from customers is ______ valued by the management team.",
+      "choices": [
+        "highly",
+        "high",
+        "heighten",
+        "height"
+      ],
+      "answer": 1,
+      "explanation": "正解 A 過去分詞valuedを修飾するのは副詞highly「非常に」。highly valued「高く評価されている」。 詳しい解説 空欄は過去分詞 valued を直前から修飾する位置にあります。動詞（分詞）を修飾するのは副詞であるため、highly「非常に、高く」が正解です。high は形容詞または副詞として使えますが、highly valued「非常に重視される」という表現が慣用的で正しい形です。height は名詞「高さ」、heighten は動詞「高める」でいずれも品詞が合いません。highly valued は人材・製品・サービスの評価に関する文書で頻繁に使われます。 選択肢ごとの検討 ( A ) 正解。highly は副詞「非常に、高く」。highly valued「非常に評価されている」はビジネス英語の定番表現で、is highly valued by ～「〜から高く評価されている」という形で頻出です。 ( B ) high は形容詞「高い」または副詞「高く」。副詞として使えますが、high valued という形は非慣用的です。highly valued が正しい固定表現です。なお aim high（高い目標を持つ）のような句では high を副詞として使います。 ( C ) heighten は動詞「高める、強める」。副詞の位置に動詞を置くことはできません。 ( D ) height は名詞「高さ、絶頂」。副詞の位置に名詞を置くことはできません。 覚え方のコツ highly を使った慣用表現を覚えましょう。highly valued（高く評価される）、highly recommended（強く推薦される）、highly skilled（高度に熟練した）、highly competitive（非常に競争が激しい）はTOEICに頻出の表現です。 例文 Customer feedback is highly valued and plays an important role in shaping our product development strategy. 顧客のフィードバックは非常に重視されており、製品開発戦略の形成において重要な役割を果たしています。 The consultant's expertise in mergers and acquisitions is highly valued by clients across the industry. 合併・買収における顧問の専門知識は業界全体のクライアントから高く評価されています。 Employees with multilingual abilities are highly valued in our international operations. 多言語能力を持つ従業員は国際事業において高く評価されています。"
+    },
+    {
+      "number": 25,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "Employees who have completed the training program are ______ to a certificate.",
+      "choices": [
+        "entitle",
+        "entitling",
+        "entitlement",
+        "entitled"
+      ],
+      "answer": 4,
+      "explanation": "正解 D be entitled to ～「〜を受ける権利がある」。are + 過去分詞の受動態。 詳しい解説 be entitled to ～「〜を受ける権利がある・〜に値する」は受動態の慣用表現です。are + 過去分詞（entitled）という受動態の構造になります。entitle は動詞の原形で are entitle では受動態が完成しません。entitling は現在分詞で受動態には使えません。entitlement は名詞「権利・資格」で be 動詞の後に名詞を置くと「〜は権利だ」という意味になり、この文脈には合いません。 選択肢ごとの検討 ( A ) entitle は動詞の原形。are entitle という形は文法的に存在しません。受動態を作るには are + 過去分詞の形が必要です。 ( B ) entitling は現在分詞。are entitling to では進行形に近い形になりますが、be entitled to という受動態の慣用表現を完成させません。 ( C ) entitlement は名詞「権利、資格」。are entitlement だと be 動詞 + 名詞の補語という構造になりますが、この文脈では「〜は権利だ」という意味になり不適切です。 ( D ) 正解。entitled は過去分詞。are entitled to a certificate「証明書を受ける権利がある」という受動態の慣用表現が完成します。be entitled to ～は資格・権利を表すTOEIC頻出表現です。 覚え方のコツ be entitled to の to は前置詞なので、後には名詞（句）が来ます。be entitled to a bonus（ボーナスを受ける権利がある）、be entitled to overtime pay（残業代をもらう権利がある）のように福利厚生・報酬の文脈で頻出です。 例文 Employees who complete five years of service are entitled to an additional week of paid leave. 5年間勤務した従業員は、1週間分の有給休暇を追加で受ける権利があります。 All subscribers are entitled to a 30-day free trial of the premium features. すべての購読者はプレミアム機能の30日間無料トライアルを受ける権利があります。 Eligible employees are entitled to reimbursement for work-related training and certification expenses. 対象従業員は業務関連の研修および資格取得費用の払い戻しを受ける権利があります。"
+    },
+    {
+      "number": 26,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The client was satisfied with the ______ of the legal team's work.",
+      "choices": [
+        "qualification",
+        "qualify",
+        "quality",
+        "qualified"
+      ],
+      "answer": 3,
+      "explanation": "正解 C 冠詞theの後には名詞が必要。quality「質」が正解。the quality of ～「〜の質」。 詳しい解説 空欄は定冠詞 the の直後にあり、前置詞 of が続いています。the ～ of という構造では名詞が入ります。quality「品質・質」が正解で、the quality of ～「〜の品質」という名詞句を作ります。qualify は動詞「資格を得る・適格となる」、qualified は形容詞「資格のある・適切な」、qualification は名詞「資格・資質」でいずれも文脈に合いません。法律チームの仕事の質に言及するには quality が最適です。 選択肢ごとの検討 ( A ) qualification は名詞「資格、適性」。the qualification of the legal team's work だと「法律チームの仕事の資格・適性」という不自然な意味になります。 ( B ) qualify は動詞「〜に資格を与える、適格となる」。定冠詞 the の後に動詞を置くことはできません。 ( C ) 正解。quality は名詞「品質、質」。the quality of the legal team's work「法律チームの仕事の品質」という意味で、satisfied with の目的語として適切です。 ( D ) qualified は形容詞「資格のある、適した」。the qualified of という表現は存在しません。形容詞が the の後に来る場合は the qualified person のように後ろに名詞が必要です。 覚え方のコツ quality と quantity は名詞として対比で覚えましょう。quality（品質・質）は of high/low quality、quality of work、quality assurance などで使います。the quality of ～ は評価・満足度を表す文書で頻出のパターンです。 例文 The client expressed satisfaction with the quality of the consulting firm's deliverables. クライアントはコンサルティング会社の成果物の品質に満足の意を表しました。 Quality control measures have been implemented to ensure the quality of every product leaving the facility. 施設を出るすべての製品の品質を確保するために品質管理措置が実施されています。 The manager was impressed with the quality of research submitted by the intern. マネージャーはインターンが提出した研究の質に感銘を受けました。"
+    },
+    {
+      "number": 27,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The company ______ its headquarters to a larger building downtown last year.",
+      "choices": [
+        "relocated",
+        "relocate",
+        "relocating",
+        "has relocated"
+      ],
+      "answer": 1,
+      "explanation": "正解 A last yearがあるので過去形relocated。現在完了形has relocatedはlast yearとは共起しない。 詳しい解説 last year「昨年」という過去の時点を示す時間表現があるため、動詞は過去形が必要です。relocated「移転した」が正解です。原形 relocate は現在形または命令形で過去を表せません。relocating は現在分詞・動名詞で、述語動詞としては使えません。has relocated は現在完了形ですが、last year のような明確な過去の時点を示す表現とは共起できないという英文法の原則があります。 選択肢ごとの検討 ( A ) 正解。relocated は過去形。last year という過去の時点を示す時間表現と過去形は自然に共起します。moved its headquarters「本社を移転した」と同義です。 ( B ) relocate は動詞の原形。現在時制または命令文として使いますが、last year（昨年）という過去の時点を示す表現があるため過去形が必要です。 ( C ) relocating は現在分詞または動名詞。述語動詞として機能するには is/was relocating のように be 動詞が必要です。 ( D ) has relocated は現在完了形。現在完了形は「過去から現在への関連性」を表しますが、last year / yesterday / in 2020 などの特定の過去の時点を示す副詞と共起することはできません。 覚え方のコツ 現在完了形と過去形の使い分けは TOEIC の最頻出文法事項の一つです。last year / yesterday / in + 年号 / at that time のような「特定の過去の時点」を示す表現があれば、必ず過去形を使います。現在完了形は already / just / recently / ever / since などと共起します。 例文 The firm relocated its regional office from Tokyo to Osaka last spring to reduce operating costs. その企業は運営コストを削減するために、昨春、地域オフィスを東京から大阪に移転しました。 The retail chain relocated several of its stores to higher-traffic areas over the past decade. 小売チェーンはこの10年間で、いくつかの店舗を人通りの多いエリアに移転しました。 After the merger, the combined company relocated its global headquarters to Singapore. 合併後、統合された会社はグローバル本社をシンガポールに移転しました。"
+    },
+    {
+      "number": 28,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The internship program provides students with ______ experience in their chosen field.",
+      "choices": [
+        "practice",
+        "practically",
+        "practical",
+        "practiced"
+      ],
+      "answer": 3,
+      "explanation": "正解 C 名詞experienceを修飾する形容詞practical「実践的な」が正解。practical experience「実務経験」。 詳しい解説 空欄は名詞 experience を前から修飾する位置にあり、形容詞が必要です。practical「実践的な・実用的な」が正解です。practice は名詞「練習・慣行」または動詞「練習する」、practically は副詞「実際には・ほぼ」、practiced は形容詞「熟練した」または動詞の過去形でいずれも文脈に合いません。practical experience「実践的な経験」はインターンシップや職業訓練の文脈で最も自然な表現です。 選択肢ごとの検討 ( A ) practice は名詞「練習、慣行」または動詞「練習する」。名詞が名詞を修飾する複合名詞として practice experience という形は一般的でありません。 ( B ) practically は副詞「実際には、ほぼ」。副詞は名詞を直接修飾できません。 ( C ) 正解。practical は形容詞「実践的な、実用的な」。practical experience「実践的な経験」はインターンシップ・職業訓練の文脈で非常によく使われる表現です。 ( D ) practiced は形容詞「熟練した」または動詞の過去形。a practiced professional「熟練したプロ」のように使いますが、practiced experience という表現は一般的ではありません。 覚え方のコツ practical / practice / practically を区別して覚えましょう。practical（形容詞：実践的な）→ practical skills / practical experience、practice（名詞：練習・実践 / 動詞：練習する）→ practice makes perfect、practically（副詞：実際には・ほぼ）→ practically impossible。 例文 The cooperative education program gives students practical experience in their respective fields before graduation. 協同教育プログラムは、学生が卒業前にそれぞれの分野で実践的な経験を積む機会を提供します。 The apprenticeship is designed to provide participants with practical experience in electrical engineering. 見習い制度は参加者に電気工学の実践的な経験を提供するよう設計されています。 Practical experience gained during internships is increasingly valued by employers in the technology sector. インターンシップで得た実践的な経験は、テクノロジー業界の雇用主からますます重視されています。"
+    },
+    {
+      "number": 29,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The architect presented several design options, ______ of which was ultimately selected by the client.",
+      "choices": [
+        "each",
+        "one",
+        "some",
+        "all"
+      ],
+      "answer": 2,
+      "explanation": "正解 B one of which「そのうちの一つが」が文意に合う。each も単数扱いで was と一致するが、「それぞれが選ばれた」となり文意に合わない。 詳しい解説 ______ of which という関係節の前に来る語は、文意から判断します。「アーキテクトはいくつかのデザイン案を提示し、そのうちの1つが最終的に選ばれた」という意味になるのが自然です。one of which「そのうちの1つ」が正解です。some of which だと「いくつかが選ばれた」となりますが、was selected（単数）と一致しません。each of which は was と一致しますが、「それぞれが選ばれた」となって文意に合いません。all of which は複数扱いで was と合いません。 選択肢ごとの検討 ( A ) each of which「それぞれが」は各要素を個別に指すため、was selected と組み合わせると「それぞれが選ばれた」という意味になり、文脈に合いません。 ( B ) 正解。one of which「そのうちの1つ」は単数を示し、was ultimately selected（単数の受動態）と主語・動詞が一致します。「いくつかのうちの1つが選ばれた」という自然な文意になります。 ( C ) some of which「そのうちのいくつか」は複数を示すため、単数動詞 was selected と一致しません。were selected が続くなら文法的に可能ですが、この文では was なので不可です。 ( D ) all of which「そのすべてが」は複数を示します。all of which was selected という場合、all が集合名詞的に単数扱いになることもありますが、「すべてが選ばれた」では文意が不自然です。 覚え方のコツ 「of which」を含む関係節では、前の語（some / one / all / each / none / many）と後続の動詞の数（単数・複数）の一致を確認しましょう。one → was / is（単数）、some / all / many → were / are（複数）が基本です。 例文 The committee reviewed five proposals, one of which was selected for implementation. 委員会は5つの提案を審査し、そのうちの1つが実施のために選ばれました。 The candidate submitted several writing samples, one of which was particularly impressive to the hiring panel. 候補者はいくつかのライティングサンプルを提出し、そのうちの1つが採用パネルに特に印象的でした。 The team proposed multiple solutions, one of which was adopted by the executive board at the last meeting. チームは複数の解決策を提案し、そのうちの1つが前回の会議で役員会に採用されました。"
+    },
+    {
+      "number": 30,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "Had the company invested in new technology earlier, it ______ more competitive now.",
+      "choices": [
+        "has been",
+        "is being",
+        "will be",
+        "would be"
+      ],
+      "answer": 4,
+      "explanation": "正解 D Had + S + 過去分詞の倒置形仮定法。主節はwould + 原形。「もっと早く投資していれば、今もっと競争力があっただろう。」 詳しい解説 Had the company invested ～「もし会社がより早く投資していたなら」は仮定法過去完了の条件節（if を省略した倒置形）です。主節には「would + 動詞の原形」または「would have + 過去分詞」が来ますが、now（現在）という時間表現があるため、現在の状態を表す would be（仮定法過去の帰結）が正解です。will be は仮定法ではなく通常の未来形、has been は現在完了、is being は現在進行形でいずれも仮定法の主節構造に合いません。 選択肢ごとの検討 ( A ) has been は現在完了形。仮定法の主節には would have been（過去の完了した反実仮想）または would be（現在の反実仮想）が必要で、has been は使いません。 ( B ) is being は現在進行形の受動態に近い形。仮定法の主節構造には合いません。 ( C ) will be は通常の未来表現。仮定法の主節には will ではなく would を使います。仮定法の構造：Had S + p.p. ～, S + would + 動詞原形 ～。 ( D ) 正解。would be は仮定法の主節に必要な「would + 動詞原形」の形です。now という現在を示す表現と組み合わせ、「今頃より競争力があっただろう」という現在の反実仮想を表します。 覚え方のコツ 混合仮定法（mixed conditional）を理解しましょう。「Had S + p.p. ～（過去の条件）, S + would be ～（現在の帰結）」というパターンで、過去の行動が現在に与える影響を表します。now / today / currently などが帰結節にあれば would be を選びます。 例文 Had the board approved the expansion plan earlier, the company would be in a much stronger market position now. 役員会がより早く拡大計画を承認していれば、会社は今ごろずっと強い市場地位にいたでしょう。 Had we implemented the cost-saving measures sooner, the budget deficit would be far smaller today. より早くコスト削減策を実施していれば、今日の予算赤字はずっと小さいものになっていたでしょう。 Had the engineers addressed the design flaw from the start, the project would be on schedule now. エンジニアたちが最初から設計上の欠陥に対処していれば、プロジェクトは今ごろ予定通りに進んでいたでしょう。"
+    }
+  ]
+}

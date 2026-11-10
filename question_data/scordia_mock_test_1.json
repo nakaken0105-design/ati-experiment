@@ -1,0 +1,461 @@
+{
+  "title": "TOEIC 予想問題 第1回（Part 5事前テスト用）",
+  "mock_number": 1,
+  "assessment_use": "事前テスト用",
+  "source_url": "https://scordia.net/mock-test/1",
+  "source_name": "Scordia",
+  "permission_note": "研究実験での利用許可を取得済み",
+  "question_count": 30,
+  "questions": [
+    {
+      "number": 1,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The workshop is designed to help managers ______ conflict resolution skills.",
+      "choices": [
+        "developed",
+        "develops",
+        "developing",
+        "develop"
+      ],
+      "answer": 4,
+      "explanation": "正解 D help + O + 原形不定詞。help managers develop「マネージャーが〜を身につけるのを助ける」。 詳しい解説 help は「help + 目的語 + 原形不定詞（または to不定詞）」の語法を持ちます。本問では help managers develop「マネージャーが〜を身につけるのを助ける」という構造で、原形 develop が目的格補語として機能します。develops（三単現）は動詞が二重になるため不可、developed（過去形・過去分詞）は文脈に合わず、developing は help の後に分詞を置く用法がないため誤りです。help の後の to は省略されることが多く、TOEIC では原形が正解となるケースが大半です。 選択肢ごとの検討 ( A ) developed は過去形または過去分詞。動詞 is designed はすでにあり、ここに過去分詞を置くと文意が崩れます。 ( B ) develops は三人称単数現在形。help の後に続く目的格補語として三単現形は置けません。動詞の重複構造になり非文となります。 ( C ) developing は現在分詞。help は「help + O + to do / do」の語法をとり、現在分詞を目的格補語に取る形はありません。 ( D ) 正解。help + O + 原形不定詞の形で、「マネージャーがコンフリクト解決スキルを身につけるのを助ける」という意味が完成します。 覚え方のコツ help の後は「原形不定詞」または「to不定詞」のどちらも正解になり得ますが、TOEIC では原形（to なし）が頻出です。選択肢に原形と to不定詞の両方がある場合は原形を優先しましょう。 例文 The training program is designed to help staff members improve their presentation skills. その研修プログラムは、スタッフがプレゼンテーションスキルを向上させるのを支援するために設計されています。 Our mentorship initiative helps junior employees navigate workplace challenges more effectively. メンターシップ制度は若手社員が職場の課題をより効果的に乗り越える助けとなっています。 Regular feedback sessions help teams identify areas for improvement before issues escalate. 定期的なフィードバックセッションは、問題が深刻化する前にチームが改善点を把握するのに役立ちます。"
+    },
+    {
+      "number": 2,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The seminar will cover a variety of topics, ______ leadership, communication, and team building.",
+      "choices": [
+        "other than",
+        "as well",
+        "such as",
+        "rather than"
+      ],
+      "answer": 3,
+      "explanation": "正解 C such as ～「〜のような」。例を列挙する際に使う。as wellは「〜も」、rather thanは「〜よりもむしろ」。 詳しい解説 such as は「〜のような」という意味で具体例を列挙する際に用いる前置詞句です。後に名詞（句）を並べる形が基本で、本問では leadership, communication, and team building という名詞が続きます。as well は「〜も」という意味で文末に置くか、as well as で用います。rather than は「〜よりもむしろ」と対比を表し、other than は「〜以外の」という除外の意味になるため、いずれも例示には使えません。 選択肢ごとの検討 ( A ) other than は「〜以外の、〜を除いて」という除外を表します。例示の文脈とは意味が逆になってしまいます。 ( B ) as well は「〜も、さらに」の意味で文末修飾語として用います。名詞句の前に置いて例示する用法はありません。 ( C ) 正解。such as ～「〜のような」は例示の定番表現です。a variety of topics, such as A, B, and C の形で具体例を自然に提示できます。 ( D ) rather than は「〜よりもむしろ」という対比・選択を表します。例示ではなく二者択一の文脈で使う表現です。 覚え方のコツ 例示の表現として TOEIC で頻出なのは such as / including / for example / for instance の4つです。such as と including はどちらも後に名詞が来ますが、including は分詞として動詞から派生している点が異なります。 例文 The company offers various employee benefits, such as flexible working hours and remote work options. その会社は、フレックスタイムやリモートワークのオプションなど、様々な福利厚生を提供しています。 The conference will feature sessions on key business topics, such as digital transformation and sustainability. 会議では、デジタルトランスフォーメーションやサステナビリティなど、重要なビジネストピックのセッションが予定されています。 Candidates with international experience, such as overseas assignments or language certifications, are preferred. 海外赴任や語学資格など国際的な経験を持つ候補者が優遇されます。"
+    },
+    {
+      "number": 3,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The new software update will ______ improve system performance.",
+      "choices": [
+        "signify",
+        "significance",
+        "significantly",
+        "significant"
+      ],
+      "answer": 3,
+      "explanation": "正解 C significance（名詞）は名詞なので副詞位置には置けません。 詳しい解説 空欄は助動詞 will と動詞 improve の間に位置しており、動詞を修飾する役割を持ちます。この位置に入れる品詞は副詞です。significantly は形容詞 significant の副詞形で「大幅に、著しく」を意味し、improve という動詞を適切に修飾します。significance（名詞）は名詞なので副詞位置には置けません。significant（形容詞）も動詞修飾には使えません。signify は動詞であり、述語動詞 improve と重複します。 選択肢ごとの検討 ( A ) signify は動詞「意味する」。文には既に will improve という述語があり、動詞をさらに追加することはできません。 ( B ) significance は名詞「重要性」。will と improve という動詞の間に名詞を置くことはできません。 ( C ) 正解。significantly は副詞「大幅に」。will improve という動詞句を修飾し、「大幅に改善する」という意味になります。 ( D ) significant は形容詞「重要な」。形容詞は名詞を修飾するか補語になりますが、動詞 improve を修飾する副詞位置には置けません。 覚え方のコツ 語形問題では「空欄の位置」が最大のヒントです。助動詞と動詞の間 → 副詞、冠詞・所有格と名詞の間 → 形容詞、という定位置を意識してください。-ly で終わる語は副詞が多い点も覚えておきましょう。 例文 The new assembly line has significantly reduced production costs over the past quarter. 新しい組み立てラインにより、先四半期の製造コストが大幅に削減されました。 Customer satisfaction scores improved significantly after the company introduced its new service protocol. 新しいサービスプロトコル導入後、顧客満足度スコアが著しく向上しました。 The partnership has significantly expanded the firm's reach into Southeast Asian markets. そのパートナーシップにより、会社の東南アジア市場へのリーチが大幅に拡大しました。"
+    },
+    {
+      "number": 4,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "Employees who ______ to relocate will receive a generous relocation package.",
+      "choices": [
+        "to agree",
+        "agrees",
+        "agreeing",
+        "agree"
+      ],
+      "answer": 4,
+      "explanation": "正解 D 先行詞 Employees が複数形なので、who 節の動詞は複数に一致する現在形 agree。 詳しい解説 本問は主語と述語動詞の一致（主述一致）と動詞形式の問題です。who 以下は Employees を修飾する関係代名詞節で、先行詞は複数形の Employees です。したがって関係節内の動詞は複数一致で原形 agree になります。「移転に同意する社員」という条件を表す現在形で、未来の will receive とも自然に結びつきます。agrees は三単現なので不可、to agree は who 節の述語動詞にならず、agreeing は現在分詞で述語動詞にはなれません。 選択肢ごとの検討 ( A ) to agree は不定詞の形で、who 節の述語動詞になりません。who to agree to relocate は文として成り立ちません。 ( B ) agrees は三人称単数現在形。先行詞が複数形の Employees なので単数一致は誤りです。 ( C ) agreeing は現在分詞。関係節には述語動詞が必要であり、現在分詞単独では述語動詞として機能しません。 ( D ) 正解。先行詞 Employees が複数形なので、関係節の動詞は原形 agree（複数一致）が適切です。 覚え方のコツ 関係代名詞節の動詞の人称・数は、先行詞に一致させます。who / which / that のすぐ後の動詞に注目し、先行詞が単数か複数かを確認する習慣をつけましょう。 例文 Employees who complete the training course will receive a certificate of achievement. 研修コースを修了した従業員には修了証書が授与されます。 Staff members who submit their expense reports by the deadline will be reimbursed promptly. 締め切りまでに経費報告書を提出したスタッフには速やかに払い戻しが行われます。 Candidates who possess both technical and communication skills are highly sought after. 技術スキルとコミュニケーション能力の両方を持つ候補者は非常に重宝されます。"
+    },
+    {
+      "number": 5,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The factory will remain closed ______ further notice from the management.",
+      "choices": [
+        "until",
+        "while",
+        "during",
+        "since"
+      ],
+      "answer": 1,
+      "explanation": "正解 A until further notice「追って通知があるまで」。TOEIC頻出のビジネス表現。 詳しい解説 until further notice は「追って通知があるまで」という意味の TOEIC 頻出表現です。until は「〜するまでずっと（状態が続く）」という継続を表す接続詞・前置詞で、本問では名詞句 further notice を目的語に取っています。since は「〜以来」という起点を表し、while は「〜の間」という同時進行を、during も「〜の期間中」を表すため、どれも「追って通知があるまで閉鎖し続ける」という意味になりません。 選択肢ごとの検討 ( A ) 正解。until further notice「追って通知があるまで」はビジネス文書で頻出の熟語です。until + 名詞の形で「その時まで継続する」状態を表します。 ( B ) while は接続詞で、後に「主語 + 動詞」の節が続きます。名詞句 further notice の前には使えません。 ( C ) during も「〜の期間中」という意味で名詞を目的語に取りますが、「期間内」という概念であり、「その時点まで継続」という until の意味は持ちません。 ( D ) since は「〜以来」という起点を表します。「通知以来ずっと閉鎖」では文意が変わり、さらに further notice という未来の通知とも合いません。 覚え方のコツ until further notice / until further notice is given はアナウンス・通知文に頻出の定型句です。remain closed / remain suspended など「状態の継続」を表す動詞と一緒に使われるパターンを覚えておくと即答できます。 例文 The parking lot on the west side of the building will remain closed until further notice due to construction. 建設工事のため、建物西側の駐車場は追って通知があるまで閉鎖されます。 All outbound shipments have been suspended until further notice pending an internal review. 社内審査が完了するまで、すべての出荷は追って通知があるまで停止されています。 The company's hiring freeze will remain in effect until further notice from the executive team. 採用凍結は経営陣からの追って通知があるまで継続されます。"
+    },
+    {
+      "number": 6,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "______ the CEO nor the CFO was present at the emergency board meeting.",
+      "choices": [
+        "Both",
+        "Neither",
+        "Either",
+        "Not only"
+      ],
+      "answer": 2,
+      "explanation": "正解 B Neither A nor B「AもBも〜ない」。後にnorがあるのでNeitherが正解。 詳しい解説 Neither A nor B は「AもBも〜ない」という否定の相関接続詞です。本問の選択肢を見ると、空欄の後に nor があることが決め手になります。Both A and B（AとB両方）、Either A or B（AかBどちらか）、Not only A but also B（AだけでなくBも）はいずれも後に nor を伴いません。また、neither/either/none は後続動詞の数一致が問われますが、neither A nor B の場合、動詞は B（CFO）に一致し、was（単数）になっています。 選択肢ごとの検討 ( A ) Both は「both A and B」の形で用います。後に nor ではなく and が続く必要があります。また both は肯定の意味なので、was not present のような否定との組み合わせとも合いません。 ( B ) 正解。Neither A nor B「AもBも〜ない」。後の nor と呼応し、「CEOもCFOも出席していなかった」という意味を完成させます。 ( C ) Either は「either A or B」の形で用います。後に続くのは or であり nor ではありません。 ( D ) Not only は「not only A but also B」の形で用います。後に but also が続く構造であり、nor とは組み合わせません。 覚え方のコツ 相関接続詞は「セット」で覚えましょう。both … and / either … or / neither … nor / not only … but also の4パターンはPart5の頻出事項です。選択肢を見たら後続の接続詞（and/or/nor/but）を先に確認すると素早く正解できます。 例文 Neither the budget proposal nor the timeline has been approved by the board yet. 予算案もタイムラインも、まだ取締役会に承認されていません。 Either the operations manager or the department heads are responsible for the scheduling. オペレーションマネージャーか各部門長がスケジュール管理の責任を負います。 Both the product design and the manufacturing process were overhauled to meet new safety standards. 新しい安全基準を満たすため、製品設計と製造工程の両方が見直されました。"
+    },
+    {
+      "number": 7,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The manager commended the team for ______ exceptional work on the project.",
+      "choices": [
+        "their",
+        "them",
+        "they",
+        "theirs"
+      ],
+      "answer": 1,
+      "explanation": "正解 A 名詞workを修飾するのは所有格their。for their exceptional work「彼らの卓越した仕事に対して」。 詳しい解説 前置詞 for の後に名詞句 exceptional work が続いており、空欄はその名詞句を修飾する語が入ります。名詞を前から修飾できるのは形容詞または所有格代名詞です。exceptional はすでに形容詞として使われているため、残るは所有格 their です。their exceptional work で「彼らの卓越した仕事」という名詞句が完成します。主格 they や目的格 them は名詞を直接修飾できません。theirs は独立所有格（名詞の代わりに使う形）なので、直後に名詞は置けません。 選択肢ごとの検討 ( A ) 正解。their は所有格代名詞。their exceptional work で「チームの卓越した仕事」という名詞句を作り、前置詞 for の目的語になります。 ( B ) them は目的格代名詞。前置詞の目的語になりますが、直後の名詞 work を修飾する機能は持ちません。 ( C ) they は主格代名詞。主語位置に使う形であり、名詞 work を修飾する所有格としては使えません。 ( D ) theirs は独立所有格（例: This is theirs.「これは彼らのものです」）。後に名詞を続けることはできません。 覚え方のコツ 代名詞の格は「位置で決まる」と覚えましょう。名詞の直前 → 所有格（my/your/his/her/our/their）、動詞・前置詞の直後 → 目的格（me/you/him/her/us/them）。空欄の直後に名詞があれば所有格が第一候補です。 例文 The director praised the development team for their innovative approach to solving the software issue. ディレクターは、ソフトウェアの問題解決における開発チームの革新的なアプローチを称賛しました。 Clients often commend our customer service representatives for their patience and professionalism. 顧客は、忍耐力とプロ意識についてカスタマーサービス担当者を称賛することが多いです。 The engineering department was recognized for its contribution to reducing production waste by 30%. エンジニアリング部門は、生産廃棄物を30%削減した貢献を評価されました。"
+    },
+    {
+      "number": 8,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The executive board is expected to ______ a decision regarding the acquisition by the end of the month.",
+      "choices": [
+        "do",
+        "make",
+        "run",
+        "hold"
+      ],
+      "answer": 2,
+      "explanation": "正解 B make a decision「決定する」は TOEIC 頻出のコロケーション。decision と結びつく動詞は make。 詳しい解説 make a decision は「決定を下す」という TOEIC 超頻出コロケーションです。decision と自然に結びつく動詞は make です。do a decision・run a decision・hold a decision はいずれも一般的な英語表現ではありません。コロケーション問題では「どの動詞がその名詞と自然に結びつくか」を問われるため、make / take / have / do の区別を覚えることが重要です。 選択肢ごとの検討 ( A ) do は「行動・作業」を表す動詞で、do homework / do a favor などと使います。decision とはコロケーションを形成しません。 ( B ) 正解。make a decision「決定する」は最も標準的で広く使われるコロケーションです。 ( C ) run は「運営する・走らせる」の意味で、run a decision という表現はありません。 ( D ) hold は hold a meeting / hold a party などと使います。hold a decision という表現は自然な英語ではありません。 覚え方のコツ make / take / have / do のコロケーションは TOEIC Part 5・6 の定番です。make: a decision / a plan / a profit / progress / an effort。take: action / notes / a break / a risk。これらを対比して覚えましょう。 例文 The board of directors will make a final decision on the merger by the end of this fiscal quarter. 取締役会は今会計四半期末までに合併について最終決定を下します。 The committee was asked to make a recommendation before the project officially begins. 委員会は、プロジェクトが正式に開始される前に提言を行うよう求められました。 It is important to make a thorough assessment before making any investment decisions. 投資判断を行う前に、十分な評価を実施することが重要です。"
+    },
+    {
+      "number": 9,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The project is expected to be completed ______ budget, saving the company approximately $200,000.",
+      "choices": [
+        "above",
+        "over",
+        "under",
+        "beside"
+      ],
+      "answer": 3,
+      "explanation": "正解 C under budget「予算内で」。savingとあるので予算を下回っている。under budgetはビジネス頻出表現。 詳しい解説 under budget は「予算を下回って、予算内で」という意味の慣用句です。本問では「節約」を意味する saving があるため、予算を下回ったという解釈が正確です。over budget は「予算超過」、above budget も同義で予算を超えた状態を意味します。beside は「〜のそばに」という位置の前置詞で、beside budget では予算との関係を表せません。over / under は基準線に対する「超過・以内」を表し、budget と組んで予算超過・予算内を示します。 選択肢ごとの検討 ( A ) above budget も「予算を上回って」という意味。saving the company とは逆の意味になります。 ( B ) over budget は「予算超過」。節約（saving）と矛盾するため不正解です。 ( C ) 正解。under budget「予算内で（予算を下回って）」。saving the company approximately $200,000 という文脈と整合します。 ( D ) beside は「〜のそばに」という位置を表す前置詞。beside budget では予算を下回る意味になりません。 覚え方のコツ budget に関する前置詞表現を整理しましょう。under budget（予算内）/ over budget（予算超過）/ on budget（予算通り）/ within budget（予算の範囲内）。Part5 で「予算」が出たらこれらの対比を即座に思い出せるようにしましょう。 例文 Thanks to careful cost management, the renovation was completed under budget and ahead of schedule. 費用の慎重な管理のおかげで、改修工事は予算内で、かつ予定より早く完了しました。 The project team delivered the product under budget without compromising on quality. プロジェクトチームは品質を損なうことなく、予算内で製品を納品しました。 Coming in under budget allowed the department to allocate the remaining funds to staff training. 予算を下回ったことで、部門は残りの資金をスタッフ研修に充てることができました。"
+    },
+    {
+      "number": 10,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The marketing strategy was ______ revised after the focus group provided negative feedback.",
+      "choices": [
+        "thoroughly",
+        "thoroughness",
+        "thoroughfare",
+        "thorough"
+      ],
+      "answer": 1,
+      "explanation": "正解 A 過去分詞revisedを修飾するのは副詞thoroughly「徹底的に」。 詳しい解説 空欄は「was + ______ + 過去分詞 revised」の間にあります。この位置では過去分詞 revised を修飾する副詞が入ります。thoroughly は「徹底的に」という意味の副詞で、was thoroughly revised「徹底的に改訂された」と自然に結びつきます。thorough は形容詞で名詞を修飾します。thoroughness は名詞、thoroughfare は「大通り」という全く別の意味の名詞であり、いずれも副詞位置には置けません。 選択肢ごとの検討 ( A ) 正解。thoroughly は副詞「徹底的に」。was thoroughly revised で「徹底的に改訂された」という意味になります。 ( B ) thoroughness は名詞「徹底性」。副詞の位置に名詞を置くことはできません。 ( C ) thoroughfare は名詞「大通り、主要道路」。thorough と字面が似ていますが意味が全く異なるため、この文脈には一切合いません。 ( D ) thorough は形容詞「徹底的な」。名詞を修飾するか補語になる品詞であり、過去分詞 revised を修飾する副詞位置には置けません。 覚え方のコツ be 動詞 + 副詞 + 過去分詞（受動態）のパターンはTOEICでよく出ます。例: was thoroughly revised / was significantly improved / was carefully reviewed。受動態の強調では副詞が「was」と過去分詞の間か、過去分詞の後ろに置かれます。 例文 The employee handbook was thoroughly updated to reflect the company's new code of conduct. 就業規則ハンドブックは、会社の新しい行動規範を反映するために徹底的に更新されました。 All submitted proposals were carefully reviewed by the selection committee before a winner was chosen. 選考委員会は受賞者を決定する前に、提出されたすべての提案を慎重に審査しました。 The financial statements were thoroughly audited before being presented to the shareholders. 株主への報告前に、財務諸表は徹底的に監査されました。"
+    },
+    {
+      "number": 11,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The financial advisor recommended ______ the investment portfolio to reduce risk.",
+      "choices": [
+        "diversification",
+        "diversify",
+        "diversified",
+        "diversifying"
+      ],
+      "answer": 4,
+      "explanation": "正解 D recommend + -ing形（動名詞）。「リスク軽減のためにポートフォリオを多様化することを推奨した。」 詳しい解説 recommend は「動名詞（-ing 形）を目的語に取る」動詞の典型例です。recommend -ing「〜することを勧める」という語法で、to不定詞は取りません。diversifying（動名詞）が正解です。diversify は原形、diversified は過去形・過去分詞で、どちらも recommend の直後には置けません。diversification は名詞で、直後の the investment portfolio を目的語に取れないため誤りです。同じ語法を持つ動詞として suggest / enjoy / consider / avoid / finish なども覚えておきましょう。 選択肢ごとの検討 ( A ) diversification は名詞「多様化」。recommend の目的語に名詞を置くことは可能ですが、recommended diversification では「多様化を推奨した（行為そのものを）」となり、後続の to reduce risk との接続が不自然になります。 ( B ) diversify は動詞の原形。recommend の後に原形（to なし）を置く語法はありません。recommend + 原形という構造は誤文です。 ( C ) diversified は過去形または過去分詞。ここでは動詞の目的語として機能させる必要があるため、過去形・過去分詞は不適です。 ( D ) 正解。diversifying は動名詞。recommended diversifying「多様化することを推奨した」という正しい語法です。 覚え方のコツ 動名詞を目的語に取る動詞（avoid / enjoy / consider / recommend / suggest / finish / mind / practice）は「避け楽しむ動詞群」としてまとめて暗記しましょう。to不定詞を取る動詞（want / hope / plan / decide / agree）と区別することが Part5 の鉄則です。 例文 The consultant recommended revising the pricing strategy to remain competitive in the market. コンサルタントは、市場での競争力を維持するために価格戦略を見直すことを勧めました。 The HR department suggested implementing a new employee wellness program to reduce burnout. HR部門は、燃え尽き症候群を軽減するために新しい従業員ウェルネスプログラムを導入することを提案しました。 Management considered outsourcing certain tasks to cut operational costs by the end of the year. 経営陣は、年末までに運営コストを削減するために一部業務のアウトソースを検討しました。"
+    },
+    {
+      "number": 12,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "Residents are advised to keep windows closed ______ the renovation work is completed.",
+      "choices": [
+        "until",
+        "since",
+        "while",
+        "after"
+      ],
+      "answer": 1,
+      "explanation": "正解 A 「改修工事が完了するまで」窓を閉めておくよう助言されている。until「〜するまで」が文脈に合う。 詳しい解説 keep windows closed ______ the renovation work is completed という構造で、「改修工事が完了するまで（継続的に）窓を閉めておくよう」という文意です。until は「〜するまでの間ずっと」という継続性を表し、本問のような「ある条件が満たされるまで状態を維持する」ケースに最適です。while は「〜している間」という同時進行を示します。since は起点（〜以来）、after は「〜の後」という時系列を示すため、どちらも「完了するまで」という未達状態を表す文意には合いません。 選択肢ごとの検討 ( A ) 正解。until「〜するまで（の間）」。改修工事が完了する時点まで継続的に窓を閉めておく、という文意に合致します。 ( B ) since は「〜以来（起点）」を表します。since the renovation work is completed では「完了して以来」という意味になり、窓を閉め続ける理由として逆になってしまいます。 ( C ) while は「〜の間（同時進行）」を表します。while the renovation work is completed は「工事が完了している間」という意味になり、窓を閉める合理的な理由が失われます。 ( D ) after は「〜の後」。after the renovation work is completed では「完了した後に窓を閉めて」となり文意が逆転します。 覚え方のコツ until と while は混同しやすいペアです。until は「その時点まで同じ状態が続く」、while は「その時間中、並行して何かが起きている」というイメージで使い分けましょう。「〜が終わるまで」なら until、「〜している間ずっと」なら while です。 例文 Please keep the file in draft status until the legal team has completed its review. 法務チームがレビューを完了するまで、ファイルを下書き状態のままにしておいてください。 Visitors are asked to remain in the reception area until a staff member comes to escort them. 来訪者は、スタッフが案内に来るまで受付エリアで待つようお願いします。 The new cafeteria will remain closed until all safety inspections have been successfully completed. すべての安全検査が無事に完了するまで、新しいカフェテリアは閉鎖されます。"
+    },
+    {
+      "number": 13,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The updated security system provides ______ protection against cyber threats.",
+      "choices": [
+        "comprehensively",
+        "comprehend",
+        "comprehension",
+        "comprehensive"
+      ],
+      "answer": 4,
+      "explanation": "正解 D 空欄は動詞 provides と名詞 protection の間にあり、名詞を修飾する形容詞が入ります。 詳しい解説 空欄は動詞 provides と名詞 protection の間にあり、名詞を修飾する形容詞が入ります。comprehensive は「包括的な、網羅的な」という意味の形容詞で、comprehensive protection against cyber threats「サイバー脅威に対する包括的な防御」という意味になります。comprehend は動詞（理解する）、comprehensively は副詞（包括的に）、comprehension は名詞（理解）であり、名詞 protection を前から修飾できません。 選択肢ごとの検討 ( A ) comprehensively は副詞「包括的に」。名詞 protection を修飾する形容詞位置には置けません。 ( B ) comprehend は動詞「理解する」。provides の直後に動詞を重ねることはできません。 ( C ) comprehension は名詞「理解（力）」。comprehension protection のように名詞が連続する形は不自然です。 ( D ) 正解。comprehensive は形容詞「包括的な」。provides comprehensive protection で「包括的な防御を提供する」という意味になります。 覚え方のコツ 語形問題を解く最速手順は「空欄の前後を確認する」こと。冠詞（a/an/the）や所有格の後に空欄 + 名詞 → 形容詞、動詞の直後・文末 → 副詞または名詞。この2パターンだけで多くの問題が解けます。 例文 The cybersecurity team implemented a comprehensive solution to protect sensitive customer data. サイバーセキュリティチームは、顧客の機密データを保護するための包括的なソリューションを導入しました。 The government announced a comprehensive plan to modernize the country's transportation infrastructure. 政府は、国の交通インフラを近代化するための包括的な計画を発表しました。 The company conducted a comprehensive review of its supply chain to identify potential risks. 会社は潜在的なリスクを特定するため、サプライチェーンの包括的な見直しを実施しました。"
+    },
+    {
+      "number": 14,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The project timeline was adjusted ______ to accommodate the client's request for additional features.",
+      "choices": [
+        "accordance",
+        "accordingly",
+        "according",
+        "accord"
+      ],
+      "answer": 2,
+      "explanation": "正解 B 動詞was adjustedを修飾するのは副詞accordingly「それに応じて」。 詳しい解説 空欄は動詞 was adjusted の直後にあり、動詞を修飾する副詞が入ります。accordingly は「それに応じて、相応に」という意味の副詞で、was adjusted accordingly「それに応じて調整された」という表現を完成させます。accord は名詞または動詞（一致する）、according は前置詞的に用いる場合は according to という形を取り、単独では副詞として機能しません。accordance は名詞（in accordance with「〜に従って」の形で使う）です。 選択肢ごとの検討 ( A ) accordance は名詞。in accordance with ～「〜に従って」というイディオムの一部であり、単独で副詞位置に置くことはできません。 ( B ) 正解。accordingly は副詞「それに応じて」。was adjusted accordingly で「それに応じて調整された」という適切な意味を作ります。 ( C ) according は単独では副詞になりません。前置詞句として用いる場合は according to ～「〜に従って」の形が必要です。 ( D ) accord は名詞「一致、協定」または動詞「一致する」。副詞として機能しないため、動詞 was adjusted の後に置くことはできません。 覚え方のコツ accordingly / consequently / therefore / thus は「結果・結論」を表す接続副詞です。前の内容を受けて「その結果として〜した」という流れを示します。Part 5・6 では文脈から「〜に応じた結果」という意味が必要なときに accordingly が問われます。 例文 The delivery schedule was updated, and the warehouse team adjusted their workload accordingly. 配送スケジュールが更新され、倉庫チームはそれに応じて業務量を調整しました。 Market conditions have changed significantly, and pricing strategies must be revised accordingly. 市場状況が大きく変化しており、価格戦略はそれに応じて見直す必要があります。 Once the new regulations come into effect, all operational procedures will be modified accordingly. 新しい規制が施行されると、すべての業務手順がそれに応じて変更されます。"
+    },
+    {
+      "number": 15,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The organization works to ______ awareness of environmental issues in the local community.",
+      "choices": [
+        "rise",
+        "arise",
+        "arouse",
+        "raise"
+      ],
+      "answer": 4,
+      "explanation": "正解 D raise awareness「意識を高める」。raiseは他動詞で目的語awarenessを取る。riseは自動詞。 詳しい解説 raise awareness は「意識を高める」という意味の TOEIC 頻出コロケーションです。raise は他動詞で目的語 awareness を取ります。rise は自動詞（主語が自然に上がる）で目的語を取れません。arise は「問題や機会が生じる」という意味の自動詞です。arouse は「感情・興味を呼び起こす」という意味で arouse interest などとは使いますが、arouse awareness という表現は一般的ではありません。他動詞か自動詞かの区別が本問の核心です。 選択肢ごとの検討 ( A ) rise は自動詞「（価格・数値などが自然に）上がる」。目的語 awareness を取れないため不可です。 ( B ) arise は自動詞「（問題・機会などが）生じる、起こる」。目的語 awareness を取れません。 ( C ) arouse は他動詞「〜を呼び起こす」。arouse suspicion（疑念を引き起こす）などと使いますが、arouse awareness は標準的な表現ではなく、TOEIC では raise が正解です。 ( D ) 正解。raise は他動詞「〜を上げる、〜を高める」。raise awareness「意識を高める」は TOEIC 頻出コロケーションです。 覚え方のコツ raise / rise / arise の区別は TOEIC の定番問題です。raise（他動詞・目的語あり）、rise（自動詞・自然変化）、arise（自動詞・問題・機会が生じる）とセットで覚えましょう。raise awareness / raise funds / raise concerns はビジネス文書に頻出の表現です。 例文 The nonprofit organization launched a campaign to raise awareness about sustainable energy use. その非営利団体は、持続可能なエネルギー利用について意識を高めるキャンペーンを開始しました。 The company hosted a charity event to raise funds for local educational programs. 同社は地域の教育プログラムへの資金調達のためにチャリティイベントを開催しました。 Management raised concerns about the potential impact of the new regulation on quarterly earnings. 経営陣は、新規制が四半期収益に与える潜在的な影響について懸念を表明しました。"
+    },
+    {
+      "number": 16,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The company ______ its prices in response to rising production costs.",
+      "choices": [
+        "raised",
+        "raise",
+        "rose",
+        "risen"
+      ],
+      "answer": 1,
+      "explanation": "正解 A rose は自動詞 rise の過去形「（価格が自然に）上がった」。目的語を取れないため、its prices という目的語がある本文には使えません。 詳しい解説 主語は The company（三人称単数）、目的語は its prices という名詞句があります。目的語が存在するため他動詞の raise（上げる）が必要です。in response to rising production costs という過去の出来事を受けた文脈なので、過去形 raised が正解です。rose は raise の過去形ではなく、自動詞 rise の過去形です。risen は rise の過去分詞であり、他動詞の用法はありません。raise の活用は raise – raised – raised と規則変化することも確認しましょう。 選択肢ごとの検討 ( A ) 正解。raised は他動詞 raise の過去形「〜を引き上げた」。目的語 its prices を取り、過去の出来事として適切な形です。 ( B ) raise は原形。文の述語動詞には時制が必要であり、過去の文脈（in response to rising costs）に原形は合いません。 ( C ) rose は自動詞 rise の過去形「（価格が自然に）上がった」。目的語を取れないため、its prices という目的語がある本文には使えません。 ( D ) risen は自動詞 rise の過去分詞。目的語 its prices を取る他動詞として使えません。また単独で述語動詞にもなれません（has risen が必要）。 覚え方のコツ raise と rise の混同はTOEICの定番ミスです。raise（他動詞）: raised – raised / rise（自動詞）: rose – risen。「目的語があれば raise、目的語がなければ rise」と覚えると迷いません。 例文 The logistics firm raised its shipping rates by ten percent to offset fuel surcharges. 物流会社は、燃料割増料金を相殺するために配送料金を10%引き上げました。 Several airlines raised ticket prices ahead of the holiday travel season. いくつかの航空会社が、ホリデーシーズンの旅行需要を前に航空券価格を引き上げました。 The board voted to raise the minimum salary for all full-time employees starting in April. 取締役会は4月から全正社員の最低賃金を引き上げることを可決しました。"
+    },
+    {
+      "number": 17,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The company's annual revenue has ______ the $10 million mark for the first time.",
+      "choices": [
+        "surprised",
+        "supplied",
+        "surpassed",
+        "supposed"
+      ],
+      "answer": 3,
+      "explanation": "正解 C surpass「〜を超える」。has surpassed「〜を超えた」。surprisedは「驚かされた」、suppliedは「供給した」。 詳しい解説 surpass は「〜を超える、上回る」という意味の他動詞で、has surpassed the $10 million mark「1000万ドルの大台を超えた」という現在完了形で使われています。surprised は「驚かせる」、supplied は「供給する」、supposed は「〜するはずである（be supposed to の形で使う）」という意味であり、いずれも「数値・目標・記録を超える」という文意には合いません。語形が似た単語を並べた confusing ワード問題です。 選択肢ごとの検討 ( A ) surprised は「〜を驚かせた」。目的語に人・物を取りますが、「記録・目標を超える」という意味はありません。字形が surpass に似ており要注意です。 ( B ) supplied は「〜を供給した」。文脈上「供給」は全く意味が合いません。 ( C ) 正解。surpassed は他動詞 surpass の過去分詞（現在完了形で使用）。「〜を超えた」という意味で the $10 million mark を目的語に取ります。 ( D ) supposed は「be supposed to + 原形」の形で「〜するはずだ」を表しますが、has supposed という現在完了形は一般的な用法ではなく、目的語 the $10 million mark も取れません。 覚え方のコツ surpass / exceed / top は「〜を超える」という意味の動詞として TOEIC に頻出です。surpass / exceed は直接目的語を取る他動詞です。数値・目標・期待を「上回った」という文脈が出たら、この3語を真っ先に候補にしましょう。 例文 The startup's monthly active users have surpassed one million for the first time since its launch. そのスタートアップのアクティブユーザー数は、ローンチ以来初めて100万人を超えました。 This year's export volume exceeded last year's record, driven by strong demand in Asian markets. アジア市場の旺盛な需要に後押しされ、今年の輸出量は昨年の記録を超えました。 Revenue from online sales surpassed that from physical stores for the first time in company history. オンライン販売の収益が、会社の歴史上初めて店舗販売の収益を上回りました。"
+    },
+    {
+      "number": 18,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The job opening requires candidates to have ______ communication skills in both English and Japanese.",
+      "choices": [
+        "proficiency",
+        "proficiencies",
+        "proficient",
+        "proficiently"
+      ],
+      "answer": 3,
+      "explanation": "正解 C 空欄は動詞 have と名詞 communication skills の間にあります。 詳しい解説 空欄は動詞 have と名詞 communication skills の間にあります。名詞を前から修飾するのは形容詞です。proficient は「堪能な、熟達した」という意味の形容詞で、proficient communication skills「堪能なコミュニケーションスキルを持つ」という意味になります。proficiency は名詞（堪能さ）、proficiently は副詞（堪能に）、proficiencies は名詞の複数形であり、いずれも名詞 communication skills を直接修飾する形容詞としては機能しません。 選択肢ごとの検討 ( A ) proficiency は名詞「堪能さ、熟達」。名詞が連続する場合は修飾関係が曖昧になり、TOEIC では形容詞が期待されます。 ( B ) proficiencies は名詞「堪能さ（複数）」。名詞+名詞の連続は複合名詞になりますが、proficiencies communication skills という連結は自然ではありません。 ( C ) 正解。proficient は形容詞「堪能な」。proficient communication skills で「堪能なコミュニケーションスキル」という自然な修飾関係になります。 ( D ) proficiently は副詞「堪能に」。名詞 communication skills を修飾する形容詞位置に副詞は置けません。 覚え方のコツ 形容詞と副詞の混同は TOEIC 語形問題の最頻出ミスです。空欄の直後が名詞なら形容詞、直後が動詞・形容詞なら副詞と即判断できるよう訓練しましょう。proficient in ～（〜が堪能な）という熟語もあわせて覚えておくと語彙問題にも対応できます。 例文 Applicants are required to be proficient in at least two programming languages. 応募者は少なくとも2つのプログラミング言語に堪能であることが求められます。 The position demands proficient knowledge of financial regulations and compliance standards. その職務は、金融規制とコンプライアンス基準についての堪能な知識を要求します。 A proficient command of business English is considered an asset for candidates applying to global firms. ビジネス英語への堪能な能力は、グローバル企業に応募する候補者にとって強みと見なされます。"
+    },
+    {
+      "number": 19,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The company has taken measures to ______ that all employees are treated fairly.",
+      "choices": [
+        "assure",
+        "insure",
+        "ensure",
+        "endure"
+      ],
+      "answer": 3,
+      "explanation": "正解 C ensure that ～「〜を確実にする」。insureは「保険をかける」、assureは人を目的語に取る、endureは「耐える」。 詳しい解説 ensure that ～ は「〜を確実にする」という意味の他動詞構文で、後に that 節を取ります。本問では ensure that all employees are treated fairly「すべての従業員が公平に扱われることを確実にする」という意味が完成します。insure は「保険をかける」が本来の意味で、ensure と混同されやすいですが別語です。assure は「人に〜を保証する（assure + 人 + that）」という語法をとり、直後に that 節のみを続けることが難しいです。endure は「耐える」という意味で文意が全く異なります。 選択肢ごとの検討 ( A ) assure は「assure + 人 + that ～」という語法で、「人に〜を保証する」という意味です。直接 that 節だけを取る場合は ensure / make sure が適切です。 ( B ) insure は「保険をかける、補償する」が主な意味。近年は ensure と同義で使われる場合もありますが、TOEIC では ensure が正解とされます。 ( C ) 正解。ensure that ～「〜を確実にする」。会社が全従業員を公平に扱うための措置を取った、という文意に合致します。 ( D ) endure は「耐える、持続する」という意味の自動詞・他動詞。that 節を目的語に取る用法はなく、文意にも合いません。 覚え方のコツ ensure / insure / assure の3語は TOEIC の超頻出混同ワードです。ensure（〜を確実にする）/ assure + 人（人に保証する）/ insure（保険をかける）の区別を確認してください。ensure that / make sure that のどちらも「確実に〜する」という意味で使えます。 例文 The quality control team works to ensure that every product meets international safety standards. 品質管理チームは、すべての製品が国際安全基準を満たすことを確実にするために取り組んでいます。 The new HR policy was designed to ensure that recruitment processes are transparent and fair. 新しいHR方針は、採用プロセスが透明で公正であることを確実にするために設計されました。 Please ensure that all data is backed up before performing any software updates. ソフトウェアのアップデートを実行する前に、必ずすべてのデータをバックアップしてください。"
+    },
+    {
+      "number": 20,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The new regulation, ______ takes effect next month, will impact all financial institutions.",
+      "choices": [
+        "who",
+        "which",
+        "what",
+        "that"
+      ],
+      "answer": 2,
+      "explanation": "正解 B コンマ + whichの非制限用法。コンマ付きの関係代名詞節ではthatは使えない。 詳しい解説 空欄の前にコンマ（,）があり、The new regulation, ______ takes effect next month という構造です。コンマを伴う関係代名詞節は「非制限用法（継続用法）」と呼ばれ、先行詞に補足説明を加える役割を持ちます。この非制限用法では that は使えず、which が必要です。what は先行詞を含む関係代名詞であり、コンマ後の節の先行詞が The new regulation という名詞で既に存在するため使えません。who は人を先行詞とするため、物を指す regulation には使えません。 選択肢ごとの検討 ( A ) who は人を先行詞とする関係代名詞。先行詞の regulation は物（制度）なので who は不適切です。 ( B ) 正解。which は非制限用法の関係代名詞で、コンマ後に置いて先行詞 The new regulation に補足情報を加えます。 ( C ) what は「〜すること／もの」を意味する関係代名詞で、先行詞を含みます。先行詞が文中に存在する場合は what は使えません。 ( D ) that は制限用法（コンマなし）の関係代名詞。コンマの後では使えません。コンマ付きの非制限用法には which を使うのが英文法のルールです。 覚え方のコツ 「コンマ + which」は非制限用法の目印です。TOEIC Part 5 でコンマの後に関係代名詞の選択肢が来たら、that は即座に除外してください。また non-restrictive 節は先行詞の「補足説明」をするので、文中から削除しても主文の意味が成り立つ点も確認しておきましょう。 例文 The new software platform, which was developed internally, has dramatically improved data processing speed. 社内開発された新しいソフトウェアプラットフォームは、データ処理速度を大幅に向上させました。 The board approved the merger agreement, which will take effect after regulatory approval is obtained. 取締役会は合併契約を承認しました。同契約は規制当局の承認取得後に発効します。 The customer satisfaction survey, which is conducted quarterly, provides valuable insights into service quality. 四半期ごとに実施される顧客満足度調査は、サービス品質に関する有益な情報を提供します。"
+    },
+    {
+      "number": 21,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The charity event raised ______ more money than organizers had expected.",
+      "choices": [
+        "far",
+        "very",
+        "too",
+        "most"
+      ],
+      "answer": 1,
+      "explanation": "正解 A 比較級moreを強調するのはfar。far more ～ than「〜よりはるかに多くの」。veryは比較級を修飾しない。 詳しい解説 空欄は比較級 more money の前に置かれており、比較級を強調する副詞が必要です。far は比較級を強調する副詞として「はるかに、ずっと」という意味を加えます（far more ～ than「〜よりはるかに多くの」）。very は原級（very good）を強調するものであり、比較級の前には使えません（× very more）。too は「〜すぎる」という超過を表し比較級強調とは異なります。most は最上級を作る副詞であり比較級には使えません。 選択肢ごとの検討 ( A ) 正解。far は比較級強調の副詞「はるかに」。far more money than「〜よりはるかに多くのお金」という意味で、期待を大きく上回ったことを表します。 ( B ) very は原級形容詞・副詞を強調します（例: very good）。比較級（more / better / larger など）の前には使えません。 ( C ) too は「〜すぎる」という否定的なニュアンスを持ちます。too much money とは言いますが、too more という形は存在しません。 ( D ) most は最上級を作る副詞または形容詞（the most expensive など）。比較級 more の前に最上級の most を置くことはできません。 覚え方のコツ 比較級を強調する副詞は far / much / even / still / a lot / by far の6語を覚えましょう。「はるかに〜」という意味を強調したいとき、very は使えないことが TOEIC 頻出の知識です。 例文 The fundraising campaign generated far more donations than the organizing committee had anticipated. 募金キャンペーンは、実行委員会が予想していたよりもはるかに多くの寄付を集めました。 The new branch office attracted much more foot traffic than the company had projected in its initial forecast. 新しい支店は、会社が当初の予測で試算していたよりもはるかに多くの来客を集めました。 Employee engagement scores were even higher than last year's results, reflecting the success of the new initiatives. 従業員エンゲージメントスコアは昨年の結果よりもさらに高く、新しい取り組みの成功を反映していました。"
+    },
+    {
+      "number": 22,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "All invoices should be sent to the accounting department no later ______ Friday.",
+      "choices": [
+        "than",
+        "as",
+        "that",
+        "then"
+      ],
+      "answer": 1,
+      "explanation": "正解 A no later than ～「〜までに」。laterの比較級にはthanが続く。TOEIC頻出表現。 詳しい解説 no later than ～ は「〜までに（遅くとも）」という TOEIC 頻出イディオムです。later は later than という比較表現の一部として機能しており、その比較対象を示す than が空欄に入ります。as は later as という形になりませんし、then は副詞で前置詞として使えません。that も前置詞ではありません。no later than Friday「遅くとも金曜日までに」という表現はビジネス文書で非常によく使われます。 選択肢ごとの検討 ( A ) 正解。than は比較表現の基本形。no later than は「遅くとも〜までに」という締め切りを表す慣用表現で、TOEIC に頻出です。 ( B ) as は比較表現 as ～ as や as well as などで使いますが、no later as という形は存在しません。 ( C ) that は接続詞または代名詞。前置詞として使えないため、no later that Friday という形は誤文です。 ( D ) then は「その時、それから」という副詞。前置詞として Friday の前に置く用法はありません。 覚え方のコツ 締め切りを表す表現として no later than / by / before / until の違いを整理しましょう。no later than と by は「その時刻・日付まで（その時点で完了）」、before は「その前に」、until は「その時まで状態が続く」という違いがあります。TOEIC でよく出る締め切り表現のセットです。 例文 All reimbursement requests must be submitted no later than the last business day of each month. 経費精算の申請は各月の最終営業日までに提出しなければなりません。 The vendor is expected to deliver the equipment no later than 9:00 a.m. on the day of installation. 業者は設置当日の午前9時までに機器を納品することが求められています。 Please confirm your attendance no later than three business days before the scheduled meeting. 会議の3営業日前までに出席を確認してください。"
+    },
+    {
+      "number": 23,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The IT department ______ the security breach within minutes of its detection.",
+      "choices": [
+        "was address",
+        "addressed",
+        "addressing",
+        "has addressing"
+      ],
+      "answer": 2,
+      "explanation": "正解 B 文の述語動詞として過去形addressed「対処した」が正解。 詳しい解説 文の主語は The IT department（三人称単数）で、述語動詞が空欄です。選択肢を見ると addressed（過去形）が最も自然な述語動詞の形です。within minutes of its detection「検知から数分以内に」という副詞句が過去の1時点の行動を示しており、単純過去形 addressed が適切です。addressing は現在分詞のみなので述語動詞にはなれません。has addressing は文法的に誤った形（助動詞 has の後は過去分詞が必要）、was address も誤った受動態の形です。 選択肢ごとの検討 ( A ) was address は受動態の誤った形。受動態は was + 過去分詞（was addressed）であり、was address という形は文法的に誤りです。 ( B ) 正解。addressed は過去形。「ITチームは検知から数分以内にセキュリティ侵害に対処した」という完結した過去の行動を表します。 ( C ) addressing は現在分詞または動名詞。述語動詞には be 動詞などの助動詞が必要であり、単独では述語になれません。 ( D ) has addressing は文法的な誤り。現在完了は has + 過去分詞（addressed）の形が正しく、has addressing という形は存在しません。 覚え方のコツ 選択肢の中に「明らかな誤り形」が含まれている問題では、文法的に成立する形（述語動詞になれる形）を絞り込む消去法が有効です。has + 過去分詞 / was + 過去分詞というパターンを確認し、形が崩れていないかを先にチェックしましょう。 例文 The network administrator addressed the connectivity issue before it disrupted the afternoon conference call. ネットワーク管理者は、午後の電話会議が妨げられる前に接続の問題に対処しました。 The customer service team promptly addressed all complaints received during the product launch week. カスタマーサービスチームは製品発売週中に寄せられたすべての苦情に迅速に対応しました。 Management addressed employee concerns about the new remote work policy during the town hall meeting. 経営陣はタウンホールミーティングで、新しいリモートワーク方針に対する従業員の懸念に応えました。"
+    },
+    {
+      "number": 24,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "______ the heavy rain, the outdoor event was postponed until next week.",
+      "choices": [
+        "Despite",
+        "Because",
+        "Although",
+        "Due to"
+      ],
+      "answer": 4,
+      "explanation": "正解 D 後に名詞句the heavy rainが続くので前置詞句Due toが適切。Becauseの後は節、Althoughは「〜にもかかわらず」で意味が合わない。 詳しい解説 空欄の直後には the heavy rain という名詞句があります。名詞句を目的語に取れるのは前置詞（句）であり、接続詞は後に節（主語+動詞）が続きます。Due to は「〜のせいで、〜が原因で」という意味の前置詞句で、名詞句 the heavy rain を目的語に取ります。Because は接続詞なので後に節が必要（× Because the heavy rain）。Although は「〜にもかかわらず」という逆接で意味が合いません。Despite は「〜にもかかわらず」という前置詞ですが、「雨にもかかわらず延期」では意味が逆になります。 選択肢ごとの検討 ( A ) Despite は前置詞「〜にもかかわらず（逆接）」。「雨にもかかわらず延期した」では、雨が理由で延期したのに意味が逆です。 ( B ) Because は接続詞「〜なので」。後には「主語 + 動詞」の節が必要です。名詞句 the heavy rain の直前には置けません（because of ならば可）。 ( C ) Although は接続詞「〜にもかかわらず」。後に節が必要であり、名詞句は直接続けられません。 ( D ) 正解。Due to は前置詞句「〜のため、〜が原因で」。後に名詞句を取り、「大雨のため屋外イベントが延期された」という因果関係を表します。 覚え方のコツ 前置詞 vs 接続詞の問題では「空欄の直後が名詞句か節（S+V）か」で判断できます。直後が名詞句 → 前置詞（due to / because of / despite / in spite of）、直後が節（S+V）→ 接続詞（because / although / while / since）。この判断軸を常に持ちましょう。 例文 The outdoor ceremony was rescheduled due to unexpected severe weather conditions. 予期しない悪天候のため、屋外式典は日程が変更されました。 Due to a surge in demand, the company increased its production capacity at two manufacturing facilities. 需要の急増により、同社は2つの製造施設で生産能力を増強しました。 The conference call was cut short due to technical difficulties with the video platform. ビデオプラットフォームの技術的な問題により、電話会議は短縮されました。"
+    },
+    {
+      "number": 25,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "Attendance at the safety briefing is ______ for all new employees.",
+      "choices": [
+        "mandating",
+        "mandate",
+        "mandatory",
+        "mandatorily"
+      ],
+      "answer": 3,
+      "explanation": "正解 C is + 形容詞の形。mandatory「必須の」が正解。 詳しい解説 空欄は be 動詞 is の後にある補語の位置です。補語には形容詞または名詞が入りますが、「新入社員全員に義務付けられている」という意味には形容詞 mandatory「義務的な、必須の」が最適です。mandate は名詞または動詞（義務付ける）、mandatorily は副詞（義務的に）で補語位置には不適です。mandating は現在分詞で、is mandating for の形では出席が命令する側になり、文が成り立ちません。 選択肢ごとの検討 ( A ) mandating は現在分詞。is mandating for の形では主語 Attendance が「命令する側」になり、意味が成り立ちません。 ( B ) mandate は名詞「命令、権限」または動詞「義務付ける」。述語動詞 is の後に名詞を置くと「出席は命令だ」という意味になり不自然です。 ( C ) 正解。mandatory は形容詞「義務的な、必須の」。is mandatory for ～「〜にとって必須だ」という表現が完成します。 ( D ) mandatorily は副詞「義務的に」。補語位置に副詞は置けません。 覚え方のコツ mandatory / required / compulsory / obligatory はいずれも「義務的な」という意味の形容詞です。TOEIC では mandatory が最頻出です。is mandatory for ～ / is required for ～ / is compulsory for ～ というパターンで覚えましょう。 例文 Completion of the data privacy course is mandatory for all employees who handle customer information. 顧客情報を扱うすべての従業員にとって、データプライバシー講座の修了は必須です。 Wearing protective equipment is mandatory on the factory floor at all times. 工場の床では常に保護具の着用が義務付けられています。 Participation in the annual compliance training is mandatory for all full-time and part-time staff. 年次コンプライアンス研修への参加は、すべての正社員とパートタイムスタッフに義務付けられています。"
+    },
+    {
+      "number": 26,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "______ of the fifteen candidates met all the requirements listed in the job posting.",
+      "choices": [
+        "Both",
+        "Neither",
+        "Either",
+        "None"
+      ],
+      "answer": 4,
+      "explanation": "正解 D None of ～「〜のうち誰も〜ない」。fifteen candidates は3人以上なので none を使う。 詳しい解説 空欄の後は of the fifteen candidates met all the requirements という構造です。「候補者のうち（全員が）〜しなかった」という意味から、3人以上を指す全否定 none が正解です。None of ～「〜のうち誰も〜ない」は複数名詞と共に使います。Neither・Either・Both は2者を対象にする語で、15人という3人以上の候補者には使えません。 選択肢ごとの検討 ( A ) Both は「両方とも」で2者に使う語。fifteen candidates という3人以上には使えません。 ( B ) Neither は「2者のどちらも〜ない」。fifteen candidates という3人以上には none を使います。 ( C ) Either は「2者のどちらか」。fifteen candidates という3人以上には使えません。 ( D ) 正解。None of ～「〜の中で誰も〜ない（全否定）」。複数の候補者全員が要件を満たさなかったという文意に合います。 覚え方のコツ none / neither / either / both の使い分けは対象人数で整理しましょう。2者 → neither（否定）/ either（選択）/ both（肯定）。3者以上 → none（否定）/ any（選択）/ all（肯定）。TOEIC では none of the candidates / none of the options のような形が頻出です。 例文 None of the submitted applications were deemed suitable for the senior management position. 提出された応募書類の中に、上級管理職に適したものはありませんでした。 None of the proposed solutions adequately addressed the root cause of the recurring system errors. 提案された解決策のいずれも、繰り返し発生するシステムエラーの根本原因を十分に解決しませんでした。 None of the vendors met the delivery deadline specified in the original purchase agreement. 元の購入契約に指定された納期を守ったベンダーはありませんでした。"
+    },
+    {
+      "number": 27,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The CEO's speech at the annual meeting was both inspiring ______ motivating.",
+      "choices": [
+        "yet",
+        "and",
+        "or",
+        "but"
+      ],
+      "answer": 2,
+      "explanation": "正解 B both A and B「AもBも」の相関接続詞。「刺激的でありかつやる気を起こさせるものだった。」 詳しい解説 both A and B は「AもBも（両方とも）」という肯定の相関接続詞で、A と B に並列の要素を置きます。本問では both inspiring ______ motivating という構造で、inspiring と motivating という2つの形容詞（分詞）を結ぶ接続詞が空欄に入ります。both の対になるのは and だけです。or は「AかBどちらか（選択）」、but は「しかし（逆接）」、yet は「しかしながら（逆接）」であり、both との対応関係を作れません。 選択肢ごとの検討 ( A ) yet は「しかしながら（逆接）」。both と対になる接続詞ではなく、inspiring と motivating を並列にできません。 ( B ) 正解。and は both と対応し、both A and B「AもBも（両方とも）」という相関接続詞を完成させます。 ( C ) or は「AかBのどちらか（選択）」。both と対応するのは or ではなく and です。either と or がペアになります。 ( D ) but は逆接の接続詞「しかし」。both inspiring but motivating という形は文法的に正しくありません。 覚え方のコツ 相関接続詞のペアは固定されています。both … and（両方とも）、either … or（どちらか）、neither … nor（どちらも〜ない）、not only … but also（〜だけでなく〜も）。Part 5 では片方の語から対応するペアを即座に判断できるよう練習しましょう。 例文 The workshop was both informative and engaging, receiving positive feedback from all attendees. ワークショップは有益かつ魅力的で、参加者全員から好意的なフィードバックを受けました。 The new product line is both affordable and environmentally friendly, appealing to a broad customer base. 新製品ラインは手頃で環境にも優しく、幅広い顧客層にアピールします。 The keynote speaker was both knowledgeable and approachable, making the session highly valuable. 基調講演者は博識でありながら親しみやすく、セッションを非常に価値のあるものにしました。"
+    },
+    {
+      "number": 28,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "______ it not been for the quick response of the security team, the damage would have been much worse.",
+      "choices": [
+        "Were",
+        "Had",
+        "Would",
+        "Should"
+      ],
+      "answer": 2,
+      "explanation": "正解 B Were は仮定法過去の倒置（Were it not for ～）、Should は仮定法未来の倒置（Should + S + V）、Would は倒置形に使われません。 詳しい解説 Had it not been for ～ は If it had not been for ～「もし〜がなかったら」という仮定法過去完了の倒置形です。本来の形は If it had not been for the quick response であり、If を省略して had を文頭に倒置させた形が本問の構造です。この文の後半 the damage would have been much worse は仮定法過去完了の帰結節であり、倒置が正しいことを裏付けます。Were は仮定法過去の倒置（Were it not for ～）、Should は仮定法未来の倒置（Should + S + V）、Would は倒置形に使われません。 選択肢ごとの検討 ( A ) Were は仮定法過去の倒置で、Were it not for ～ の形を作ります。本文は it not been と続くため、過去完了の Had が必要です。 ( B ) 正解。Had は仮定法過去完了の倒置。Had it not been for ～ = If it had not been for ～「もし〜がなかったら（過去の事実と異なる仮定）」。 ( C ) Would は帰結節（then 節）に使われる助動詞。条件節の倒置形の先頭には使えません。 ( D ) Should は仮定法未来の倒置で「Should + S + V（万一〜であれば）」という形。過去完了の帰結節と組み合わせることはできません。 覚え方のコツ 仮定法倒置の3パターンを整理しましょう。仮定法過去：Were it not for ～ / 仮定法過去完了：Had it not been for ～ / 未来：Should + S + V ～。帰結節に would / could / might + 動詞原形（現在・未来）または would / could / might + have + 過去分詞（過去完了）が来るかで見分けられます。 例文 Had it not been for the timely intervention of the finance team, the company would have missed the filing deadline. 財務チームのタイムリーな介入がなければ、会社は申告期限を逃していたでしょう。 Were it not for the strict quality controls in place, product defect rates would be significantly higher. 厳格な品質管理がなければ、製品の不良率は大幅に高くなるでしょう。 Had it not been for the successful negotiation, the deal would have fallen through entirely. 交渉が成功しなければ、取引は完全に破談になっていたでしょう。"
+    },
+    {
+      "number": 29,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "The new policy applies to all employees ______ of their position or department.",
+      "choices": [
+        "because",
+        "except",
+        "regardless",
+        "instead"
+      ],
+      "answer": 3,
+      "explanation": "正解 C regardless of ～「〜に関係なく」。「職位や部署に関係なく全従業員に適用される。」 詳しい解説 regardless of ～ は「〜に関係なく、〜にかかわらず」という意味の前置詞句で、直後に名詞句を取ります。本問では regardless of their position or department「職位や部署に関係なく」という意味で、全従業員に平等にポリシーが適用されることを示します。instead of は「〜の代わりに」、because of は「〜のせいで（原因）」、except は「〜を除いて（除外）」という意味であり、どれも「関係なく」という文脈には合いません。 選択肢ごとの検討 ( A ) because of は「〜のために（原因）」。「職位が原因で適用される」という意味になり逆の関係になってしまいます。 ( B ) except は「〜を除いて」。「職位を除いて全従業員に適用される」という意味になり、「誰に適用されるか」が曖昧になります。 ( C ) 正解。regardless of ～「〜に関係なく」。regardless of their position or department「職位や部署に関係なく」という意味で、ポリシーが例外なく適用されることを表します。 ( D ) instead of は「〜の代わりに」。「職位の代わりに」という意味になり文意が成立しません。 覚え方のコツ regardless of ～ / irrespective of ～ / no matter what/who/where ～ はすべて「〜に関係なく」という意味の頻出表現です。TOEIC のポリシー・規則の文脈でよく登場します。regardless は副詞として単独で「it doesn't matter（ともかく）」という意味でも使えます。 例文 All team members are eligible for the performance bonus, regardless of their job title or seniority. 職名や年功に関係なく、すべてのチームメンバーが業績ボーナスを受け取る資格があります。 The company's code of conduct applies to all contractors and employees, regardless of their location. 会社の行動規範は、所在地に関係なくすべての請負業者と従業員に適用されます。 Orders will be processed within 24 hours regardless of the size or complexity of the request. 注文の規模や複雑さに関係なく、リクエストは24時間以内に処理されます。"
+    },
+    {
+      "number": 30,
+      "part": "Part 5",
+      "context_id": 0,
+      "passage": "",
+      "question": "Please make sure to turn off the lights ______ you leave the office.",
+      "choices": [
+        "unless",
+        "since",
+        "after",
+        "when"
+      ],
+      "answer": 4,
+      "explanation": "正解 D 「オフィスを出るとき」はwhen you leave。afterでも文法的には可だが、「出る前に消す」のが自然なのでwhenが最適。 詳しい解説 Please make sure to turn off the lights ______ you leave the office という文で、空欄は時間的な関係を示す接続詞が入ります。「オフィスを出るとき（その時点で）電気を消してください」という指示内容から、when「〜するとき」が最も自然です。after「〜した後」も文法的には可能ですが、「退室してから消す」という順序になり実用的ではありません。since は「〜以来（起点）」または「〜なので（理由）」、unless は「〜でない限り」という条件であり、どちらも文意に合いません。 選択肢ごとの検討 ( A ) unless は「〜でない限り」という否定条件。turn off the lights unless you leave では「出ない限り消す（= いる間は消す）」という逆の意味になります。 ( B ) since は「〜以来」または「〜なので」。「オフィスを出て以来消して」という意味では命令の文脈に合いません。 ( C ) after は「〜した後」。after you leave the office（オフィスを出た後）では、退室した後に電気を消すという非現実的な順序になります。 ( D ) 正解。when は「〜するとき」。when you leave the office「オフィスを出るときに（その際に）」という自然な指示になります。 覚え方のコツ 時を表す接続詞 when / while / after / before / since / until の使い分けは TOEIC 頻出です。「〜するとき（その時点で）」→ when、「〜している間（継続）」→ while、「〜した後」→ after、「〜する前に」→ before と整理しましょう。文の動作の順序を意識すると素早く判断できます。 例文 Please ensure that all equipment is powered down when you leave the laboratory each evening. 毎晩研究室を出るときは、すべての機器の電源を切ることを確認してください。 When you finish using the conference room, please wipe down the whiteboard and arrange the chairs. 会議室の使用を終えたら、ホワイトボードを消して椅子を元に戻してください。 When the last team member leaves the office, please set the security alarm using the code on the notice board. 最後のチームメンバーがオフィスを出るときは、掲示板のコードを使って警備アラームをセットしてください。"
+    }
+  ]
+}

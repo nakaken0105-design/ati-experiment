@@ -1,0 +1,223 @@
+===== PAGE 1 =====
+ 
+- 1 - 
+教育支援ロボットが学習者の学習時間を交渉する 
+学習時間交渉手法の検討 
+Investigation of a Learning Time Negotiation Method in Educational-Support Robots 
+楓 紘希*1   ジメネス フェリックス*2   加納 政芳*3   武藤 敦子*1    犬塚 信博*1 
+Hiroki Kaede                    Felix Jimenez              Masayoshi Kanoh          Atsuko Mutoh         Nobuhiro Inuzuka 
+ *1 名古屋工業大学      *2 愛知県立大学       *3 中京大学 
+                                   Nagoya Institute of Technology                 Aichi Prefectural University                     Chukyo University 
+In recent years, educational-support robots have attracted considerable attention. In this study, we investigate a situation 
+where a learner and a robot decide the amount of learning in collaborative learning. In conventional research, problem-number 
+negotiation method has been developed to promote self-directed learning of a learner. On the other hand, it is said that it is 
+important not only to promote self-directed learning but also to encourage proactive learning in which a learner sets his/her 
+own goals in recent educational settings. However, problem-number negotiation method cannot promote proactive learning 
+due to its low versatility across the learning situation of each learner. This is because the robot cannot recognize the progress 
+of a learner when it speaks based on the problem-number negotiation method. We investigate the learning time negotiation 
+method to encourage proactive learning of learners. In the experiment, we investigate the success rate of the robot negotiation 
+based on learning time negotiation method. 
+ 
+1. はじめに 
+近年，ロボットによる学習支援は，画面上に表示されるエージ
+ェントと比較して，人がアドバイスを受け入れやすくなること [T. 
+Belpaeme 2018]，より魅力的で楽しく好意的に受け止められるこ
+と [H. Köse 2015] [J. Li 2015] ，高い学習効果を得られること [K. 
+Miyauchi 2020] が報告されている．そのため，人の学習を支援
+する教育支援ロボットが注目されている [ジメネス 2014] ． 
+本研究では，ロボットと学習者が共に学ぶ場面において，ロ
+ボットと学習者が共に学習量を決定する場合を想定する．学習
+量とは，学習者が解答する問題の数（解答問題数）や，問題の
+解説を黙読した時間，ロボットと学習した全体時間（学習時間）
+などを指す．従来研究では，学習者とロボットが会話し，学習者
+自身で解答問題数を決定できる問題数交渉手法が提案された 
+[H. Kaede 25]．実験結果より，問題数交渉手法に基づいて会話
+するロボットは，従来の会話しないロボットに比べて,  学習者の
+解答問題数を長期的に高めることが示唆された [楓 2025]． 
+一方，近年の教育現場では，学習者が自ら目標を定めて学
+習に取り組む「主体的な学び」が重要視されている [畑野 2015] 
+[文部科学省 2017].  この実現には，単に学習量を決めるだけで
+なく，学習者自ら目標到達に向けて学習内容や学習計画を定
+め, 目標到達に至るよう考える機会を提供する自己調整学習や
+自律的学習が重要である[Pintrich 2004][鈴木 2026]．そのため，
+学習者とロボットが共に学ぶ場面においても，学習者が自ら定
+めた学習内容や学習計画に対応できるロボットの汎用性が重要
+であると考える． 
+問題数交渉手法で学習量を決定した場合，学習者の進捗は
+学習者が解答し終えた問題の数となる．しかしながら，ロボット
+は学習者が使用するあらゆる教材の進捗を把握することは難し
+いため，問題数交渉手法では学習者の主体的な学びの促進は
+困難である． 著者らは注目する学習量を解答問題数から学習
+時間に変更することで，手法の汎用性を高められると着想した． 
+本研究では，ロボットが学習者と共に学ぶ場面において，ロ
+ボットとの交渉を通して学習時間を決定する学習時間交渉手法
+を構築する．学習時間を交渉すれば，学習の進捗は時間となる
+ため, ロボット内部での時間計測のみで学習を管理できる．その
+ため, ロボットが問題の内容を認識する必要がなく，問題数交渉
+手法に比べて汎用性の高い手法を実現できると考える． 
+本稿では，学習時間交渉手法に基づいて発話するロボットに
+対する評価実験を実施する．そして，ロボットの交渉の成功率に
+着目することで，学習時間交渉手法の有効性を検証する． 
+2. 学習時間交渉手法 
+学習時間交渉手法のフローチャートをFig.1に示す．このうち，
+赤枠で示される部分がロボットの発話，青枠で示される部分が
+学習者の発話である．本手法は，学習者の学習時間	𝑡	をロボッ
+トとの会話で決定する．まず，会話が始まるとロボットは学習者
+対して基準学習時間	𝑇!	より多い時間を学習するように提案す
+る．例えば，	𝑇!=20分のとき，ロボットは「今日は20分よりたくさ
+ん勉強しようよ！」のように発話する．学習者はロボットの提案に
+対し，「いいよ」や,「やれるよ」などの了承，もしくは「いやだ」や,  
+「やりたくない」などの拒否で回答する． 
+学習者がロボットの提案を了承したとき，ロボットは学習者の
+限界を考慮し，最大限解答できそうな学習時間	𝑇"#$%	および,  
+学習者に対し，理想的な学習時間	𝑇"#%%#&	を提案する．ただし, 
+2つの選択肢		𝑇"#$%	および	𝑇"#%%#&	は	𝑇"#$%>𝑇"#%%#&	を満たす. 
+例えば， 𝑇"#%%#&=30分, 	𝑇"#$%	=40分のとき，ロボットは「30分
+と 40分で選べるよ．どっちにしたい？」のように発話する．学習
+者はこれに対し，「30分やりたい」や「40分」のように，選択肢の
+1つを選んで返答する．ロボットは返答された時間を学習時間	𝑡	
+として学習開始を指示する．一方で，学習者がロボットの最初
+の提案を拒否したとき，ロボットは 𝑇!	だけ学習するよう提案する．
+学習者が了承した場合，学習時間	𝑡	=	𝑇!	として学習を開始す
+る．また，𝑇!	の学習を拒否した場合,  次に提案する学習時間を
+	𝑇(#)	だけ減らし，学習時間 𝑇*	(=	𝑇!	−	𝑇(#))	として再度提案
+する. 学習者が拒否し続けると，その拒否回数	𝑛	に応じて, 
+𝑇+	(=	𝑇+,!	−	𝑇(#))	と学習時間を	𝑇(#)	だけ減らし，学習時間 
+連絡先： 楓 紘希, https://researchmap.jp/Kaede_H1roki 
+The 40th Annual Conference of the Japanese Society for Artificial Intelligence, 2026
+3N1-GS-8a-01
+
+===== PAGE 2 =====
+ 
+- 2 - 
+ 
+Fig.1: 学習時間交渉手法のフローチャート 
+ 
+の再提案を続ける. ただし，𝑇+	−	𝑇(#)	<	𝑇-.+ となった場合
+（次にロボットが提示する学習時間が	𝑇-.+	以下となる場合），学
+習者がロボットの提案を拒否した直後，学習時間を強制的に 
+𝑡	=		𝑇-.+	として決定し, 学習開始を指示する． 
+これによって学習者は，ロボットとの会話を通じて学習時間	𝑡	
+を決定することができ，問題数交渉手法に比べて汎用性の高い
+手法の構築が可能となる． 
+3. 評価実験 
+3.1 ロボットの概要 
+実験には，モータを搭載した手と，液晶パネルから構成され
+る教育支援ロボット「Rasby(Fig.2)」を使用した．Rasbyは，液晶
+パネルの上部を頭部とみなし，その部分にエージェントの顔を
+表示することで，多様な表情変化を実現している．また液晶パ
+ネルの下部は腹部とみなして学習システムを表示できる．学習
+者は搭載された学習システムでロボットと共に学ぶことができる. 
+ロボットの操作は，画面のタッチおよび音声認識を用いた会話
+により実現する． 
+3.2 学習内容 
+学習時間交渉手法は，ロボットと連携しない学習教材に対応
+することも想定した手法である．そのため，実験参加者はRasby
+内部の学習システムは使用せず，紙媒体で学習を実施する． 
+本実験では，学習者はロボットと連携しない学習教材として,
+英単語を紙媒体で暗記する．暗記作業の場合, 学習者ごとの事
+前知識が学習者1人1人の学習へのモチベーションに影響す
+る可能性がある．そこで本実験では，実験参加者に馴染みの少
+ない英単語を抽出するために，出題する英単語を中学数学に
+関する英単語のみに限定した．これにより学習者の事前知識に
+よる影響を可能な限り小さくできると考える．  
+ 
+ 
+ 
+Fig.2: 教育支援ロボット Rasby 
+ 
+ 
+Fig.3: 各学習者が選択した学習時間の分布  
+ 
+3.3 方法 
+数学関連の専門的な専攻所属ではない大学生・大学院生15
+名を対象に，Rasbyと共に英単語を暗記する学習実験を実施し
+た．ロボットとの共同学習では，実験参加者とロボットが１対１で
+対面し，共に英単語を学習する． 
+学習が始まると，ロボットは学習時間交渉手法を用いて学習
+者と学習時間を決定する．本実験では，学習時間交渉手法の
+𝑇"#$%, 𝑇"#%%#&, 𝑇!, 𝑇(#), 	𝑇-.+ をそれぞれ 	𝑇"#$%=40分, 
+𝑇"#%%#&=30分,  𝑇!=20分, 	𝑇(#)=5分,  𝑇-.+=10分 とした. 
+これにより，学習者はロボットとの会話を通じて10〜40分の間で
+学習時間を決定できる． 
+3.4 評価指標 
+本実験では，学習時間交渉手法の有効性を検証するため, ロ
+ボットが学習時間交渉手法を用いて会話したときの交渉の成功
+割合に注目する． 
+本稿では，基準学習時間		𝑇!	より多い時間だけ学習が行わ
+れる場合を成功，基準学習時間		𝑇!以下の学習が行われる場
+The 40th Annual Conference of the Japanese Society for Artificial Intelligence, 2026
+3N1-GS-8a-01
+
+===== PAGE 3 =====
+ 
+- 3 - 
+合を失敗として交渉の成功割合を算出する．例えば，実験参加
+者15名のうち3名が		𝑇"#$%,  6名が 𝑇"#%%#&，1名が 	𝑇!，2名が 
+	𝑇* , 3名が 	𝑇/	となった場合，交渉の成功割合は 60%	(=9÷
+15	×100)	となる． 
+3.5 結果 
+Fig.3には，学習時間交渉手法を用いて会話したロボットと学
+習した実験参加者が決定した学習時間を示す．実験参加者15
+名のうち3名が		𝑇"#$%,  10名が 𝑇"#%%#&，0名が 	𝑇!，1名が 	𝑇* , 1
+名が 	𝑇/ となったことがわかる．そのため，交渉の成功割合はお
+よそ 86.7%	(=13÷15	×100) と算出できる． 
+4. おわりに 
+本稿では，学習者がロボット共にあらゆる学習教材を使用し
+て学習する場面において，学習量を汎用的に決定できる手法と
+して，学習時間交渉手法を提案した．実験では, 大学生・大学
+院生を対象に学習時間交渉手法の交渉の成功率を検証した． 
+実験結果から，学習時間交渉手法に基づいて会話するロボ
+ットは，実験参加者の約85% を基準問題数	𝑇!	より多い学習時
+間に誘導することに成功した．しかしながら,  本実験は，1回の
+みの短期実験により検討されており，ロボットとの学習回数を重
+ねたことによる影響については十分に検討されていない． 
+今後は，学習時間交渉手法に基づいて発話するロボットの長
+期的な有効性を示すため，長期間の評価実験を実施することで,
+学習者の学習時間の推移と学習効果を検証する予定である． 
+参考文献 
+[T. Belpaeme 2018] T. Belpaeme, J. Kennedy, A. Ramachandran 
+and B. Scassellati, F. Tanaka: social robots for education: a 
+review，Science Robotics，vol.3, no.21, eaat5954, 2018． 
+[H. Köse 2015] H. Köse, P. Uluer, N. Akalin, R. Yorganci, A. 
+Özkul and G. Ince, The effect of embodiment in sign language 
+toutring with assistive humanoid robots, International Journal 
+of Social Robotics, vol.4, no.4, pp.537-548, 2015. 
+[J. Li 2015] J. Li: The benefit of being physically present: a 
+survey of experimental works comparing copresent robots, 
+telepresent robots and virtual agents.，International Journal of 
+Human Computer Studies, vol.77, pp.23-37, 2015． 
+[K. Miyauchi 2020] K. Miyauchi, F. Jimenez, T. Yoshikawa and 
+T. Furuhashi, Learning Effect of Robots Teaching Based on 
+Cognitive Apprenticeship, Theory, Journal of Advanced 
+Computational Intelligence and Intelligent Informatics, vol.24, 
+no.1, pp.101-112, 2020． 
+[ジメネス 2014] ジメネス フェリックス, 加納 政芳: 教育現場で活
+用されるロボットの研究動向，知能と情報，vol.26, no.1, 
+pp.2-8, 2014．  
+[H. Kaede 2025] H. Kaede, F. Jimenez and T. Miyamoto: Impact 
+of Negotiating the Number of Solved Problems by a Robot on 
+Junior High School Students in Collaborative Learnin g, 
+Journal of Robotics and Mechatronics，vol.37, no.3, pp.637-
+647, 2025. 
+[楓 2025] 楓紘希, 河野太郎, ジメネスフェリックス, 宮本友樹: ロ
+ボットによる交渉が大学生の解答問題数に与える変化, 日
+本ロボット学会誌, vol.43, no.4, pp.439-442, 2025. 
+[畑野 2013] 畑野快: 大学生の内発的動機づけが自己調整学
+方略を媒介して主体的な学習態度に及ぼす影響, 日本教
+育工学会論文誌, vol.37, no.suppl., pp.81-84, 2013. 
+[文部科学省2017] 文部科学省, 主体的・対話的で深い学びの
+実現（「アクティブ・ラーニング」の視点からの授業改善）につ
+いて（イメージ）, 文部科学省, 2017. (閲覧日2025年12月
+16日: https://www.mext.go.jp/content/1421692_8.pdf) 
+[Pintrich 2004] P. R. Pintrich: A conceptual framework for 
+assessing motivation and self-regulated learning in college 
+students, Educational Psychology Review, vol.4, pp.385-408, 
+2004. 
+[鈴木 2026] 鈴木 雅之, 篠ヶ谷 圭太, 小野田 亮介: 家庭での学
+習に対する親の関わりが子どもの語彙力に与える影響, 心
+理学研究, (早期公開URL: https://doi.org/10.4992/jjpsy.94. 
+240009), 2026. 
+ 
+The 40th Annual Conference of the Japanese Society for Artificial Intelligence, 2026
+3N1-GS-8a-01
