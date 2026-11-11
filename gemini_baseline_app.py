@@ -290,7 +290,8 @@ def start_new(data: dict) -> None:
     save_state(data)
 
 
-st.set_page_config(page_title="通常Gemini 学習対話", page_icon="💬", layout="wide")
+PORTAL_METHOD_LABEL = str(st.session_state.get("experiment_method_label", "B"))
+st.set_page_config(page_title=f"手法{PORTAL_METHOD_LABEL}", page_icon="💬", layout="wide")
 EXPERIMENT_MODE = bool(st.session_state.get("experiment_mode"))
 PORTAL_PARTICIPANT_ID = str(st.session_state.get("experiment_participant_id", ""))
 PORTAL_STAGE = str(st.session_state.get("experiment_stage", ""))
@@ -305,12 +306,11 @@ if EXPERIMENT_MODE:
         st.session_state.gemini_experiment_token = token
 data = state()
 
-st.title("💬 通常Gemini 学習対話（比較実験用）")
+st.title(f"💬 手法{PORTAL_METHOD_LABEL}")
 st.caption(
-    f"事前テストと会話履歴を直接用いる通常Gemini版です。"
+    f"事前テストの結果を踏まえて、学習状況について対話します。"
     f"対話は合計{GEMINI_TOTAL_TURNS}ターン固定"
     f"（最後の{GEMINI_CLOSING_TURNS}ターンは要約確認）です。"
-    f"構造化ATI推定や学習者グラフは使用しません。"
 )
 
 with st.sidebar:
@@ -339,17 +339,18 @@ with st.sidebar:
     else:
         st.warning("同じ参加者IDで事前テストを先に完了してください。")
 
-    if (learner_graph.GEMINI_API_KEY
-            and learner_graph.GEMINI_API_KEY != "ここにGemini APIキーを入力"):
-        st.success("Gemini APIキー設定済み")
-    else:
-        st.error("learner_graph.pyにGemini APIキーを設定してください。")
+    if not EXPERIMENT_MODE:
+        if (learner_graph.GEMINI_API_KEY
+                and learner_graph.GEMINI_API_KEY != "ここにGemini APIキーを入力"):
+            st.success("APIキー設定済み")
+        else:
+            st.error("APIキーを設定してください。")
 
     if not EXPERIMENT_MODE and st.button("新しい対話を開始", use_container_width=True):
         start_new(data)
         st.rerun()
 
-chat_tab, report_tab, history_tab = st.tabs(["対話", "学習提案", "過去の対話"])
+chat_tab, report_tab, history_tab = st.tabs(["対話", "学習提案", "記録"])
 
 with chat_tab:
     for message in data["messages"]:
@@ -362,7 +363,7 @@ with chat_tab:
                 st.error("事前テスト結果が見つかりません。")
             else:
                 try:
-                    with st.spinner("Geminiが質問を考えています…"):
+                    with st.spinner("質問を考えています…"):
                         turn = generate_turn(data)
                     data["started"] = True
                     data["messages"].append({
@@ -377,7 +378,7 @@ with chat_tab:
     elif not data["complete"] and data.get("pending_question"):
         if answer := st.chat_input("回答を入力してください"):
             try:
-                with st.spinner("Geminiが次の質問を考えています…"):
+                with st.spinner("次の応答を考えています…"):
                     accept_answer(data, answer.strip())
                 st.rerun()
             except Exception as exc:
@@ -434,7 +435,7 @@ with history_tab:
     for number, item in enumerate(reversed(past), 1):
         with st.expander(item.get("saved_at", f"過去の対話{number}")):
             for pair in item.get("dialogue", []):
-                st.markdown(f"**Gemini:** {pair.get('question', '')}")
+                st.markdown(f"**システム:** {pair.get('question', '')}")
                 st.write(pair.get("answer", ""))
             if item.get("report"):
                 st.markdown(item["report"])

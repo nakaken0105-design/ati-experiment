@@ -51,10 +51,12 @@ def enriched_pretest_result(participant_id: str) -> dict | None:
     for response in record.get("responses", []):
         if response.get("correct"):
             continue
-        number = int(response.get("question_number", 0))
-        question = by_number.get(number, {})
+        display_number = int(response.get("question_number", 0))
+        source_number = int(response.get("source_question_number", display_number))
+        question = by_number.get(source_number, {})
         mistakes.append({
-            "question_number": number,
+            "question_number": display_number,
+            "source_question_number": source_number,
             "question": question.get("question", ""),
             "choices": question.get("choices", []),
             "selected": response.get("selected"),

@@ -17,9 +17,23 @@ def run_app(filename: str) -> None:
     runpy.run_path(str(BASE_DIR / filename), run_name="__main__")
 
 
+def launch_gate(stage: str, title: str, description: str) -> None:
+    """各条件へ移る前に、参加者が切替を確認する画面を表示する。"""
+    key = f"experiment_launch_{stage}"
+    if st.session_state.get(key):
+        return
+    st.set_page_config(page_title=title, page_icon="▶️", layout="centered")
+    st.title(title)
+    st.info(description)
+    if st.button(f"{title}を開始", type="primary", use_container_width=True):
+        st.session_state[key] = True
+        st.rerun()
+    st.stop()
+
+
 if "experiment_participant_id" not in st.session_state:
-    st.set_page_config(page_title="ATI診断実験", page_icon="🧪", layout="centered")
-    st.title("🧪 ATI診断システム実験")
+    st.set_page_config(page_title="ATI学習支援システム", page_icon="🧪", layout="centered")
+    st.title("🧪 ATI学習支援システム")
     st.write("参加者IDを入力すると、事前テストから事後テストまで順番に進みます。")
     with st.form("experiment_entry"):
         participant_id = flow.normalize_participant_id(
@@ -60,15 +74,31 @@ if stage == "pretest":
 elif stage in {"condition1", "condition2"}:
     position = 1 if stage == "condition1" else 2
     condition = flow.condition_for(progress, position)
+    method = flow.method_label(condition)
+    launch_gate(
+        stage,
+        f"手法{method}",
+        f"これから手法{method}による学習診断を行います。準備ができたら開始してください。",
+    )
     st.session_state.experiment_condition = condition
+    st.session_state.experiment_method_label = method
     run_app("gptcoach_app.py" if condition == "adaptive" else "gemini_baseline_app.py")
 elif stage in {"posttest1", "posttest2"}:
     position = 1 if stage == "posttest1" else 2
-    st.session_state.experiment_posttest_form = flow.posttest_for(progress, position)
+    form = flow.posttest_for(progress, position)
+    form_label = flow.posttest_label(form)
+    launch_gate(
+        stage,
+        f"事後テスト{form_label}",
+        f"これから事後テスト{form_label}（20問）を行います。準備ができたら開始してください。",
+    )
+    st.session_state.experiment_posttest_form = form
     run_app("scordia_posttest_app.py")
+elif stage == "survey":
+    run_app("post_experiment_survey.py")
 else:
     st.set_page_config(page_title="実験完了", page_icon="✅", layout="centered")
     st.title("✅ 実験は完了しました")
-    st.success("事前テスト、2つの対話条件、2つの事後テストをすべて保存しました。")
+    st.success("事前テスト、手法A・B、事後テストα・β、アンケートをすべて保存しました。")
     st.write(f"参加者ID：`{participant_id}`")
     st.info("この画面を研究担当者に見せてから、ブラウザを閉じてください。")

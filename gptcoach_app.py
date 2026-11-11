@@ -47,7 +47,8 @@ from pretest_integration import (
     pretest_reflection_question,
 )
 
-st.set_page_config(page_title="GPTCoach型 ATI診断", page_icon="🧭", layout="wide")
+PORTAL_METHOD_LABEL = str(st.session_state.get("experiment_method_label", "A"))
+st.set_page_config(page_title=f"手法{PORTAL_METHOD_LABEL}", page_icon="🧭", layout="wide")
 
 DIAGNOSIS_DOMAIN = "TOEIC Part 5"
 
@@ -495,21 +496,20 @@ if EXPERIMENT_MODE:
             )
         st.session_state.adaptive_experiment_token = token
 data = state()
-st.title("🧭 GPTCoach型 ATI診断")
+st.title(f"🧭 手法{PORTAL_METHOD_LABEL}")
 st.caption(
-    f"既有知識・動機・対話能動性と学習制約から、適性に合う処遇を対話的に選びます。"
-    f"質問数は合計{TOTAL_DIALOGUE_TURNS}問固定"
-    f"（Opening {OPENING_TURNS}問・Body {MAX_BODY_TURNS}問・"
-    f"Closing {CLOSING_TURNS}問）です。"
+    f"事前テストの結果を踏まえて、学習状況について対話します。"
+    f"質問数は合計{TOTAL_DIALOGUE_TURNS}問です。"
 )
 
 with st.sidebar:
-    st.header("設定")
-    if (learner_graph.GEMINI_API_KEY
-            and learner_graph.GEMINI_API_KEY != "ここにGemini APIキーを入力"):
-        st.success("コード内のAPIキーを使用します。")
-    else:
-        st.error("learner_graph.py にGemini APIキーを設定してください。")
+    st.header("参加者")
+    if not EXPERIMENT_MODE:
+        if (learner_graph.GEMINI_API_KEY
+                and learner_graph.GEMINI_API_KEY != "ここにGemini APIキーを入力"):
+            st.success("APIキーを使用できます。")
+        else:
+            st.error("APIキーを設定してください。")
     participant_input = st.text_input(
         "事前テストの参加者ID",
         value=PORTAL_PARTICIPANT_ID if EXPERIMENT_MODE else str(data.get("participant_id", "")),
@@ -523,9 +523,10 @@ with st.sidebar:
         pretest = data["pretest_result"]
         st.success(f"事前テスト確認済み：{pretest['score']} / {pretest['total']}")
     else:
-        st.warning("ATI診断の前にPart 5事前テストを完了してください。")
+        st.warning("学習対話の前にPart 5事前テストを完了してください。")
         st.code("streamlit run scordia_reading_diagnosis_app.py", language="powershell")
-    st.write(f"現在のフェーズ: **{data['phase']}**")
+    if not EXPERIMENT_MODE:
+        st.write(f"現在のフェーズ: **{data['phase']}**")
     if data["learner_id"]:
         st.caption(f"記録ID: `{data['learner_id']}`")
     if not EXPERIMENT_MODE and st.button("新しい学習者を登録", use_container_width=True):
@@ -552,14 +553,14 @@ with st.sidebar:
             except Exception as exc:
                 st.error(f"既存記録を開始できませんでした: {exc}")
 
-chat_tab, graph_tab, report_tab = st.tabs(["対話", "学習者グラフ", "分析・レポート"])
+chat_tab, report_tab, graph_tab = st.tabs(["対話", "学習提案", "記録"])
 
 with chat_tab:
     for message in data["messages"]:
         with st.chat_message(message["role"]):
             st.write(message["content"])
     if not data["started"]:
-        if st.button("ATI診断を開始", type="primary", use_container_width=True):
+        if st.button("学習対話を開始", type="primary", use_container_width=True):
             if not data.get("pretest_result"):
                 st.error("事前テストの受験記録が見つかりません。同じ参加者IDで事前テストを完了してください。")
             else:
@@ -584,7 +585,7 @@ with chat_tab:
     elif data["phase"] != "Complete" and data["pending"]:
         if answer := st.chat_input("回答を入力してください"):
             try:
-                with st.spinner("状態を更新して次の応答を考えています…"):
+                with st.spinner("次の応答を考えています…"):
                     accept_answer(answer.strip())
                 st.rerun()
             except Exception as exc:
@@ -607,7 +608,9 @@ with chat_tab:
 
 with graph_tab:
     graph = data["graph"]
-    if graph:
+    if EXPERIMENT_MODE:
+        st.info("対話記録は参加者IDに紐づけて保存されています。")
+    elif graph:
         st.subheader("分析結果のナレッジグラフ")
         st.caption("ノードは学習者・発話・推定・処遇を、矢印はそれらの根拠関係を表します。")
         st.graphviz_chart(graphviz_source(graph), use_container_width=True)
@@ -622,7 +625,7 @@ with report_tab:
     if not data["graph_file"] or not read_json(data["graph_file"]):
         st.info("先に対話を進めてください。")
     else:
-        if st.button("発話を分析", use_container_width=True):
+        if not EXPERIMENT_MODE and st.button("発話を分析", use_container_width=True):
             try:
                 with st.spinner("発話から適性を推定しています…"):
                     coverage.main(data["graph_file"])
@@ -632,9 +635,13 @@ with report_tab:
                 st.info("「学習者グラフ」タブで分析結果を可視化できます。")
             except Exception as exc:
                 st.error(f"分析できませんでした: {exc}")
-        if st.button("ATIレポートを生成", type="primary", use_container_width=True):
+        report_button_label = "学習提案を作成" if EXPERIMENT_MODE else "ATIレポートを生成"
+        if st.button(report_button_label, type="primary", use_container_width=True):
             try:
-                with st.spinner("適性と処遇の対応をまとめています…"):
+                with st.spinner("学習提案を作成しています…"):
+                    if EXPERIMENT_MODE:
+                        coverage.main(data["graph_file"])
+                        data["graph"] = read_json(data["graph_file"])
                     report.main(data["graph_file"], data["session_file"])
                 saved = read_json(data["session_file"], {})
                 data["report"] = saved.get("report")

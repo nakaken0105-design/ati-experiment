@@ -80,12 +80,13 @@ def save_result(participant_id, result, source_urls, form_design):
         "diagnostic_breakdown": result["diagnostic_breakdown"],
         "responses": [
             {
-                "question_number": row["number"],
+                "question_number": index,
+                "source_question_number": row["number"],
                 "selected": row["selected"],
                 "answer": row["answer"],
                 "correct": row["correct"],
             }
-            for row in result["rows"]
+            for index, row in enumerate(result["rows"], 1)
         ],
     }
     output_file.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -95,7 +96,7 @@ def save_result(participant_id, result, source_urls, form_design):
 
 def score_test(questions, answers, elapsed_seconds):
     rows = []
-    for question in questions:
+    for display_number, question in enumerate(questions, 1):
         selected = answers[question["number"]]
         rows.append({
             **question,
@@ -161,9 +162,9 @@ def result_csv(result):
     output = io.StringIO()
     writer = csv.writer(output, lineterminator="\n")
     writer.writerow(["question_number", "part", "selected", "answer", "correct"])
-    for row in result["rows"]:
+    for index, row in enumerate(result["rows"], 1):
         writer.writerow([
-            row["number"], row["part"], row["selected"], row["answer"],
+            index, row["part"], row["selected"], row["answer"],
             int(row["correct"]),
         ])
     return output.getvalue()
@@ -229,7 +230,7 @@ with st.form("scordia_reading_test"):
     answers = {}
     previous_context = None
     previous_part = None
-    for question in questions:
+    for display_number, question in enumerate(questions, 1):
         if question["part"] != previous_part:
             st.header(question["part"])
             previous_part = question["part"]
@@ -239,14 +240,14 @@ with st.form("scordia_reading_test"):
             st.markdown(question["passage"].replace("\n", "  \n"))
             previous_context = question["context_id"]
 
-        st.markdown(f"### 第{question['number']}問")
+        st.markdown(f"### 第{display_number}問")
         st.write(question["question"])
         labels = [
             f"{chr(65 + index)}. {choice}"
             for index, choice in enumerate(question["choices"])
         ]
         selected = st.radio(
-            f"第{question['number']}問の解答",
+            f"第{display_number}問の解答",
             labels,
             index=None,
             key=f"scordia_answer_{question['number']}",
@@ -258,7 +259,10 @@ with st.form("scordia_reading_test"):
     submitted = st.form_submit_button("採点・診断する", type="primary", use_container_width=True)
 
 if submitted:
-    unanswered = [number for number, answer in answers.items() if answer is None]
+    unanswered = [
+        index for index, question in enumerate(questions, 1)
+        if answers.get(question["number"]) is None
+    ]
     if unanswered:
         st.session_state.scordia_result = None
         st.error(

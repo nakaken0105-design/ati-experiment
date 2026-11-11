@@ -69,10 +69,11 @@ def existing_record(participant_id: str, form: str) -> Path | dict | None:
 
 def score_test(questions: list[dict], answers: dict[int, int]) -> dict:
     responses = []
-    for question in questions:
+    for display_number, question in enumerate(questions, 1):
         selected = answers[question["number"]]
         responses.append({
-            "question_number": question["number"],
+            "question_number": display_number,
+            "source_question_number": question["number"],
             "selected": selected,
             "answer": question["answer"],
             "correct": selected == question["answer"],
@@ -216,7 +217,10 @@ with st.form(f"posttest_{participant_id}_{config['form']}"):
     submitted = st.form_submit_button("回答を提出", type="primary", use_container_width=True)
 
 if submitted:
-    unanswered = [number for number, answer in answers.items() if answer is None]
+    unanswered = [
+        index for index, question in enumerate(questions, 1)
+        if answers.get(question["number"]) is None
+    ]
     if unanswered:
         st.error(f"未回答の問題があります：{', '.join(map(str, unanswered))}")
     else:

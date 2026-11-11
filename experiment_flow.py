@@ -13,7 +13,10 @@ import cloud_store
 
 BASE_DIR = Path(__file__).resolve().parent
 RECORDS_DIR = BASE_DIR / "experiment_records"
-STAGES = ("pretest", "condition1", "posttest1", "condition2", "posttest2", "complete")
+STAGES = (
+    "pretest", "condition1", "posttest1", "condition2", "posttest2",
+    "survey", "complete",
+)
 SEQUENCES = (
     {"conditions": ["adaptive", "gemini"], "posttests": ["alpha", "beta"]},
     {"conditions": ["gemini", "adaptive"], "posttests": ["alpha", "beta"]},
@@ -105,4 +108,13 @@ def condition_for(progress: dict, position: int) -> str:
 
 def posttest_for(progress: dict, position: int) -> str:
     return str(progress["sequence"]["posttests"][position - 1])
+
+
+def method_label(condition: str) -> str:
+    """参加者向けの盲検化した手法名を返す。"""
+    return {"adaptive": "A", "gemini": "B"}.get(condition, "")
+
+
+def posttest_label(form: str) -> str:
+    return {"alpha": "α", "beta": "β"}.get(form, form)
 
