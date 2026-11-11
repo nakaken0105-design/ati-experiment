@@ -118,3 +118,17 @@ def method_label(condition: str) -> str:
 def posttest_label(form: str) -> str:
     return {"alpha": "α", "beta": "β"}.get(form, form)
 
+
+def save_stage_selection(participant_id: str, stage: str, value: str) -> dict:
+    """実際に開始した手法・テストフォームを進行記録へ残す。"""
+    progress = load_progress(participant_id)
+    if not progress:
+        raise ValueError("実験進行記録が見つかりません。")
+    progress.setdefault("stage_selections", {})[stage] = value
+    save_progress(progress)
+    return progress
+
+
+def stage_selection(progress: dict, stage: str, default: str) -> str:
+    return str(progress.get("stage_selections", {}).get(stage, default))
+

@@ -17,18 +17,38 @@ def run_app(filename: str) -> None:
     runpy.run_path(str(BASE_DIR / filename), run_name="__main__")
 
 
-def launch_gate(stage: str, title: str, description: str) -> None:
-    """各条件へ移る前に、参加者が切替を確認する画面を表示する。"""
+def selection_gate(
+    stage: str,
+    heading: str,
+    label: str,
+    options: dict[str, str],
+    default: str,
+    description: str,
+) -> str:
+    """各条件の直前に手法またはテストフォームを選択する。"""
     key = f"experiment_launch_{stage}"
-    if st.session_state.get(key):
-        return
-    st.set_page_config(page_title=title, page_icon="▶️", layout="centered")
-    st.title(title)
+    selected_key = f"experiment_selected_{stage}"
+    if st.session_state.get(key) and selected_key in st.session_state:
+        return str(st.session_state[selected_key])
+    st.set_page_config(page_title=heading, page_icon="▶️", layout="centered")
+    st.title(heading)
     st.info(description)
-    if st.button(f"{title}を開始", type="primary", use_container_width=True):
+    values = list(options)
+    stored = flow.stage_selection(progress, stage, default)
+    selected = st.selectbox(
+        label,
+        values,
+        index=values.index(stored) if stored in values else values.index(default),
+        format_func=lambda value: options[value],
+    )
+    st.caption("研究担当者から指定された手法・フォームを選択してください。")
+    if st.button("選択した内容で開始", type="primary", use_container_width=True):
+        flow.save_stage_selection(participant_id, stage, selected)
+        st.session_state[selected_key] = selected
         st.session_state[key] = True
         st.rerun()
     st.stop()
+    return selected
 
 
 if "experiment_participant_id" not in st.session_state:
@@ -73,25 +93,31 @@ if stage == "pretest":
     run_app("scordia_reading_diagnosis_app.py")
 elif stage in {"condition1", "condition2"}:
     position = 1 if stage == "condition1" else 2
-    condition = flow.condition_for(progress, position)
-    method = flow.method_label(condition)
-    launch_gate(
+    assigned_condition = flow.condition_for(progress, position)
+    condition = selection_gate(
         stage,
-        f"手法{method}",
-        f"これから手法{method}による学習診断を行います。準備ができたら開始してください。",
+        "実施手法の選択",
+        "実施する手法",
+        {"adaptive": "手法A", "gemini": "手法B"},
+        assigned_condition,
+        "これから学習診断を行います。実施する手法を確認してください。",
     )
+    method = flow.method_label(condition)
     st.session_state.experiment_condition = condition
     st.session_state.experiment_method_label = method
     run_app("gptcoach_app.py" if condition == "adaptive" else "gemini_baseline_app.py")
 elif stage in {"posttest1", "posttest2"}:
     position = 1 if stage == "posttest1" else 2
-    form = flow.posttest_for(progress, position)
-    form_label = flow.posttest_label(form)
-    launch_gate(
+    assigned_form = flow.posttest_for(progress, position)
+    form = selection_gate(
         stage,
-        f"事後テスト{form_label}",
-        f"これから事後テスト{form_label}（20問）を行います。準備ができたら開始してください。",
+        "事後テストの選択",
+        "実施する事後テスト",
+        {"alpha": "事後テストα", "beta": "事後テストβ"},
+        assigned_form,
+        "これから20問の事後テストを行います。フォームを確認してください。",
     )
+    form_label = flow.posttest_label(form)
     st.session_state.experiment_posttest_form = form
     run_app("scordia_posttest_app.py")
 elif stage == "survey":
