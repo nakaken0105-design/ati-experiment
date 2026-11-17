@@ -77,11 +77,71 @@ def select_practice(result: dict, questions: list[dict],
     return selected, {"part5_ids": ids5}
 
 
-def build_practice_section(selected: list[dict], reason: str) -> str:
+def generate_guided_explanations(lesson: str, selected: list[dict]) -> dict[str, dict]:
+    """教材本文の解法手順を、選択済み問題ごとの解説へ適用する。"""
+    question_data = [
+        {
+            "id": question["id"],
+            "question": question["question"],
+            "choices": question["choices"],
+            "answer": question["answer"],
+            "original_explanation": question.get("explanation", ""),
+            "category": question.get("category", ""),
+            "tags": question.get("tags", []),
+        }
+        for question in selected
+    ]
+    prompt = f"""次のTOEIC Part 5教材で説明した解法を、10問の演習問題へ適用してください。
+保存済みのanswerとoriginal_explanationを正しい根拠として扱い、正解を変更しないでください。
+教材で説明していない別の解法を新たに中心にせず、教材内の用語と手順を使ってください。
+
+各問題について以下を作成してください。
+- steps: どこを見て何を判断するかを、教材の解法順に2～4段階で示す
+- key_point: 正解を決める最も重要な根拠を1～2文で示す
+- common_trap: この問題で起こりやすい誤りを1文で示す
+
+教材本文:
+{lesson}
+
+問題データ:
+{json.dumps(question_data, ensure_ascii=False)}
+
+JSONのみ返してください:
+{{"explanations":[{{"id":"問題ID","steps":["手順1","手順2"],
+"key_point":"判断の決め手","common_trap":"注意点"}}]}}
+"""
+    try:
+        result = gemini_json(prompt)
+    except (RuntimeError, json.JSONDecodeError):
+        return {}
+    raw_items = result.get("explanations", []) if isinstance(result, dict) else []
+    valid_ids = {str(question["id"]) for question in selected}
+    explanations: dict[str, dict] = {}
+    for item in raw_items if isinstance(raw_items, list) else []:
+        if not isinstance(item, dict):
+            continue
+        question_id = str(item.get("id", ""))
+        if question_id not in valid_ids:
+            continue
+        steps = item.get("steps", [])
+        explanations[question_id] = {
+            "steps": [str(step).strip() for step in steps
+                      if step is not None and str(step).strip()][:4]
+            if isinstance(steps, list) else [],
+            "key_point": str(item.get("key_point", "")).strip(),
+            "common_trap": str(item.get("common_trap", "")).strip(),
+        }
+    return explanations
+
+
+def build_practice_section(selected: list[dict], reason: str,
+                           guided_explanations: dict[str, dict] | None = None) -> str:
+    guided_explanations = guided_explanations or {}
     lines = [
         "## 約20分の練習問題",
         "",
-        "Scordiaの練習問題セットから、診断結果に応じてPart 5を10問選択しています。",
+        "上の要点と解法手順を使って、次の10問に取り組んでください。",
+        "Scordiaの保存済み練習問題セットから、診断結果に応じてPart 5を10問選択しています。",
         f"選択理由：{reason or '既有知識と対話で確認したつまずきに合わせて選択しました。'}",
         "10問すべてを解いてから、後半の解答・解説を確認してください。",
         "",
@@ -103,6 +163,19 @@ def build_practice_section(selected: list[dict], reason: str) -> str:
             f"正解：({chr(64 + answer)}) {question['choices'][answer - 1]}",
             "", question["explanation"], "",
         ])
+        guided = guided_explanations.get(str(question["id"]), {})
+        steps = guided.get("steps", []) if isinstance(guided, dict) else []
+        if steps:
+            lines.extend(["#### 上の解法手順に沿った解説", ""])
+            for step_number, step in enumerate(steps, 1):
+                lines.append(f"{step_number}. {step}")
+            key_point = str(guided.get("key_point", "")).strip()
+            common_trap = str(guided.get("common_trap", "")).strip()
+            if key_point:
+                lines.extend(["", f"**判断の決め手：** {key_point}"])
+            if common_trap:
+                lines.extend(["", f"**注意する誤り：** {common_trap}"])
+            lines.append("")
     lines.extend([
         "## 20分学習の完了チェック", "",
         "- 解いた問題数：___ / 10",
@@ -141,18 +214,56 @@ def main(graph_file: Path = GRAPH_FILE, session_file: Path = SESSION_FILE) -> No
         )}
         for q in candidate_questions
     ]
-    prompt = f"""GPTCoach型ATI診断として、次の学習者グラフと事前テスト結果を根拠に本人向けレポートを作る。
+    prompt = f"""GPTCoach型ATI診断として、次の学習者グラフと事前テスト結果を根拠に、
+本人がそのまま学習に使えるTOEIC Part 5の個別教材を作る。
 ATIの目的は適性と処遇の対応を提案すること。固定的な学習スタイルや人格診断は診断軸に使わない。
 観測事実と推定を区別し、推定にはconfidenceとEvidenceLinkのrationaleを反映する。
-構成は「事前テスト結果と誤答傾向」「目標と制約」「既有知識・概念別熟達度」「現在の動機づけ」「対話の能動性」
-「適性―処遇の対応」「本人が選べる次の3ステップ」「未確認事項」。
 事前テストは既有知識の客観的な観測結果として優先して扱う。ただし、20問だけから能力全般を断定しない。
 誤答問題の問題文、選択肢、選んだ答え、正解から共通するつまずきを分析し、対話中の自己申告と区別して示す。
 事前テストのreflection_answerは、誤答理由についての本人の説明である。正誤データと組み合わせて弱点と処遇を考えるが、本人の説明だけで断定しない。
-低動機なら支持を優先し、初学者には明示的支援、熟達者には支援を減らす。
-学習制約が強い場合は、難易度ではなく実行量・頻度・期限を現実的に調整する。
 
-レポート本文には問題・クイズ・課題を作成しない。練習問題はプログラムが末尾にだけ追加する。
+【適性を教材へ反映する必須規則】
+1. 既有知識が少ない場合は、用語、基本規則、見分け方、解法手順を省略せず、明示的な説明と足場かけを多くする。
+   既有知識が多い場合は、既知の基本説明を短縮し、例外、紛らわしい選択肢、時間短縮の判断へ重点を移す。
+2. 動機づけが低い、迷いが強い場合は、達成可能な小目標、学ぶ理由、最初の一歩を示す。
+   準備性が高い場合は、具体的な到達基準、実行順序、自己確認方法を示す。
+3. 対話の能動性が低い場合は、チェックリストと順番の決まった解法を示す。
+   能動性が高い場合は、説明を詰め込みすぎず、根拠の自己説明や複数の解き方の比較を促す。
+4. 学習時間などの制約は難易度の診断と混同せず、教材の量、所要時間、復習頻度へ反映する。
+この4規則のうち、グラフに根拠があるものを必ず本文の説明方法に反映する。推定値を羅列するだけで終えない。
+
+【Markdown本文の構成】
+## 1. 今回の学習目標
+- 誤答傾向から優先分野を1～2個に絞り、学習後に何ができるようになるかを具体的に示す。
+
+## 2. この分野の要点
+- 教科書・参考書のように、用語、規則、文中での役割、見分ける根拠を説明する。
+- 単なる学習方針ではなく、実際に問題を解くために必要な内容を書く。
+- 説明の詳しさと支援量は上記の適性規則で調整する。
+
+## 3. Part 5の解き方
+- 対象分野に適した解法を番号付きで示す。
+- どこを見るか、何を判断するか、選択肢をどう比較するか、文全体でどう確認するかを具体化する。
+- よくある誤りと、迷ったときの判断基準も示す。
+
+## 4. 解説付き例題
+- 優先分野ごとに例題を1問、合計1～2問だけ作る。
+- 問題、選択肢、正解、各手順でどこを見るか、誤答選択肢が不適切な理由まで直後に示す。
+- これは理解用の例題であり、末尾の演習問題とは重複させない。
+
+## 5. 約20分の進め方
+- 要点確認、例題、末尾の10問、誤答確認へ配分する時間を示す。
+- 動機づけ、能動性、学習制約に応じた取り組み方を具体化する。
+
+## 6. 学習後の確認
+- 本人が確認できる到達基準を2～3個示す。
+- 未確認事項がある場合だけ、断定を避けて簡潔に記す。
+
+本文は日本語で、見出し、短い段落、番号付き手順、表を適宜用い、約800～1200字を目安にする。
+「診断結果を説明するレポート」ではなく、「今すぐ学べる個別教材」を中心にする。
+
+本文では上記の解説付き例題以外に、未解答の問題や課題を作成しない。
+採点対象となる練習問題はプログラムが保存済み問題バンクから末尾に追加する。
 事前テストから抽出した弱点タグは {json.dumps(weakness_tags, ensure_ascii=False)}。
 誤答傾向と対話診断に合うPart 5の問題IDを、重複なしで10件選ぶ。
 誤答と同じ文法・語彙上のつまずきを練習できる問題を優先する。
@@ -179,7 +290,12 @@ JSONで {{"report":"Markdown本文","next_questions":["確認質問"],
     selected, metadata = select_practice(
         result, questions, [question["id"] for question in candidate_questions]
     )
-    practice = build_practice_section(selected, str(result.get("practice_reason", "")))
+    guided_explanations = generate_guided_explanations(result["report"], selected)
+    practice = build_practice_section(
+        selected,
+        str(result.get("practice_reason", "")),
+        guided_explanations,
+    )
     full_report = result["report"].rstrip() + "\n\n" + practice
     print(full_report)
     session["report"] = full_report
@@ -188,6 +304,7 @@ JSONで {{"report":"Markdown本文","next_questions":["確認質問"],
     session["strategy_rationale"] = result.get("strategy_rationale", "")
     session["selected_problem_ids"] = [q["id"] for q in selected]
     session["selected_practice_groups"] = metadata
+    session["practice_guided_explanations"] = guided_explanations
     write_json(session_file, session)
 
 

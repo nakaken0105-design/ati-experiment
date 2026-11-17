@@ -16,6 +16,7 @@ from learner_graph import gemini_json, read_json, write_json
 from pretest_integration import enriched_pretest_result, normalize_participant_id
 from report import (
     build_practice_section,
+    generate_guided_explanations,
     load_practice_bank,
     part5_candidates,
     select_practice,
@@ -42,6 +43,7 @@ def blank_state() -> dict:
         "closing_pending": False,
         "report": None,
         "selected_problem_ids": [],
+        "practice_guided_explanations": {},
         "past_diagnoses": [],
     }
 
@@ -235,12 +237,38 @@ def generate_report(data: dict) -> str:
         for question in candidates
     ]
     prompt = f"""あなたは一般的なGemini学習アシスタントです。
-事前テスト結果と通常の会話履歴を直接読んで、本人向けのTOEIC Part 5学習提案を作ってください。
+事前テスト結果と通常の会話履歴を直接読み、本人がそのまま学習に使えるTOEIC Part 5教材を作ってください。
+特定の診断理論、固定された適性軸、学習者グラフ、規則ベースの処遇選択は使用せず、通常のGeminiとして自由に判断してください。
 
 事前テストは20問だけなので能力全般を断定しないでください。観測された正誤と本人の発言を区別してください。
-本文には練習問題を直接書かないでください。問題はプログラムが末尾へ追加します。
-構成は「事前テストと会話から分かったこと」「おすすめの学習方法」「本人が選べる次の3ステップ」
-「まだ確認できていないこと」としてください。
+
+【Markdown本文の構成】
+## 1. 今回の学習目標
+- 誤答傾向から優先分野を1～2個に絞り、学習後に何ができるようになるかを示す。
+
+## 2. この分野の要点
+- 教科書・参考書のように、用語、基本規則、文中での役割、見分ける根拠を説明する。
+- 単なるおすすめや計画ではなく、実際に問題を解くために必要な内容を書く。
+
+## 3. Part 5の解き方
+- 対象分野の問題を解く標準的な手順を番号付きで示す。
+- よくある誤りと、迷ったときの判断基準も示す。
+
+## 4. 解説付き例題
+- 優先分野ごとに例題を1問、合計1～2問だけ作る。
+- 問題、選択肢、正解、解法手順、誤答選択肢が不適切な理由を直後に示す。
+- これは理解用の例題であり、末尾の演習問題とは重複させない。
+
+## 5. 約20分の進め方
+- 要点確認、例題、末尾の10問、誤答確認への標準的な時間配分を示す。
+
+## 6. 学習後の確認
+- 本人が確認できる到達基準を2～3個示す。
+- まだ確認できていないことがあれば簡潔に記す。
+
+本文は日本語で、見出し、短い段落、番号付き手順、表を適宜用い、約800～1200字を目安にしてください。
+本文では上記の解説付き例題以外に、未解答の問題や課題を作成しないでください。
+採点対象となる練習問題はプログラムが保存済み問題バンクから末尾に追加します。
 
 事前テスト結果:
 {json.dumps(pretest, ensure_ascii=False)}
@@ -251,7 +279,7 @@ def generate_report(data: dict) -> str:
 事前テストから抽出した弱点タグ:
 {json.dumps(weakness_tags, ensure_ascii=False)}
 
-同じ問題バンクからPart 5を重複なしで10問選んでください:
+同じ保存済み問題バンクからPart 5を重複なしで10問選んでください:
 {json.dumps(catalog, ensure_ascii=False)}
 
 事前テストの範囲・難易度別結果を参照し、誤答傾向と既有知識に合う問題を選んでください。
@@ -265,8 +293,14 @@ JSONのみ返してください:
     selected, _ = select_practice(
         result, questions, [question["id"] for question in candidates]
     )
-    practice = build_practice_section(selected, str(result.get("practice_reason", "")))
+    guided_explanations = generate_guided_explanations(result["report"], selected)
+    practice = build_practice_section(
+        selected,
+        str(result.get("practice_reason", "")),
+        guided_explanations,
+    )
     data["selected_problem_ids"] = [question["id"] for question in selected]
+    data["practice_guided_explanations"] = guided_explanations
     data["report"] = result["report"].rstrip() + "\n\n" + practice
     save_state(data)
     return data["report"]
