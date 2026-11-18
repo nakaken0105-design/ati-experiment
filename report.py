@@ -77,7 +77,11 @@ def select_practice(result: dict, questions: list[dict],
     return selected, {"part5_ids": ids5}
 
 
-def generate_guided_explanations(lesson: str, selected: list[dict]) -> dict[str, dict]:
+def generate_guided_explanations(
+    lesson: str,
+    selected: list[dict],
+    adaptation_context: dict | None = None,
+) -> dict[str, dict]:
     """教材本文の解法手順を、選択済み問題ごとの解説へ適用する。"""
     question_data = [
         {
@@ -91,14 +95,34 @@ def generate_guided_explanations(lesson: str, selected: list[dict]) -> dict[str,
         }
         for question in selected
     ]
+    adaptive_instruction = ""
+    if adaptation_context:
+        adaptive_instruction = f"""
+これは適応的質問型の演習解説です。以下の適性・処遇情報を、各問題の解説方法へ明示的に反映してください。
+適性・処遇情報:
+{json.dumps(adaptation_context, ensure_ascii=False)}
+
+必須の適応規則:
+- PRIOR_KNOWLEDGEが初学・基礎なら、前提規則を補い、3～4段階の省略しない手順にする。
+- PRIOR_KNOWLEDGEが中級・熟達なら、既知の説明を繰り返さず、短時間で見る箇所、例外、誤答の切り分けを示す。
+- MOTIVATIONが低・揺れなら、1問ごとの達成可能な小目標と、最初に実行する1動作をsupport_noteに示す。
+- MOTIVATIONが中・高なら、到達基準や時間目標をsupport_noteに示す。
+- DIALOGUE_AGENCYが受動的なら、順番を固定したチェックリスト型のstepsにする。
+- DIALOGUE_AGENCYが能動的なら、根拠を自分の言葉で説明する問いをself_checkに示す。
+- CONSTRAINTSが強ければ、短時間で優先して見る箇所をsupport_noteに示す。
+根拠が不明な軸については推測で適応させないでください。同じ定型文を10問へ繰り返さず、問題内容に対応させてください。
+"""
     prompt = f"""次のTOEIC Part 5教材で説明した解法を、10問の演習問題へ適用してください。
 保存済みのanswerとoriginal_explanationを正しい根拠として扱い、正解を変更しないでください。
 教材で説明していない別の解法を新たに中心にせず、教材内の用語と手順を使ってください。
+{adaptive_instruction}
 
 各問題について以下を作成してください。
 - steps: どこを見て何を判断するかを、教材の解法順に2～4段階で示す
 - key_point: 正解を決める最も重要な根拠を1～2文で示す
 - common_trap: この問題で起こりやすい誤りを1文で示す
+- support_note: 適性・処遇情報がある場合、その学習者向けの具体的な取り組み方を1～2文で示す。情報がなければ空文字
+- self_check: 適性・処遇情報がある場合、解いた後の自己確認を1文で示す。情報がなければ空文字
 
 教材本文:
 {lesson}
@@ -108,7 +132,8 @@ def generate_guided_explanations(lesson: str, selected: list[dict]) -> dict[str,
 
 JSONのみ返してください:
 {{"explanations":[{{"id":"問題ID","steps":["手順1","手順2"],
-"key_point":"判断の決め手","common_trap":"注意点"}}]}}
+"key_point":"判断の決め手","common_trap":"注意点",
+"support_note":"個別の進め方","self_check":"自己確認"}}]}}
 """
     try:
         result = gemini_json(prompt)
@@ -130,6 +155,8 @@ JSONのみ返してください:
             if isinstance(steps, list) else [],
             "key_point": str(item.get("key_point", "")).strip(),
             "common_trap": str(item.get("common_trap", "")).strip(),
+            "support_note": str(item.get("support_note", "")).strip(),
+            "self_check": str(item.get("self_check", "")).strip(),
         }
     return explanations
 
@@ -161,21 +188,28 @@ def build_practice_section(selected: list[dict], reason: str,
         lines.extend([
             f"### 問{number}の解答", "",
             f"正解：({chr(64 + answer)}) {question['choices'][answer - 1]}",
-            "", question["explanation"], "",
+            "",
         ])
         guided = guided_explanations.get(str(question["id"]), {})
         steps = guided.get("steps", []) if isinstance(guided, dict) else []
         if steps:
-            lines.extend(["#### 上の解法手順に沿った解説", ""])
+            lines.extend(["#### この教材の解き方に沿った解説", ""])
             for step_number, step in enumerate(steps, 1):
                 lines.append(f"{step_number}. {step}")
             key_point = str(guided.get("key_point", "")).strip()
             common_trap = str(guided.get("common_trap", "")).strip()
+            support_note = str(guided.get("support_note", "")).strip()
+            self_check = str(guided.get("self_check", "")).strip()
             if key_point:
                 lines.extend(["", f"**判断の決め手：** {key_point}"])
             if common_trap:
                 lines.extend(["", f"**注意する誤り：** {common_trap}"])
+            if support_note:
+                lines.extend(["", f"**あなた向けの進め方：** {support_note}"])
+            if self_check:
+                lines.extend(["", f"**解いた後の自己確認：** {self_check}"])
             lines.append("")
+        lines.extend(["#### 保存済み問題の参考解説", "", question["explanation"], ""])
     lines.extend([
         "## 20分学習の完了チェック", "",
         "- 解いた問題数：___ / 10",
@@ -290,7 +324,22 @@ JSONで {{"report":"Markdown本文","next_questions":["確認質問"],
     selected, metadata = select_practice(
         result, questions, [question["id"] for question in candidate_questions]
     )
-    guided_explanations = generate_guided_explanations(result["report"], selected)
+    adaptation_context = {
+        "profile_and_constraints": session.get("profile", {}),
+        "latest_state": session.get("latest_state", {}),
+        "coaching_decisions": [
+            node for node in relevant
+            if "lg:CoachingDecision" in (
+                [node.get("@type")] if isinstance(node.get("@type"), str)
+                else (node.get("@type") or [])
+            )
+        ][-5:],
+        "recommended_strategy": result.get("recommended_strategy", ""),
+        "strategy_rationale": result.get("strategy_rationale", ""),
+    }
+    guided_explanations = generate_guided_explanations(
+        result["report"], selected, adaptation_context
+    )
     practice = build_practice_section(
         selected,
         str(result.get("practice_reason", "")),
@@ -305,6 +354,7 @@ JSONで {{"report":"Markdown本文","next_questions":["確認質問"],
     session["selected_problem_ids"] = [q["id"] for q in selected]
     session["selected_practice_groups"] = metadata
     session["practice_guided_explanations"] = guided_explanations
+    session["practice_adaptation_context"] = adaptation_context
     write_json(session_file, session)
 
 
