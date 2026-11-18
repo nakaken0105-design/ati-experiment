@@ -25,7 +25,6 @@ from learner_graph import (
 )
 
 PROFILE_FIELDS = {
-    "name": "名前または呼び名",
     "domain": "学習分野",
     "goal": "なぜ、いつまでに、どのレベルまで学びたいか",
     "prior_experience": "経験期間と既習内容",
@@ -36,7 +35,7 @@ PROFILE_FIELDS = {
     "frequency_per_week": "週あたりの学習回数",
     "resources": "利用できる教材・デバイス・支援者",
 }
-REQUIRED_PROFILE_FIELDS = {"name", "domain", "goal", "prior_experience", "stumbling_blocks"}
+REQUIRED_PROFILE_FIELDS = {"domain", "goal", "prior_experience", "stumbling_blocks"}
 EXERCISE_PHRASES = (
     "解いてください", "解いてみて", "正解を選", "選択肢から",
     "穴埋め", "クイズ", "練習問題", "例題", "次の英文", "次の問題",
@@ -95,6 +94,7 @@ def llm_call(prompt: str, generator: Callable[[str], dict] = gemini_json) -> dic
 def choose_profile_turn(profile: dict, history: list[dict], generator=gemini_json) -> dict:
     turn = llm_call(f"""あなたはGPTCoach型の支持的な学習コーチです。Openingフェーズで、
 自然な会話を通じて目標・文脈・既有知識・制約を確認してください。
+名前、氏名、ニックネーム、呼び名は質問しないでください。診断に必要な情報を優先してください。
 項目: {json.dumps(PROFILE_FIELDS, ensure_ascii=False)}
 必須項目: {json.dumps(sorted(REQUIRED_PROFILE_FIELDS), ensure_ascii=False)}
 確定済み: {json.dumps(profile, ensure_ascii=False)}
@@ -109,9 +109,27 @@ JSONのみ:
 学習者にその場で問題を解くよう求めない。演習は最終レポートでのみ提示する。
 質問数を増減させず、{OPENING_TURNS}問の中で未確認情報を優先する。
 最後の回答を読み取った後は、履歴から分かる項目をprofile_updatesへ可能な範囲で反映する。""", generator)
-    return enforce_diagnostic_only(
+    turn = enforce_diagnostic_only(
         turn, "これまでの学習経験と、難しいと感じている点を言葉で教えてください。"
     )
+    question = str(turn.get("question", ""))
+    if (turn.get("target_field") == "name"
+            or any(word in question for word in ("名前", "ニックネーム", "呼び名"))):
+        target = next(
+            (key for key in ("goal", "prior_experience", "stumbling_blocks",
+                             "time_per_session", "frequency_per_week")
+             if key not in profile),
+            "stumbling_blocks",
+        )
+        turn["target_field"] = target
+        turn["question"] = {
+            "goal": "TOEIC Part 5の学習で、いつまでに何ができるようになりたいですか？",
+            "prior_experience": "これまでのTOEIC学習期間と、学習済みの内容を教えてください。",
+            "stumbling_blocks": "Part 5で特に難しいと感じる内容や場面を教えてください。",
+            "time_per_session": "1回の学習に使える時間はどのくらいですか？",
+            "frequency_per_week": "1週間に何回程度なら学習できそうですか？",
+        }[target]
+    return turn
 
 
 def collect_profile(generator=gemini_json) -> tuple[dict, list[dict]] | None:
@@ -234,13 +252,15 @@ def diagnosis_complete(state: dict, completed_turns: int) -> bool:
 
 
 def generate_turn(profile: dict, dialogue: list[dict], state: dict, strategy: dict,
-                  turn_number: int, generator=gemini_json) -> dict:
+                  turn_number: int, generator=gemini_json,
+                  pretest: dict | None = None) -> dict:
     """GPTCoachの応答生成器に相当。選ばれた戦略を忠実に実行する。"""
     turn = llm_call(f"""あなたは支持的な学習コーチです。
 プロフィール: {json.dumps(profile, ensure_ascii=False)}
 対話履歴: {json.dumps(dialogue, ensure_ascii=False)}
 状態推定: {json.dumps(state, ensure_ascii=False)}
 今回の戦略: {json.dumps(strategy, ensure_ascii=False)}
+事前テスト結果: {json.dumps(pretest or {}, ensure_ascii=False)}
 現在のBodyターン: {turn_number}
 Bodyは{MAX_BODY_TURNS}問固定であり、途中終了を判定せず、未確認または根拠の弱い適性を優先する。
 JSONのみ返す:
@@ -251,6 +271,8 @@ JSONのみ返す:
 Bodyでは「次に何をするか」「何問解くか」「どの教材を使うか」などの行動計画を繰り返し確認しない。
 行動計画の最終確認はClosingの1回だけにする。時間・頻度・期限がプロフィールにあれば聞き直さない。
 同じ内容を言い換えただけの「～という理解で合っていますか」を連続して出さない。
+事前テストの誤答理由は必須質問ではない。既有知識の推定に追加情報が必要で、
+知識不足・読み違い・時間不足などを区別する診断価値が高い場合だけ尋ねる。
 対話中は診断情報の収集だけを行う。知識確認のためであっても、問題、クイズ、穴埋め、
 例題、英文の正誤判定、練習課題を提示して解答を求めない。「この問題を解いてください」
 という提案もしない。演習問題は対話完了後の最終レポートでのみ提示する。""", generator)
@@ -281,8 +303,9 @@ def main() -> None:
         print("対話を終了しました。")
         return
     profile, opening_history = collected
+    profile.setdefault("name", "学習者")
     deadline = "" if profile["deadline"] in {"未定", "未確認", "分からない"} else str(profile["deadline"])
-    graph = new_graph(str(profile["name"]), str(profile["domain"]), str(profile["goal"]),
+    graph = new_graph(str(profile.get("name", "学習者")), str(profile["domain"]), str(profile["goal"]),
                       deadline, str(profile["time_per_session"]),
                       parse_frequency(profile["frequency_per_week"]))
     for item in opening_history:

@@ -44,7 +44,6 @@ from learner_store import (
 from pretest_integration import (
     enriched_pretest_result,
     normalize_participant_id,
-    pretest_reflection_question,
 )
 
 PORTAL_METHOD_LABEL = str(st.session_state.get("experiment_method_label", "A"))
@@ -59,7 +58,7 @@ def initial_state() -> dict:
         "phase": "Opening",
         # 今回の実験では事前テストも学習教材もTOEIC Part 5に限定する。
         # Openingで学習分野を改めて質問しないよう、最初から確定情報とする。
-        "profile": {"domain": DIAGNOSIS_DOMAIN},
+        "profile": {"name": "学習者", "domain": DIAGNOSIS_DOMAIN},
         "profile_history": [],
         "dialogue": [],
         "historical_dialogue": [],
@@ -84,6 +83,7 @@ def state() -> dict:
         st.session_state.coach = initial_state()
     # 更新前に開始したStreamlitセッションとの互換性を保つ。
     st.session_state.coach.setdefault("opening_turn", 0)
+    st.session_state.coach.setdefault("profile", {}).setdefault("name", "学習者")
     return st.session_state.coach
 
 
@@ -310,13 +310,7 @@ def start_body() -> None:
     data["phase"] = "Body"
     data["pending"] = None
     add_message("assistant", "プロフィールを確認できました。現在の適性に合う支援方法を一緒に探します。")
-    reflection_question = pretest_reflection_question(pretest)
-    if reflection_question:
-        add_message("assistant", reflection_question)
-        data["pending"] = {"kind": "pretest_reflection", "question": reflection_question}
-        save_runtime(data)
-    else:
-        generate_body_turn()
+    generate_body_turn()
 
 
 def generate_body_turn() -> None:
@@ -331,8 +325,10 @@ def generate_body_turn() -> None:
     strategy = select_strategy(data["latest_state"])
     strategy = rebalance_strategy(data["latest_state"], strategy, data["dialogue"])
     turn_number = data["body_turn"] + 1
-    turn = generate_turn(data["profile"], context, data["latest_state"],
-                         strategy, turn_number)
+    turn = generate_turn(
+        data["profile"], context, data["latest_state"], strategy, turn_number,
+        pretest=data.get("pretest_result"),
+    )
     message = str(turn.get("message", "")).strip()
     if message:
         add_message("assistant", message)
@@ -472,13 +468,7 @@ def resume_learner(learner_id: str, participant_id: str = "") -> None:
     }]
     st.session_state.coach = data
     save_runtime(data)
-    reflection_question = pretest_reflection_question(pretest_result)
-    if reflection_question and not pretest_result.get("reflection_answer"):
-        add_message("assistant", reflection_question)
-        data["pending"] = {"kind": "pretest_reflection", "question": reflection_question}
-        save_runtime(data)
-    else:
-        generate_body_turn()
+    generate_body_turn()
 
 
 EXPERIMENT_MODE = bool(st.session_state.get("experiment_mode"))
