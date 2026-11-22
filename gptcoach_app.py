@@ -10,6 +10,7 @@ import cloud_store
 import coverage
 import experiment_flow
 import learner_graph
+import learning_material_ui
 import report
 from coaching_config import (
     CLOSING_TURNS,
@@ -73,6 +74,14 @@ def initial_state() -> dict:
         "session_file": None,
         "reports": [],
         "report": None,
+        "lesson_report": None,
+        "selected_problem_ids": [],
+        "practice_reason": "",
+        "practice_guided_explanations": {},
+        "material_page": "lesson",
+        "practice_answers": {},
+        "practice_score": 0,
+        "practice_submitted": False,
         "participant_id": "",
         "pretest_result": None,
     }
@@ -84,6 +93,13 @@ def state() -> dict:
     # 更新前に開始したStreamlitセッションとの互換性を保つ。
     st.session_state.coach.setdefault("opening_turn", 0)
     st.session_state.coach.setdefault("profile", {}).setdefault("name", "学習者")
+    for key, default in (
+        ("lesson_report", None), ("selected_problem_ids", []),
+        ("practice_reason", ""), ("practice_guided_explanations", {}),
+        ("material_page", "lesson"), ("practice_answers", {}),
+        ("practice_score", 0), ("practice_submitted", False),
+    ):
+        st.session_state.coach.setdefault(key, default)
     return st.session_state.coach
 
 
@@ -106,6 +122,14 @@ def save_runtime(data: dict) -> None:
             data["graph"].get("metadata", {}).get("session") if data["graph"] else None
         ),
         "report": data["report"],
+        "lesson_report": data["lesson_report"],
+        "selected_problem_ids": data["selected_problem_ids"],
+        "practice_reason": data["practice_reason"],
+        "practice_guided_explanations": data["practice_guided_explanations"],
+        "material_page": data["material_page"],
+        "practice_answers": data["practice_answers"],
+        "practice_score": data["practice_score"],
+        "practice_submitted": data["practice_submitted"],
         "reports": data["reports"],
         "participant_id": data["participant_id"],
         "pretest_result": data["pretest_result"],
@@ -352,7 +376,8 @@ def start_closing() -> None:
 対話中に問題、クイズ、例題、練習課題を提示しない。演習は最終レポートでのみ提示する。
 既有知識、動機づけ、対話の能動性、学習制約について、対話から得た推定を一度に要約する。
 断定せず、観測できた内容と推定を区別する。確認質問はClosingのこの1回だけとする。
-JSONのみ: {{"message":"4項目を含む簡潔な診断要約",
+要約は、既有知識・動機づけ・対話の能動性・学習制約を、それぞれ独立したMarkdownの箇条書きとして改行して示す。
+JSONのみ: {{"message":"4項目を「- 既有知識：...」の形式で改行した簡潔な診断要約",
 "question":"以上のまとめで異なる点や補足したい点があれば教えてください、という確認質問"}}""")
     closing = enforce_diagnostic_only(
         closing,
@@ -430,8 +455,36 @@ def accept_answer(answer: str) -> None:
         })
         data["phase"] = "Complete"
         data["pending"] = None
-        add_message("assistant", "ありがとうございます。対話内容を保存しました。分析とレポートへ進めます。")
+        add_message(
+            "assistant",
+            "ありがとうございます。\n\n対話が終了しました。学習提案を自動で作成します。",
+        )
         save_runtime(data)
+        generate_learning_report(data)
+
+
+def generate_learning_report(data: dict) -> None:
+    """Closing直後に分析と教材生成を実行し、画面表示用の状態へ同期する。"""
+    if not data.get("graph_file") or not data.get("session_file"):
+        raise RuntimeError("対話記録が準備できていません。")
+    coverage.main(data["graph_file"])
+    data["graph"] = read_json(data["graph_file"])
+    report.main(data["graph_file"], data["session_file"])
+    saved = read_json(data["session_file"], {})
+    if not saved.get("report"):
+        raise RuntimeError("学習提案を生成できませんでした。")
+    for key in (
+        "report", "lesson_report", "selected_problem_ids", "practice_reason",
+        "practice_guided_explanations", "material_page", "practice_answers",
+        "practice_score", "practice_submitted",
+    ):
+        if key in saved:
+            data[key] = saved[key]
+    add_message(
+        "assistant",
+        "学習提案を作成しました。\n\n「学習提案」タブから、解説を順番に確認してください。",
+    )
+    save_runtime(data)
 
 
 def resume_learner(learner_id: str, participant_id: str = "") -> None:
@@ -548,7 +601,7 @@ chat_tab, report_tab, graph_tab = st.tabs(["対話", "学習提案", "記録"])
 with chat_tab:
     for message in data["messages"]:
         with st.chat_message(message["role"]):
-            st.write(message["content"])
+            st.markdown(message["content"])
     if not data["started"]:
         if st.button("学習対話を開始", type="primary", use_container_width=True):
             if not data.get("pretest_result"):
@@ -626,30 +679,38 @@ with report_tab:
             except Exception as exc:
                 st.error(f"分析できませんでした: {exc}")
         report_button_label = "学習提案を作成" if EXPERIMENT_MODE else "ATIレポートを生成"
-        if st.button(report_button_label, type="primary", use_container_width=True):
+        if not data.get("report") and st.button(
+            report_button_label, type="primary", use_container_width=True
+        ):
             try:
                 with st.spinner("学習提案を作成しています…"):
-                    if EXPERIMENT_MODE:
-                        coverage.main(data["graph_file"])
-                        data["graph"] = read_json(data["graph_file"])
-                    report.main(data["graph_file"], data["session_file"])
-                saved = read_json(data["session_file"], {})
-                data["report"] = saved.get("report")
-                save_runtime(data)
+                    generate_learning_report(data)
                 st.success("レポートを生成しました。")
+                st.rerun()
             except Exception as exc:
                 st.error(f"レポートを生成できませんでした: {exc}")
         saved = read_json(data["session_file"], {})
-        if saved.get("report"):
-            st.markdown(saved["report"])
-            st.download_button("レポートをダウンロード", saved["report"],
-                               "ati-coaching-report.md", "text/markdown")
-            if EXPERIMENT_MODE and st.button(
-                "次のステップへ", type="primary", use_container_width=True,
-                key="adaptive_experiment_next",
-            ):
-                experiment_flow.advance(PORTAL_PARTICIPANT_ID, PORTAL_STAGE)
-                st.rerun()
+        if data.get("report") or saved.get("report"):
+            if not data.get("report"):
+                for key in (
+                    "report", "lesson_report", "selected_problem_ids", "practice_reason",
+                    "practice_guided_explanations", "material_page", "practice_answers",
+                    "practice_score", "practice_submitted",
+                ):
+                    if key in saved:
+                        data[key] = saved[key]
+            next_callback = None
+            if EXPERIMENT_MODE:
+                next_callback = lambda: experiment_flow.advance(
+                    PORTAL_PARTICIPANT_ID, PORTAL_STAGE
+                )
+            learning_material_ui.render_learning_material(
+                data,
+                save_runtime,
+                f"adaptive_{PORTAL_PARTICIPANT_ID}_{PORTAL_STAGE}",
+                "ati-coaching-report.md",
+                next_callback,
+            )
         reports = saved.get("reports", [])
         if reports:
             with st.expander(f"過去のレポート（{len(reports)}件）"):

@@ -348,13 +348,19 @@ JSONで {{"report":"Markdown本文","next_questions":["確認質問"],
     full_report = result["report"].rstrip() + "\n\n" + practice
     print(full_report)
     session["report"] = full_report
+    session["lesson_report"] = result["report"].rstrip()
     session["next_questions"] = result.get("next_questions", [])
     session["recommended_strategy"] = result.get("recommended_strategy", "")
     session["strategy_rationale"] = result.get("strategy_rationale", "")
     session["selected_problem_ids"] = [q["id"] for q in selected]
+    session["practice_reason"] = str(result.get("practice_reason", ""))
     session["selected_practice_groups"] = metadata
     session["practice_guided_explanations"] = guided_explanations
     session["practice_adaptation_context"] = adaptation_context
+    session["material_page"] = "lesson"
+    session["practice_answers"] = {}
+    session["practice_score"] = 0
+    session["practice_submitted"] = False
     write_json(session_file, session)
 
 

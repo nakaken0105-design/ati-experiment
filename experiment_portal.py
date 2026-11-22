@@ -120,11 +120,13 @@ elif stage in {"posttest1", "posttest2"}:
     form_label = flow.posttest_label(form)
     st.session_state.experiment_posttest_form = form
     run_app("scordia_posttest_app.py")
-elif stage == "survey":
+elif stage in {"survey1", "survey2"}:
+    position = 1 if stage == "survey1" else 2
+    st.session_state.experiment_survey_position = position
     run_app("post_experiment_survey.py")
 else:
     st.set_page_config(page_title="実験完了", page_icon="✅", layout="centered")
     st.title("✅ 実験は完了しました")
-    st.success("事前テスト、手法A・B、事後テストα・β、アンケートをすべて保存しました。")
+    st.success("お疲れさまでした。すべてのテストとアンケートが終了しました。")
     st.write(f"参加者ID：`{participant_id}`")
     st.info("この画面を研究担当者に見せてから、ブラウザを閉じてください。")

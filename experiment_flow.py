@@ -14,8 +14,8 @@ import cloud_store
 BASE_DIR = Path(__file__).resolve().parent
 RECORDS_DIR = BASE_DIR / "experiment_records"
 STAGES = (
-    "pretest", "condition1", "posttest1", "condition2", "posttest2",
-    "survey", "complete",
+    "pretest", "condition1", "posttest1", "survey1",
+    "condition2", "posttest2", "survey2", "complete",
 )
 SEQUENCES = (
     {"conditions": ["adaptive", "gemini"], "posttests": ["alpha", "beta"]},
@@ -43,6 +43,8 @@ def load_progress(participant_id: str) -> dict | None:
     remote = cloud_store.get("experiment_progress", participant_id, "progress")
     if remote:
         progress = remote
+        if progress.get("stage") == "survey":
+            progress["stage"] = "survey2"
         sequence = progress.get("sequence", {})
         posttests = sequence.get("posttests", [])
         sequence["posttests"] = [
@@ -52,6 +54,8 @@ def load_progress(participant_id: str) -> dict | None:
     path = progress_path(participant_id)
     try:
         progress = json.loads(path.read_text(encoding="utf-8"))
+        if progress.get("stage") == "survey":
+            progress["stage"] = "survey2"
         sequence = progress.get("sequence", {})
         posttests = sequence.get("posttests", [])
         sequence["posttests"] = [

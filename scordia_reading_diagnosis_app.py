@@ -209,6 +209,7 @@ existing_records = participant_records(participant_id)
 if existing_records and st.session_state.get("scordia_result_participant") != participant_id:
     latest = existing_records[0]
     st.success(f"参加者ID `{participant_id}` の事前テストは完了しています。")
+    st.info("お疲れさまでした。事前テストは終了です。")
     st.write(f"得点：{latest.get('score', 0)} / {latest.get('total', PART5_QUESTION_COUNT)}")
     st.write("重複受験を防ぐため、このIDでは再受験できません。")
     if EXPERIMENT_MODE and st.button("次のステップへ", type="primary", use_container_width=True):
@@ -288,6 +289,7 @@ if submitted:
 result = st.session_state.scordia_result
 if result:
     st.header("診断結果")
+    st.info("お疲れさまでした。事前テストは終了です。")
     col1, col2, col3 = st.columns(3)
     col1.metric("正答数", f"{result['score']} / {result['total']}")
     col2.metric("正答率", f"{result['rate']:.0%}")

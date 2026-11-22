@@ -12,6 +12,7 @@ import streamlit as st
 import cloud_store
 import experiment_flow
 import learner_graph
+import learning_material_ui
 from learner_graph import gemini_json, read_json, write_json
 from pretest_integration import enriched_pretest_result, normalize_participant_id
 from report import (
@@ -42,8 +43,14 @@ def blank_state() -> dict:
         "pending_question": None,
         "closing_pending": False,
         "report": None,
+        "lesson_report": None,
         "selected_problem_ids": [],
+        "practice_reason": "",
         "practice_guided_explanations": {},
+        "material_page": "lesson",
+        "practice_answers": {},
+        "practice_score": 0,
+        "practice_submitted": False,
         "past_diagnoses": [],
     }
 
@@ -51,6 +58,8 @@ def blank_state() -> dict:
 def state() -> dict:
     if "gemini_baseline" not in st.session_state:
         st.session_state.gemini_baseline = blank_state()
+    for key, default in blank_state().items():
+        st.session_state.gemini_baseline.setdefault(key, default)
     return st.session_state.gemini_baseline
 
 
@@ -171,7 +180,13 @@ def finish_dialogue(data: dict) -> None:
     data["closing_pending"] = False
     data["messages"].append({
         "role": "assistant",
-        "content": "ありがとうございます。会話内容を保存しました。レポート画面から学習提案を作成できます。",
+        "content": "ありがとうございます。\n\n対話が終了しました。学習提案を自動で作成します。",
+    })
+    save_state(data)
+    generate_report(data)
+    data["messages"].append({
+        "role": "assistant",
+        "content": "学習提案を作成しました。\n\n「学習提案」タブから、解説を順番に確認してください。",
     })
     save_state(data)
 
@@ -181,7 +196,8 @@ def start_closing(data: dict) -> None:
     prompt = f"""あなたは一般的なGemini学習アシスタントです。
 次のTOEIC Part 5に関する会話を簡潔に振り返り、把握した学習状況をまとめてください。
 特定の診断理論、固定された適性軸、学習者グラフ、ATI処遇規則は使用しないでください。
-観測した発言と推測を混同せず、最後に内容の相違点や補足を1回だけ尋ねてください。
+観測した発言と推測を混同せず、要約の各項目はMarkdownの箇条書きとして改行してください。
+最後に内容の相違点や補足を1回だけ尋ねてください。
 問題、クイズ、練習課題は提示しないでください。
 
 会話履歴:
@@ -300,8 +316,14 @@ JSONのみ返してください:
         guided_explanations,
     )
     data["selected_problem_ids"] = [question["id"] for question in selected]
+    data["lesson_report"] = result["report"].rstrip()
+    data["practice_reason"] = str(result.get("practice_reason", ""))
     data["practice_guided_explanations"] = guided_explanations
     data["report"] = result["report"].rstrip() + "\n\n" + practice
+    data["material_page"] = "lesson"
+    data["practice_answers"] = {}
+    data["practice_score"] = 0
+    data["practice_submitted"] = False
     save_state(data)
     return data["report"]
 
@@ -389,7 +411,7 @@ chat_tab, report_tab, history_tab = st.tabs(["対話", "学習提案", "記録"]
 with chat_tab:
     for message in data["messages"]:
         with st.chat_message(message["role"]):
-            st.write(message["content"])
+            st.markdown(message["content"])
 
     if not data["started"]:
         if st.button("対話を開始", type="primary", use_container_width=True):
@@ -440,7 +462,9 @@ with chat_tab:
 with report_tab:
     if not data["complete"]:
         st.info("先に対話を完了してください。")
-    elif st.button("学習提案を作成", type="primary", use_container_width=True):
+    elif not data.get("report") and st.button(
+        "学習提案を作成", type="primary", use_container_width=True
+    ):
         try:
             with st.spinner("学習提案と練習問題を作成しています…"):
                 generate_report(data)
@@ -448,19 +472,18 @@ with report_tab:
         except Exception as exc:
             st.error(f"学習提案を作成できませんでした: {exc}")
     if data.get("report"):
-        st.markdown(data["report"])
-        st.download_button(
-            "学習提案をダウンロード",
-            data["report"],
+        next_callback = None
+        if EXPERIMENT_MODE:
+            next_callback = lambda: experiment_flow.advance(
+                PORTAL_PARTICIPANT_ID, PORTAL_STAGE
+            )
+        learning_material_ui.render_learning_material(
+            data,
+            save_state,
+            f"gemini_{PORTAL_PARTICIPANT_ID}_{PORTAL_STAGE}",
             "gemini_learning_report.md",
-            "text/markdown",
+            next_callback,
         )
-        if EXPERIMENT_MODE and st.button(
-            "次のステップへ", type="primary", use_container_width=True,
-            key="gemini_experiment_next",
-        ):
-            experiment_flow.advance(PORTAL_PARTICIPANT_ID, PORTAL_STAGE)
-            st.rerun()
 
 with history_tab:
     past = data.get("past_diagnoses", [])

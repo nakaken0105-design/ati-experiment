@@ -187,6 +187,7 @@ if saved:
     st.success(
         f"参加者ID `{participant_id}` はフォーム{config['label']}を受験済みです。"
     )
+    st.info(f"お疲れさまでした。事後テスト{config['label']}は終了です。")
     st.write(f"保存済み得点：{record.get('score', 0)} / {record.get('total', QUESTION_COUNT)}")
     st.write("同一フォームの重複受験を防ぐため、再受験できません。")
     if EXPERIMENT_MODE and st.button("次のステップへ", type="primary", use_container_width=True):
@@ -231,6 +232,7 @@ if submitted:
             participant_id, config, source_urls, data.get("form_design", {}), result, elapsed
         )
         st.success(f"事後テスト{config['label']}を保存しました。")
+        st.info(f"お疲れさまでした。事後テスト{config['label']}は終了です。")
         st.write(f"得点：{result['score']} / {result['total']}")
         minutes, seconds = divmod(elapsed, 60)
         st.write(f"所要時間：{minutes}分{seconds}秒")
