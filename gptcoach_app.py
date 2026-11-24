@@ -274,14 +274,22 @@ def add_message(role: str, content: str) -> None:
     state()["messages"].append({"role": role, "content": content})
 
 
-def participant_facing_closing(message: str) -> str:
-    """Closingから内部の中核適性名を除き、自然な振り返りだけを表示する。"""
+def participant_facing_closing(message: object) -> str:
+    """中核適性名を除去し、各内容を必ず改行した箇条書きにする。"""
     labels = ("既有知識", "動機づけ", "対話の能動性", "学習制約")
-    cleaned_lines = []
-    for line in message.splitlines():
+    raw_items = message if isinstance(message, list) else [message]
+    raw = "\n".join(str(item).strip() for item in raw_items if str(item).strip())
+    # LLMが4項目を一行で返しても、内部項目名の直前で分割する。
+    raw = re.sub(
+        rf"\s+(?=(?:\*\*)?(?:{'|'.join(labels)})(?:\*\*)?\s*[：:])",
+        "\n",
+        raw,
+    )
+    items: list[str] = []
+    for line in raw.splitlines():
         cleaned = re.sub(
             rf"^(\s*(?:[-*•]|\d+[.)．])\s*)(?:\*\*)?(?:{'|'.join(labels)})(?:\*\*)?\s*[：:]\s*",
-            r"\1",
+            "",
             line,
         )
         cleaned = re.sub(
@@ -289,18 +297,21 @@ def participant_facing_closing(message: str) -> str:
             "",
             cleaned,
         )
-        cleaned_lines.append(cleaned)
-    result = "\n".join(cleaned_lines)
-    neutral_terms = {
-        "既有知識": "これまでの理解状況",
-        "動機づけ": "目標への取り組み方",
-        "対話の能動性": "対話中の質問や確認の様子",
-        "学習制約": "学習時の希望",
-        "中核適性": "学習状況",
-    }
-    for source, replacement in neutral_terms.items():
-        result = result.replace(source, replacement)
-    return result.strip()
+        neutral_terms = {
+            "既有知識": "これまでの理解状況",
+            "動機づけ": "目標への取り組み方",
+            "対話の能動性": "対話中の質問や確認の様子",
+            "学習制約": "学習時の希望",
+            "中核適性": "学習状況",
+            "ATI": "",
+        }
+        for source, replacement in neutral_terms.items():
+            cleaned = cleaned.replace(source, replacement)
+        cleaned = re.sub(r"^\s*(?:[-*•]|\d+[.)．])\s*", "", cleaned).strip()
+        # 一つの段落に複数内容が残った場合も、文末ごとに別行へ分ける。
+        sentences = re.split(r"(?<=[。！？!?])\s*", cleaned)
+        items.extend(sentence.strip() for sentence in sentences if sentence.strip())
+    return "\n\n".join(f"- {item}" for item in items)
 
 
 def generate_profile_turn() -> None:
@@ -408,14 +419,14 @@ def start_closing() -> None:
 断定せず、観測できた内容と推定を区別する。確認質問はClosingのこの1回だけとする。
 参加者には診断の内部構造を知らせない。要約内で「既有知識」「動機づけ」「対話の能動性」「学習制約」「中核適性」「ATI」という名称を使わない。
 どの内容がどの診断項目に対応するかを示す見出しやラベルも付けず、自然な振り返りをMarkdownの箇条書きとして改行して示す。
-JSONのみ: {{"message":"項目名や診断用語を付けない自然な箇条書きの振り返り",
+JSONのみ: {{"message":["項目名を付けない振り返り1","振り返り2","振り返り3","振り返り4"],
 "question":"以上のまとめで異なる点や補足したい点があれば教えてください、という確認質問"}}""")
     closing = enforce_diagnostic_only(
         closing,
         "以上のまとめで異なる点や補足したい点があれば教えてください。",
         allow_summary_confirmation=True,
     )
-    message = participant_facing_closing(str(closing.get("message", "")))
+    message = participant_facing_closing(closing.get("message", ""))
     question = str(closing.get("question") or "以上のまとめで異なる点や補足したい点があれば教えてください。").strip()
     if message:
         add_message("assistant", message)
