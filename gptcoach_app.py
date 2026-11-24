@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import re
 
 import streamlit as st
 
@@ -273,6 +274,35 @@ def add_message(role: str, content: str) -> None:
     state()["messages"].append({"role": role, "content": content})
 
 
+def participant_facing_closing(message: str) -> str:
+    """Closingから内部の中核適性名を除き、自然な振り返りだけを表示する。"""
+    labels = ("既有知識", "動機づけ", "対話の能動性", "学習制約")
+    cleaned_lines = []
+    for line in message.splitlines():
+        cleaned = re.sub(
+            rf"^(\s*(?:[-*•]|\d+[.)．])\s*)(?:\*\*)?(?:{'|'.join(labels)})(?:\*\*)?\s*[：:]\s*",
+            r"\1",
+            line,
+        )
+        cleaned = re.sub(
+            rf"^\s*(?:\*\*)?(?:{'|'.join(labels)})(?:\*\*)?\s*[：:]\s*",
+            "",
+            cleaned,
+        )
+        cleaned_lines.append(cleaned)
+    result = "\n".join(cleaned_lines)
+    neutral_terms = {
+        "既有知識": "これまでの理解状況",
+        "動機づけ": "目標への取り組み方",
+        "対話の能動性": "対話中の質問や確認の様子",
+        "学習制約": "学習時の希望",
+        "中核適性": "学習状況",
+    }
+    for source, replacement in neutral_terms.items():
+        result = result.replace(source, replacement)
+    return result.strip()
+
+
 def generate_profile_turn() -> None:
     data = state()
     # 旧版で作られた未開始状態からでも、診断対象を確実に固定する。
@@ -374,17 +404,18 @@ def start_closing() -> None:
 対話:{json.dumps(context, ensure_ascii=False)}
 最新の適性推定:{json.dumps(data['latest_state'], ensure_ascii=False)}
 対話中に問題、クイズ、例題、練習課題を提示しない。演習は最終レポートでのみ提示する。
-既有知識、動機づけ、対話の能動性、学習制約について、対話から得た推定を一度に要約する。
+内部では既有知識、動機づけ、対話の能動性、学習制約を考慮し、対話から得た内容を一度に要約する。
 断定せず、観測できた内容と推定を区別する。確認質問はClosingのこの1回だけとする。
-要約は、既有知識・動機づけ・対話の能動性・学習制約を、それぞれ独立したMarkdownの箇条書きとして改行して示す。
-JSONのみ: {{"message":"4項目を「- 既有知識：...」の形式で改行した簡潔な診断要約",
+参加者には診断の内部構造を知らせない。要約内で「既有知識」「動機づけ」「対話の能動性」「学習制約」「中核適性」「ATI」という名称を使わない。
+どの内容がどの診断項目に対応するかを示す見出しやラベルも付けず、自然な振り返りをMarkdownの箇条書きとして改行して示す。
+JSONのみ: {{"message":"項目名や診断用語を付けない自然な箇条書きの振り返り",
 "question":"以上のまとめで異なる点や補足したい点があれば教えてください、という確認質問"}}""")
     closing = enforce_diagnostic_only(
         closing,
         "以上のまとめで異なる点や補足したい点があれば教えてください。",
         allow_summary_confirmation=True,
     )
-    message = str(closing.get("message", "")).strip()
+    message = participant_facing_closing(str(closing.get("message", "")))
     question = str(closing.get("question") or "以上のまとめで異なる点や補足したい点があれば教えてください。").strip()
     if message:
         add_message("assistant", message)
