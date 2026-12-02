@@ -116,6 +116,7 @@
         "不定詞・動名詞",
         "人事"
       ],
+      "test_category": "準動詞・分詞",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 1,
@@ -143,6 +144,7 @@
         "文法",
         "品詞・語形"
       ],
+      "test_category": "品詞・語形",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 2,
@@ -170,6 +172,7 @@
         "文法",
         "前置詞"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 3,
@@ -198,6 +201,7 @@
         "接続詞",
         "時制"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 4,
@@ -224,6 +228,7 @@
       "tags": [
         "文法"
       ],
+      "test_category": "動詞",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 5,
@@ -250,6 +255,7 @@
       "tags": [
         "文法"
       ],
+      "test_category": "動詞",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 6,
@@ -277,6 +283,7 @@
         "文法",
         "品詞・語形"
       ],
+      "test_category": "品詞・語形",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 7,
@@ -303,6 +310,7 @@
       "tags": [
         "文法"
       ],
+      "test_category": "動詞",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 8,
@@ -329,6 +337,7 @@
       "tags": [
         "文法"
       ],
+      "test_category": "動詞",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 9,
@@ -357,6 +366,7 @@
         "関係詞",
         "代名詞・限定詞"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 10,
@@ -385,6 +395,7 @@
         "前置詞",
         "マーケティング"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 11,
@@ -412,6 +423,7 @@
         "文法",
         "品詞・語形"
       ],
+      "test_category": "品詞・語形",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 12,
@@ -438,6 +450,7 @@
       "tags": [
         "文法"
       ],
+      "test_category": "動詞",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 13,
@@ -466,6 +479,7 @@
         "定型表現・語法",
         "マーケティング"
       ],
+      "test_category": "動詞",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 14,
@@ -495,6 +509,7 @@
         "仮定法・条件節",
         "物流・貿易"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 15,
@@ -522,6 +537,7 @@
         "文法",
         "人事"
       ],
+      "test_category": "動詞",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 16,
@@ -549,6 +565,7 @@
         "文法",
         "品詞・語形"
       ],
+      "test_category": "品詞・語形",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 17,
@@ -577,6 +594,7 @@
         "接続詞",
         "不定詞・動名詞"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 18,
@@ -604,6 +622,7 @@
         "文法",
         "IT"
       ],
+      "test_category": "動詞",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 19,
@@ -630,6 +649,7 @@
       "tags": [
         "文法"
       ],
+      "test_category": "動詞",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 20,
@@ -657,6 +677,7 @@
         "文法",
         "関係詞"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 21,
@@ -685,6 +706,7 @@
         "関係詞",
         "代名詞・限定詞"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 22,
@@ -713,6 +735,7 @@
         "受動態",
         "人事"
       ],
+      "test_category": "動詞",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 23,
@@ -742,6 +765,7 @@
         "分詞",
         "法務・契約"
       ],
+      "test_category": "準動詞・分詞",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 24,
@@ -770,6 +794,7 @@
         "不定詞・動名詞",
         "財務・会計"
       ],
+      "test_category": "準動詞・分詞",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 25,
@@ -798,6 +823,7 @@
         "不定詞・動名詞",
         "代名詞・限定詞"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 26,
@@ -825,6 +851,7 @@
         "文法",
         "分詞"
       ],
+      "test_category": "準動詞・分詞",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 27,
@@ -853,6 +880,7 @@
         "品詞・語形",
         "分詞"
       ],
+      "test_category": "準動詞・分詞",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 28,
@@ -879,6 +907,7 @@
       "tags": [
         "文法"
       ],
+      "test_category": "動詞",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 29,
@@ -906,6 +935,7 @@
         "文法",
         "人事"
       ],
+      "test_category": "動詞",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 30,
@@ -934,6 +964,7 @@
         "時制",
         "財務・会計"
       ],
+      "test_category": "動詞",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 31,
@@ -961,6 +992,7 @@
         "文法",
         "時制"
       ],
+      "test_category": "動詞",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 32,
@@ -988,6 +1020,7 @@
         "文法",
         "代名詞・限定詞"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 33,
@@ -1015,6 +1048,7 @@
         "文法",
         "代名詞・限定詞"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 34,
@@ -1042,6 +1076,7 @@
         "文法",
         "比較"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 35,
@@ -1070,6 +1105,7 @@
         "品詞・語形",
         "比較"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 36,
@@ -1097,6 +1133,7 @@
         "文法",
         "接続詞"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 37,
@@ -1125,6 +1162,7 @@
         "品詞・語形",
         "マーケティング"
       ],
+      "test_category": "品詞・語形",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 38,
@@ -1152,6 +1190,7 @@
         "文法",
         "定型表現・語法"
       ],
+      "test_category": "動詞",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 39,
@@ -1179,6 +1218,7 @@
         "文法",
         "定型表現・語法"
       ],
+      "test_category": "動詞",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 40,
@@ -1206,6 +1246,7 @@
         "文法",
         "IT"
       ],
+      "test_category": "動詞",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 41,
@@ -1235,6 +1276,7 @@
         "関係詞",
         "代名詞・限定詞"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 42,
@@ -1262,6 +1304,7 @@
         "文法",
         "財務・会計"
       ],
+      "test_category": "動詞",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 43,
@@ -1291,6 +1334,7 @@
         "不定詞・動名詞",
         "人事"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 44,
@@ -1319,6 +1363,7 @@
         "受動態",
         "分詞"
       ],
+      "test_category": "準動詞・分詞",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 45,
@@ -1348,6 +1393,7 @@
         "分詞",
         "法務・契約"
       ],
+      "test_category": "準動詞・分詞",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 46,
@@ -1375,6 +1421,7 @@
         "文法",
         "人事"
       ],
+      "test_category": "動詞",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 47,
@@ -1402,6 +1449,7 @@
         "文法",
         "前置詞"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 48,
@@ -1429,6 +1477,7 @@
         "文法",
         "人事"
       ],
+      "test_category": "動詞",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 49,
@@ -1456,6 +1505,7 @@
         "文法",
         "代名詞・限定詞"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 50,
@@ -1483,6 +1533,7 @@
         "文法",
         "品詞・語形"
       ],
+      "test_category": "品詞・語形",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 51,
@@ -1511,6 +1562,7 @@
         "品詞・語形",
         "比較"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 52,
@@ -1538,6 +1590,7 @@
         "文法",
         "不定詞・動名詞"
       ],
+      "test_category": "準動詞・分詞",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 53,
@@ -1565,6 +1618,7 @@
         "文法",
         "仮定法・条件節"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 54,
@@ -1591,6 +1645,7 @@
       "tags": [
         "文法"
       ],
+      "test_category": "動詞",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 55,
@@ -1618,6 +1673,7 @@
         "文法",
         "人事"
       ],
+      "test_category": "動詞",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 56,
@@ -1646,6 +1702,7 @@
         "前置詞",
         "関係詞"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 57,
@@ -1673,6 +1730,7 @@
         "文法",
         "接続詞"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 58,
@@ -1700,6 +1758,7 @@
         "文法",
         "不定詞・動名詞"
       ],
+      "test_category": "準動詞・分詞",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 59,
@@ -1729,6 +1788,7 @@
         "分詞",
         "法務・契約"
       ],
+      "test_category": "準動詞・分詞",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 60,
@@ -1758,6 +1818,7 @@
         "受動態",
         "分詞"
       ],
+      "test_category": "準動詞・分詞",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 61,
@@ -1786,6 +1847,7 @@
         "分詞",
         "財務・会計"
       ],
+      "test_category": "準動詞・分詞",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 62,
@@ -1813,6 +1875,7 @@
         "文法",
         "財務・会計"
       ],
+      "test_category": "動詞",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 63,
@@ -1840,6 +1903,7 @@
         "文法",
         "不定詞・動名詞"
       ],
+      "test_category": "準動詞・分詞",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 64,
@@ -1867,6 +1931,7 @@
         "文法",
         "仮定法・条件節"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 65,
@@ -1896,6 +1961,7 @@
         "品詞・語形",
         "分詞"
       ],
+      "test_category": "準動詞・分詞",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 66,
@@ -1924,6 +1990,7 @@
         "不定詞・動名詞",
         "人事"
       ],
+      "test_category": "準動詞・分詞",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 67,
@@ -1952,6 +2019,7 @@
         "関係詞",
         "代名詞・限定詞"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 68,
@@ -1980,6 +2048,7 @@
         "時制",
         "仮定法・条件節"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 69,
@@ -2007,6 +2076,7 @@
         "文法",
         "不定詞・動名詞"
       ],
+      "test_category": "準動詞・分詞",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 70,
@@ -2036,6 +2106,7 @@
         "分詞",
         "IT"
       ],
+      "test_category": "準動詞・分詞",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 71,
@@ -2063,6 +2134,7 @@
         "文法",
         "財務・会計"
       ],
+      "test_category": "動詞",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 72,
@@ -2090,6 +2162,7 @@
         "文法",
         "分詞"
       ],
+      "test_category": "準動詞・分詞",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 73,
@@ -2118,6 +2191,7 @@
         "品詞・語形",
         "分詞"
       ],
+      "test_category": "準動詞・分詞",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 74,
@@ -2146,6 +2220,7 @@
         "品詞・語形",
         "比較"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 75,
@@ -2175,6 +2250,7 @@
         "仮定法・条件節",
         "法務・契約"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 76,
@@ -2203,6 +2279,7 @@
         "品詞・語形",
         "人事"
       ],
+      "test_category": "品詞・語形",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 77,
@@ -2231,6 +2308,7 @@
         "代名詞・限定詞",
         "人事"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 78,
@@ -2257,6 +2335,7 @@
       "tags": [
         "文法"
       ],
+      "test_category": "動詞",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 79,
@@ -2287,6 +2366,7 @@
         "仮定法・条件節",
         "マーケティング"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 80,
@@ -2314,6 +2394,7 @@
         "文法",
         "前置詞"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 81,
@@ -2341,6 +2422,7 @@
         "文法",
         "前置詞"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 82,
@@ -2368,6 +2450,7 @@
         "文法",
         "財務・会計"
       ],
+      "test_category": "動詞",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 83,
@@ -2394,6 +2477,7 @@
       "tags": [
         "文法"
       ],
+      "test_category": "動詞",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 84,
@@ -2420,6 +2504,7 @@
       "tags": [
         "文法"
       ],
+      "test_category": "動詞",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 85,
@@ -2448,6 +2533,7 @@
         "人事",
         "財務・会計"
       ],
+      "test_category": "動詞",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 86,
@@ -2476,6 +2562,7 @@
         "関係詞",
         "代名詞・限定詞"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 87,
@@ -2502,6 +2589,7 @@
       "tags": [
         "文法"
       ],
+      "test_category": "動詞",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 88,
@@ -2531,6 +2619,7 @@
         "代名詞・限定詞",
         "人事"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 89,
@@ -2558,6 +2647,7 @@
         "文法",
         "分詞"
       ],
+      "test_category": "準動詞・分詞",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 90,
@@ -2586,6 +2676,7 @@
         "品詞・語形",
         "分詞"
       ],
+      "test_category": "準動詞・分詞",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 91,
@@ -2616,6 +2707,7 @@
         "人事",
         "法務・契約"
       ],
+      "test_category": "準動詞・分詞",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 92,
@@ -2643,6 +2735,7 @@
         "文法",
         "仮定法・条件節"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 93,
@@ -2669,6 +2762,7 @@
       "tags": [
         "文法"
       ],
+      "test_category": "動詞",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 94,
@@ -2696,6 +2790,7 @@
         "文法",
         "人事"
       ],
+      "test_category": "動詞",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 95,
@@ -2723,6 +2818,7 @@
         "文法",
         "IT"
       ],
+      "test_category": "動詞",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 96,
@@ -2750,6 +2846,7 @@
         "文法",
         "物流・貿易"
       ],
+      "test_category": "動詞",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 97,
@@ -2777,6 +2874,7 @@
         "文法",
         "接続詞"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 98,
@@ -2803,6 +2901,7 @@
       "tags": [
         "文法"
       ],
+      "test_category": "動詞",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 99,
@@ -2829,6 +2928,7 @@
       "tags": [
         "文法"
       ],
+      "test_category": "動詞",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 100,
@@ -2855,6 +2955,7 @@
       "tags": [
         "文法"
       ],
+      "test_category": "動詞",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 101,
@@ -2881,6 +2982,7 @@
       "tags": [
         "文法"
       ],
+      "test_category": "動詞",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 102,
@@ -2908,6 +3010,7 @@
         "文法",
         "時制"
       ],
+      "test_category": "動詞",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 103,
@@ -2934,6 +3037,7 @@
       "tags": [
         "文法"
       ],
+      "test_category": "動詞",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 104,
@@ -2961,6 +3065,7 @@
         "文法",
         "仮定法・条件節"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 105,
@@ -2988,6 +3093,7 @@
         "文法",
         "仮定法・条件節"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 106,
@@ -3016,6 +3122,7 @@
         "接続詞",
         "マーケティング"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 107,
@@ -3043,6 +3150,7 @@
         "文法",
         "接続詞"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 108,
@@ -3071,6 +3179,7 @@
         "接続詞",
         "財務・会計"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 109,
@@ -3099,6 +3208,7 @@
         "代名詞・限定詞",
         "人事"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 110,
@@ -3126,6 +3236,7 @@
         "文法",
         "主語・動詞の一致"
       ],
+      "test_category": "動詞",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 111,
@@ -3153,6 +3264,7 @@
         "文法",
         "財務・会計"
       ],
+      "test_category": "動詞",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 112,
@@ -3181,6 +3293,7 @@
         "品詞・語形",
         "分詞"
       ],
+      "test_category": "準動詞・分詞",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 113,
@@ -3209,6 +3322,7 @@
         "品詞・語形",
         "分詞"
       ],
+      "test_category": "準動詞・分詞",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 114,
@@ -3235,6 +3349,7 @@
       "tags": [
         "文法"
       ],
+      "test_category": "動詞",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 115,
@@ -3261,6 +3376,7 @@
       "tags": [
         "文法"
       ],
+      "test_category": "動詞",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 116,
@@ -3288,6 +3404,7 @@
         "文法",
         "接続詞"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 117,
@@ -3315,6 +3432,7 @@
         "文法",
         "接続詞"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 118,
@@ -3342,6 +3460,7 @@
         "文法",
         "分詞"
       ],
+      "test_category": "準動詞・分詞",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 119,
@@ -3371,6 +3490,7 @@
         "仮定法・条件節",
         "マーケティング"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 120,
@@ -3399,6 +3519,7 @@
         "不定詞・動名詞",
         "人事"
       ],
+      "test_category": "準動詞・分詞",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 121,
@@ -3427,6 +3548,7 @@
         "時制",
         "受動態"
       ],
+      "test_category": "動詞",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 122,
@@ -3454,6 +3576,7 @@
         "文法",
         "比較"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 123,
@@ -3481,6 +3604,7 @@
         "文法",
         "受動態"
       ],
+      "test_category": "動詞",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 124,
@@ -3507,6 +3631,7 @@
       "tags": [
         "文法"
       ],
+      "test_category": "動詞",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 125,
@@ -3535,6 +3660,7 @@
         "比較",
         "IT"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 126,
@@ -3564,6 +3690,7 @@
         "代名詞・限定詞",
         "人事"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 127,
@@ -3591,6 +3718,7 @@
         "文法",
         "仮定法・条件節"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 128,
@@ -3618,6 +3746,7 @@
         "文法",
         "不定詞・動名詞"
       ],
+      "test_category": "準動詞・分詞",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 129,
@@ -3646,6 +3775,7 @@
         "分詞",
         "財務・会計"
       ],
+      "test_category": "準動詞・分詞",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 130,
@@ -3672,6 +3802,7 @@
       "tags": [
         "文法"
       ],
+      "test_category": "動詞",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 131,
@@ -3698,6 +3829,7 @@
       "tags": [
         "文法"
       ],
+      "test_category": "動詞",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 132,
@@ -3725,6 +3857,7 @@
         "文法",
         "マーケティング"
       ],
+      "test_category": "動詞",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 133,
@@ -3752,6 +3885,7 @@
         "文法",
         "品詞・語形"
       ],
+      "test_category": "品詞・語形",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 134,
@@ -3779,6 +3913,7 @@
         "文法",
         "法務・契約"
       ],
+      "test_category": "動詞",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 135,
@@ -3806,6 +3941,7 @@
         "文法",
         "代名詞・限定詞"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 136,
@@ -3835,6 +3971,7 @@
         "分詞",
         "仮定法・条件節"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 137,
@@ -3864,6 +4001,7 @@
         "分詞",
         "仮定法・条件節"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 138,
@@ -3892,6 +4030,7 @@
         "前置詞",
         "マーケティング"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 139,
@@ -3920,6 +4059,7 @@
         "受動態",
         "財務・会計"
       ],
+      "test_category": "動詞",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 140,
@@ -3947,6 +4087,7 @@
         "文法",
         "物流・貿易"
       ],
+      "test_category": "動詞",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 141,
@@ -3973,6 +4114,7 @@
       "tags": [
         "文法"
       ],
+      "test_category": "動詞",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 142,
@@ -4000,6 +4142,7 @@
         "文法",
         "人事"
       ],
+      "test_category": "動詞",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 143,
@@ -4026,6 +4169,7 @@
       "tags": [
         "文法"
       ],
+      "test_category": "動詞",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 144,
@@ -4053,6 +4197,7 @@
         "文法",
         "法務・契約"
       ],
+      "test_category": "動詞",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 145,
@@ -4080,6 +4225,7 @@
         "文法",
         "接続詞"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 146,
@@ -4106,6 +4252,7 @@
       "tags": [
         "文法"
       ],
+      "test_category": "動詞",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 147,
@@ -4132,6 +4279,7 @@
       "tags": [
         "文法"
       ],
+      "test_category": "動詞",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 148,
@@ -4159,6 +4307,7 @@
         "文法",
         "関係詞"
       ],
+      "test_category": "文の構造・機能語",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 149,
@@ -4186,6 +4335,7 @@
         "文法",
         "不定詞・動名詞"
       ],
+      "test_category": "準動詞・分詞",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 150,
@@ -4212,6 +4362,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 151,
@@ -4238,6 +4389,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 152,
@@ -4264,6 +4416,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 153,
@@ -4290,6 +4443,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 154,
@@ -4317,6 +4471,7 @@
         "語彙",
         "財務・会計"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 155,
@@ -4344,6 +4499,7 @@
         "語彙",
         "法務・契約"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 156,
@@ -4370,6 +4526,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 157,
@@ -4396,6 +4553,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 158,
@@ -4423,6 +4581,7 @@
         "語彙",
         "人事"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 159,
@@ -4449,6 +4608,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 160,
@@ -4475,6 +4635,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 161,
@@ -4502,6 +4663,7 @@
         "語彙",
         "IT"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 162,
@@ -4528,6 +4690,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 163,
@@ -4554,6 +4717,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 164,
@@ -4580,6 +4744,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 165,
@@ -4607,6 +4772,7 @@
         "語彙",
         "財務・会計"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 166,
@@ -4633,6 +4799,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 167,
@@ -4659,6 +4826,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 168,
@@ -4685,6 +4853,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 169,
@@ -4711,6 +4880,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 170,
@@ -4737,6 +4907,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 171,
@@ -4764,6 +4935,7 @@
         "語彙",
         "人事"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 172,
@@ -4790,6 +4962,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 173,
@@ -4817,6 +4990,7 @@
         "語彙",
         "物流・貿易"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 174,
@@ -4844,6 +5018,7 @@
         "語彙",
         "法務・契約"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 175,
@@ -4871,6 +5046,7 @@
         "語彙",
         "法務・契約"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 176,
@@ -4897,6 +5073,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 177,
@@ -4924,6 +5101,7 @@
         "語彙",
         "マーケティング"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 178,
@@ -4950,6 +5128,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 179,
@@ -4977,6 +5156,7 @@
         "語彙",
         "人事"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 180,
@@ -5003,6 +5183,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 181,
@@ -5030,6 +5211,7 @@
         "語彙",
         "物流・貿易"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 182,
@@ -5056,6 +5238,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 183,
@@ -5082,6 +5265,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 184,
@@ -5108,6 +5292,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 185,
@@ -5134,6 +5319,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 186,
@@ -5160,6 +5346,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 187,
@@ -5186,6 +5373,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 188,
@@ -5213,6 +5401,7 @@
         "語彙",
         "人事"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 189,
@@ -5239,6 +5428,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 190,
@@ -5265,6 +5455,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 191,
@@ -5292,6 +5483,7 @@
         "語彙",
         "人事"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 192,
@@ -5319,6 +5511,7 @@
         "語彙",
         "マーケティング"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 193,
@@ -5346,6 +5539,7 @@
         "語彙",
         "法務・契約"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 194,
@@ -5372,6 +5566,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 195,
@@ -5399,6 +5594,7 @@
         "語彙",
         "物流・貿易"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 196,
@@ -5426,6 +5622,7 @@
         "語彙",
         "IT"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 197,
@@ -5453,6 +5650,7 @@
         "語彙",
         "法務・契約"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 198,
@@ -5479,6 +5677,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 199,
@@ -5505,6 +5704,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 200,
@@ -5531,6 +5731,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 201,
@@ -5557,6 +5758,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 202,
@@ -5583,6 +5785,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 203,
@@ -5609,6 +5812,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 204,
@@ -5636,6 +5840,7 @@
         "語彙",
         "物流・貿易"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 205,
@@ -5662,6 +5867,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 206,
@@ -5688,6 +5894,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 207,
@@ -5714,6 +5921,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 208,
@@ -5740,6 +5948,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 209,
@@ -5766,6 +5975,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 210,
@@ -5793,6 +6003,7 @@
         "語彙",
         "財務・会計"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 211,
@@ -5819,6 +6030,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 212,
@@ -5846,6 +6058,7 @@
         "語彙",
         "マーケティング"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 213,
@@ -5873,6 +6086,7 @@
         "語彙",
         "法務・契約"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 214,
@@ -5899,6 +6113,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 215,
@@ -5926,6 +6141,7 @@
         "語彙",
         "物流・貿易"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 216,
@@ -5954,6 +6170,7 @@
         "財務・会計",
         "IT"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 217,
@@ -5981,6 +6198,7 @@
         "語彙",
         "法務・契約"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 218,
@@ -6008,6 +6226,7 @@
         "語彙",
         "法務・契約"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 219,
@@ -6034,6 +6253,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 220,
@@ -6060,6 +6280,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 221,
@@ -6086,6 +6307,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 222,
@@ -6112,6 +6334,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 223,
@@ -6138,6 +6361,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 224,
@@ -6164,6 +6388,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 225,
@@ -6191,6 +6416,7 @@
         "語彙",
         "物流・貿易"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 226,
@@ -6217,6 +6443,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 227,
@@ -6243,6 +6470,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 228,
@@ -6270,6 +6498,7 @@
         "語彙",
         "IT"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 229,
@@ -6296,6 +6525,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 230,
@@ -6322,6 +6552,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 231,
@@ -6349,6 +6580,7 @@
         "語彙",
         "法務・契約"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 232,
@@ -6375,6 +6607,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 233,
@@ -6401,6 +6634,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 234,
@@ -6427,6 +6661,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 235,
@@ -6453,6 +6688,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 236,
@@ -6480,6 +6716,7 @@
         "語彙",
         "人事"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 237,
@@ -6506,6 +6743,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 238,
@@ -6532,6 +6770,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 239,
@@ -6558,6 +6797,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 240,
@@ -6584,6 +6824,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 241,
@@ -6611,6 +6852,7 @@
         "語彙",
         "法務・契約"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 242,
@@ -6637,6 +6879,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 243,
@@ -6663,6 +6906,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 244,
@@ -6689,6 +6933,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 245,
@@ -6715,6 +6960,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 246,
@@ -6742,6 +6988,7 @@
         "語彙",
         "法務・契約"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 247,
@@ -6768,6 +7015,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 248,
@@ -6795,6 +7043,7 @@
         "語彙",
         "財務・会計"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 249,
@@ -6821,6 +7070,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 250,
@@ -6847,6 +7097,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 251,
@@ -6873,6 +7124,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 252,
@@ -6899,6 +7151,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 253,
@@ -6926,6 +7179,7 @@
         "語彙",
         "マーケティング"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 254,
@@ -6952,6 +7206,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 255,
@@ -6978,6 +7233,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 256,
@@ -7005,6 +7261,7 @@
         "語彙",
         "法務・契約"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 257,
@@ -7031,6 +7288,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 258,
@@ -7057,6 +7315,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 259,
@@ -7083,6 +7342,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 260,
@@ -7110,6 +7370,7 @@
         "語彙",
         "法務・契約"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 261,
@@ -7137,6 +7398,7 @@
         "語彙",
         "法務・契約"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 262,
@@ -7163,6 +7425,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 263,
@@ -7189,6 +7452,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 264,
@@ -7215,6 +7479,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 265,
@@ -7241,6 +7506,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 266,
@@ -7268,6 +7534,7 @@
         "語彙",
         "法務・契約"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 267,
@@ -7294,6 +7561,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 268,
@@ -7321,6 +7589,7 @@
         "語彙",
         "財務・会計"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 269,
@@ -7347,6 +7616,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 3,
       "difficulty_label": "応用",
       "global_number": 270,
@@ -7373,6 +7643,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 271,
@@ -7399,6 +7670,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 272,
@@ -7426,6 +7698,7 @@
         "語彙",
         "物流・貿易"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 273,
@@ -7452,6 +7725,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 274,
@@ -7479,6 +7753,7 @@
         "語彙",
         "人事"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 275,
@@ -7505,6 +7780,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 276,
@@ -7532,6 +7808,7 @@
         "語彙",
         "法務・契約"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 277,
@@ -7558,6 +7835,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 278,
@@ -7584,6 +7862,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 279,
@@ -7610,6 +7889,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 280,
@@ -7637,6 +7917,7 @@
         "語彙",
         "IT"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 281,
@@ -7663,6 +7944,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 282,
@@ -7690,6 +7972,7 @@
         "語彙",
         "財務・会計"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 283,
@@ -7717,6 +8000,7 @@
         "語彙",
         "マーケティング"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 284,
@@ -7745,6 +8029,7 @@
         "人事",
         "法務・契約"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 285,
@@ -7771,6 +8056,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 286,
@@ -7798,6 +8084,7 @@
         "語彙",
         "物流・貿易"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 287,
@@ -7825,6 +8112,7 @@
         "語彙",
         "人事"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 288,
@@ -7851,6 +8139,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 289,
@@ -7877,6 +8166,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 290,
@@ -7903,6 +8193,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 291,
@@ -7929,6 +8220,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 292,
@@ -7956,6 +8248,7 @@
         "語彙",
         "物流・貿易"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 293,
@@ -7983,6 +8276,7 @@
         "語彙",
         "財務・会計"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 294,
@@ -8010,6 +8304,7 @@
         "語彙",
         "マーケティング"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 295,
@@ -8036,6 +8331,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 296,
@@ -8062,6 +8358,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 297,
@@ -8088,6 +8385,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 298,
@@ -8114,6 +8412,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 2,
       "difficulty_label": "標準",
       "global_number": 299,
@@ -8140,6 +8439,7 @@
       "tags": [
         "語彙"
       ],
+      "test_category": "語彙・語法",
       "difficulty": 1,
       "difficulty_label": "基礎",
       "global_number": 300,

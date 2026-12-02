@@ -16,6 +16,7 @@ import experiment_flow
 DATA_FILE = Path(__file__).with_name("question_data") / "scordia_pretest_pool_301_400.json"
 RECORDS_DIR = Path(__file__).with_name("reading_diagnosis_records")
 PART5_QUESTION_COUNT = 20
+FORM_DESIGN_VERSION = "five-category-v1"
 
 
 def load_data():
@@ -44,7 +45,11 @@ def participant_records(participant_id):
             row["payload"] for row in cloud_store.list_records(
                 "test_results", participant_id, "pretest_"
             )
-            if row.get("payload", {}).get("source_question_range") == "301-400"
+            if (
+                row.get("payload", {}).get("source_question_range") == "301-400"
+                and row.get("payload", {}).get("form_design", {}).get("version")
+                == FORM_DESIGN_VERSION
+            )
         ]
     records = []
     for path in sorted((RECORDS_DIR / participant_id).glob("pretest_*.json"), reverse=True):
@@ -52,7 +57,10 @@ def participant_records(participant_id):
             record = json.loads(path.read_text(encoding="utf-8"))
         except (OSError, json.JSONDecodeError):
             continue
-        if record.get("source_question_range") == "301-400":
+        if (
+            record.get("source_question_range") == "301-400"
+            and record.get("form_design", {}).get("version") == FORM_DESIGN_VERSION
+        ):
             records.append(record)
     return records
 
@@ -85,6 +93,10 @@ def save_result(participant_id, result, source_urls, form_design):
                 "selected": row["selected"],
                 "answer": row["answer"],
                 "correct": row["correct"],
+                "test_category": row.get("test_category", "未分類"),
+                "broad_category": row.get("category", ""),
+                "difficulty_label": row.get("difficulty_label", ""),
+                "tags": row.get("tags", []),
             }
             for index, row in enumerate(result["rows"], 1)
         ],
@@ -151,7 +163,8 @@ def score_test(questions, answers, elapsed_seconds):
         "elapsed_seconds": elapsed_seconds,
         "rows": rows,
         "diagnostic_breakdown": {
-            "category": summarize("category"),
+            "category": summarize("test_category"),
+            "broad_category": summarize("category"),
             "difficulty": summarize("difficulty_label"),
             "tags": summarize("tags"),
         },
@@ -172,7 +185,10 @@ def result_csv(result):
 
 st.set_page_config(page_title="実験前 既有知識テスト", page_icon="📖", layout="centered")
 st.title("📖 実験前 既有知識テスト")
-st.caption("Scordia Part 5の301～400問を候補とし、範囲・難易度を統制した20問を使用します。")
+st.caption(
+    "Scordia Part 5の301～400問を候補とし、"
+    "5カテゴリーと難易度を統制した20問を使用します。"
+)
 st.markdown(
     "出典：[Scordia Part 5練習問題](https://scordia.net/listening)"
     

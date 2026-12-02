@@ -26,13 +26,47 @@ OUTPUT_FILE = DATA_DIR / "scordia_practice_bank.json"
 PRETEST_POOL_FILE = DATA_DIR / "scordia_pretest_pool_301_400.json"
 POSTTEST_POOL_FILE = DATA_DIR / "scordia_posttest_pool_401_500.json"
 DIFFICULTY_LABELS = {1: "基礎", 2: "標準", 3: "応用"}
-TEST_FORM_TARGETS = {
-    ("文法", "基礎"): 4,
-    ("文法", "標準"): 4,
-    ("文法", "応用"): 2,
-    ("語彙", "基礎"): 4,
-    ("語彙", "標準"): 4,
-    ("語彙", "応用"): 2,
+TEST_CATEGORY_TARGETS = {
+    # 301～500問に共通して確保できる構成。各フォームは合計20問になる。
+    "品詞・語形": {"基礎": 4, "標準": 0, "応用": 0},
+    "動詞": {"基礎": 2, "標準": 2, "応用": 0},
+    "準動詞・分詞": {"基礎": 2, "標準": 2, "応用": 0},
+    "文の構造・機能語": {"基礎": 1, "標準": 2, "応用": 1},
+    "語彙・語法": {"基礎": 1, "標準": 1, "応用": 2},
+}
+
+
+def grammar_ids(set_number: int, local_numbers: set[int]) -> set[str]:
+    return {f"grammar-{set_number}-{number:03d}" for number in local_numbers}
+
+
+# 実験用の文法100問は、選択肢と解説を確認して主要な測定対象を1つに固定する。
+# 複数の文法事項を含む場合も、正答を決める中心的な知識で分類する。
+EXPERIMENT_GRAMMAR_CATEGORIES = {
+    "品詞・語形": (
+        grammar_ids(7, {4})
+        | grammar_ids(8, {2, 9, 12, 19})
+        | grammar_ids(9, {1, 5, 8, 9, 16})
+        | grammar_ids(10, {1, 3, 5, 8, 12, 19})
+    ),
+    "動詞": (
+        grammar_ids(7, {2, 6, 8, 10, 14, 15, 17, 18, 22})
+        | grammar_ids(8, {4, 7, 8, 24})
+        | grammar_ids(9, {2, 4, 7, 14, 15, 21})
+        | grammar_ids(10, {2, 11, 15, 25})
+    ),
+    "準動詞・分詞": (
+        grammar_ids(7, {7, 12, 19})
+        | grammar_ids(8, {3, 6, 16, 18, 20, 22})
+        | grammar_ids(9, {3, 12, 18, 22, 23, 24})
+        | grammar_ids(10, {16, 18, 24})
+    ),
+    "文の構造・機能語": (
+        grammar_ids(7, {1, 3, 5, 9, 11, 13, 16, 20, 21, 23, 24, 25})
+        | grammar_ids(8, {1, 5, 10, 11, 13, 14, 15, 17, 21, 23, 25})
+        | grammar_ids(9, {6, 10, 11, 13, 17, 19, 20, 25})
+        | grammar_ids(10, {4, 6, 7, 9, 10, 13, 14, 17, 20, 21, 22, 23})
+    ),
 }
 
 TAG_RULES = {
@@ -67,6 +101,27 @@ def infer_tags(category: str, question: str, explanation: str) -> list[str]:
         if any(keyword.lower() in text.lower() for keyword in keywords):
             tags.append(tag)
     return list(dict.fromkeys(tags))
+
+
+def infer_test_category(question_id: str, category: str, tags: list[str]) -> str:
+    """学習前後で比較するため、Part 5問題を重複のない5分類へまとめる。"""
+    if category == "語彙":
+        return "語彙・語法"
+    for test_category, question_ids in EXPERIMENT_GRAMMAR_CATEGORIES.items():
+        if question_id in question_ids:
+            return test_category
+    tag_set = set(tags)
+    if tag_set & {
+        "関係詞", "前置詞", "接続詞", "代名詞・限定詞",
+        "仮定法・条件節", "比較",
+    }:
+        return "文の構造・機能語"
+    if tag_set & {"不定詞・動名詞", "分詞"}:
+        return "準動詞・分詞"
+    if "品詞・語形" in tag_set:
+        return "品詞・語形"
+    # 時制・態・一致・助動詞、および文法問題の残りを動詞領域として扱う。
+    return "動詞"
 
 
 def group_id_for(config: dict, number: int, passage: str, passage_ids: dict) -> str:
@@ -106,8 +161,10 @@ def extract_set(config: dict) -> list[dict]:
             raise ValueError(f"{config['set_id']} 第{number}問の正解を解析できません。")
         passage = ""
         explanation = re.sub(r"^解答と解説を表示\s*", "", details_text)
+        question_id = f"{config['set_id']}-{number:03d}"
+        tags = infer_tags(config["category"], paragraphs[0].text(), explanation)
         questions.append({
-            "id": f"{config['set_id']}-{number:03d}",
+            "id": question_id,
             "set_id": config["set_id"],
             "set_number": number,
             "part": config["part"],
@@ -119,7 +176,8 @@ def extract_set(config: dict) -> list[dict]:
             "choices": choices,
             "answer": ord(correct_match.group(1)) - ord("A") + 1,
             "explanation": explanation,
-            "tags": infer_tags(config["category"], paragraphs[0].text(), explanation),
+            "tags": tags,
+            "test_category": infer_test_category(question_id, config["category"], tags),
             "difficulty": difficulties[number - 1],
             "difficulty_label": DIFFICULTY_LABELS[difficulties[number - 1]],
         })
@@ -146,24 +204,42 @@ def main() -> None:
     posttest_questions = collect(range(9, 11), 401)
 
     def stratified_form(questions: list[dict], offset: int = 0, stride: int = 1) -> list[str]:
-        selected = []
-        for (category, difficulty), count in TEST_FORM_TARGETS.items():
-            candidates = [
-                question for question in questions
-                if question["category"] == category
-                and question["difficulty_label"] == difficulty
-            ]
-            # 候補の先頭だけに偏らないよう、該当層の全範囲から等間隔で抽出する。
-            total_needed = count * stride
-            spread = [
-                candidates[int((index + 0.5) * len(candidates) / total_needed)]
-                for index in range(total_needed)
-            ]
-            chosen = spread[offset::stride]
-            if len(chosen) != count:
-                raise ValueError(f"{category}・{difficulty}の問題数が不足しています")
-            selected.extend(question["id"] for question in chosen)
-        return selected
+        selected_by_category: dict[str, list[str]] = {}
+        for test_category, difficulty_targets in TEST_CATEGORY_TARGETS.items():
+            category_ids = []
+            for difficulty, count in difficulty_targets.items():
+                if count == 0:
+                    continue
+                candidates = [
+                    question for question in questions
+                    if question["test_category"] == test_category
+                    and question["difficulty_label"] == difficulty
+                ]
+                total_needed = count * stride
+                if len(candidates) < total_needed:
+                    raise ValueError(
+                        f"{test_category}・{difficulty}は{total_needed}問必要ですが、"
+                        f"{len(candidates)}問しかありません"
+                    )
+                # 各層の全範囲から等間隔で取り、α・βは偶数／奇数位置へ分ける。
+                spread = [
+                    candidates[int((index + 0.5) * len(candidates) / total_needed)]
+                    for index in range(total_needed)
+                ]
+                chosen = spread[offset::stride]
+                if len(chosen) != count:
+                    raise ValueError(f"{test_category}・{difficulty}の選定に失敗しました")
+                category_ids.extend(question["id"] for question in chosen)
+            if len(category_ids) != 4:
+                raise ValueError(f"{test_category}が4問になっていません")
+            selected_by_category[test_category] = category_ids
+
+        # 同一カテゴリーが4問連続しないよう、5分類を1問ずつ巡回して並べる。
+        return [
+            selected_by_category[test_category][round_index]
+            for round_index in range(4)
+            for test_category in TEST_CATEGORY_TARGETS
+        ]
 
     pretest_forms = {"pretest": stratified_form(pretest_questions)}
     posttest_forms = {
@@ -185,9 +261,13 @@ def main() -> None:
             ],
             "question_count": len(questions),
             "form_design": {
+                "version": "five-category-v1",
                 "question_count": 20,
-                "category_counts": {"文法": 10, "語彙": 10},
-                "difficulty_counts_per_category": {"基礎": 4, "標準": 4, "応用": 2},
+                "category_counts": {
+                    test_category: 4 for test_category in TEST_CATEGORY_TARGETS
+                },
+                "difficulty_counts": {"基礎": 10, "標準": 7, "応用": 3},
+                "category_difficulty_counts": TEST_CATEGORY_TARGETS,
             } if forms else None,
             "forms": forms or {},
             "questions": questions,

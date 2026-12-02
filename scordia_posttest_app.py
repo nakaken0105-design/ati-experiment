@@ -16,6 +16,7 @@ import experiment_flow
 BASE_DIR = Path(__file__).parent
 RECORDS_DIR = BASE_DIR / "reading_diagnosis_records"
 QUESTION_COUNT = 20
+FORM_DESIGN_VERSION = "five-category-v1"
 POSTTESTS = {
     "α": {
         "form": "alpha",
@@ -52,7 +53,11 @@ def existing_record(participant_id: str, form: str) -> Path | dict | None:
             "test_results", participant_id, f"posttest_{form.lower()}_"
         ):
             record = row.get("payload", {})
-            if record.get("source_question_range") == "401-500":
+            if (
+                record.get("source_question_range") == "401-500"
+                and record.get("form_design", {}).get("version")
+                == FORM_DESIGN_VERSION
+            ):
                 return record
         return None
     directory = RECORDS_DIR / participant_id
@@ -62,7 +67,11 @@ def existing_record(participant_id: str, form: str) -> Path | dict | None:
             record = json.loads(path.read_text(encoding="utf-8"))
         except (OSError, json.JSONDecodeError):
             continue
-        if record.get("source_question_range") == "401-500":
+        if (
+            record.get("source_question_range") == "401-500"
+            and record.get("form_design", {}).get("version")
+            == FORM_DESIGN_VERSION
+        ):
             return path
     return None
 
@@ -78,6 +87,7 @@ def score_test(questions: list[dict], answers: dict[int, int]) -> dict:
             "answer": question["answer"],
             "correct": selected == question["answer"],
             "category": question.get("category", ""),
+            "test_category": question.get("test_category", "未分類"),
             "difficulty_label": question.get("difficulty_label", ""),
             "tags": question.get("tags", []),
         })
@@ -101,7 +111,8 @@ def score_test(questions: list[dict], answers: dict[int, int]) -> dict:
         "accuracy": score / len(responses),
         "responses": responses,
         "diagnostic_breakdown": {
-            "category": summarize("category"),
+            "category": summarize("test_category"),
+            "broad_category": summarize("category"),
             "difficulty": summarize("difficulty_label"),
             "tags": summarize("tags"),
         },
@@ -136,7 +147,10 @@ def save_result(participant_id: str, config: dict, source_urls: list[str],
 
 st.set_page_config(page_title="実験後 TOEIC Part 5テスト", page_icon="📝", layout="centered")
 st.title("📝 実験後 TOEIC Part 5テスト")
-st.caption("Scordia Part 5の401～500問を候補とし、事前テストと同じ難易度構成で20問出題します。")
+st.caption(
+    "Scordia Part 5の401～500問を候補とし、"
+    "事前テストと同じ5カテゴリー・難易度構成で20問出題します。"
+)
 
 EXPERIMENT_MODE = bool(st.session_state.get("experiment_mode"))
 PORTAL_PARTICIPANT_ID = str(st.session_state.get("experiment_participant_id", ""))

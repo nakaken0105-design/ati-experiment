@@ -10,6 +10,7 @@ from learner_graph import BASE_DIR, read_json
 
 RECORDS_DIR = BASE_DIR / "reading_diagnosis_records"
 QUESTION_FILE = BASE_DIR / "question_data" / "scordia_pretest_pool_301_400.json"
+FORM_DESIGN_VERSION = "five-category-v1"
 
 
 def normalize_participant_id(value: str) -> str:
@@ -24,14 +25,18 @@ def latest_pretest_record(participant_id: str) -> tuple[dict | None, Path | None
         for row in cloud_store.list_records("test_results", participant_id, "pretest_"):
             record = row.get("payload", {})
             if (record.get("test_type") == "prior_knowledge_pretest"
-                    and record.get("source_question_range") == "301-400"):
+                    and record.get("source_question_range") == "301-400"
+                    and record.get("form_design", {}).get("version")
+                    == FORM_DESIGN_VERSION):
                 return record, Path(f"supabase/{row.get('record_key', 'pretest')}")
         return None, None
     files = sorted((RECORDS_DIR / participant_id).glob("pretest_*.json"), reverse=True)
     for path in files:
         record = read_json(path, {})
         if (record.get("test_type") == "prior_knowledge_pretest"
-                and record.get("source_question_range") == "301-400"):
+                and record.get("source_question_range") == "301-400"
+                and record.get("form_design", {}).get("version")
+                == FORM_DESIGN_VERSION):
             return record, path
     return None, None
 
@@ -63,6 +68,7 @@ def enriched_pretest_result(participant_id: str) -> dict | None:
             "answer": response.get("answer"),
             "explanation": question.get("explanation", ""),
             "category": question.get("category", ""),
+            "test_category": question.get("test_category", ""),
             "difficulty": question.get("difficulty"),
             "difficulty_label": question.get("difficulty_label", ""),
             "tags": question.get("tags", []),
