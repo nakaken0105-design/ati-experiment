@@ -250,12 +250,6 @@ if submitted:
         st.write(f"得点：{result['score']} / {result['total']}")
         minutes, seconds = divmod(elapsed, 60)
         st.write(f"所要時間：{minutes}分{seconds}秒")
-        st.subheader("範囲・難易度別の結果")
-        for group_label, group_key in (("分野", "category"), ("難易度", "difficulty")):
-            st.markdown(f"**{group_label}**")
-            for label, values in result["diagnostic_breakdown"][group_key].items():
-                rate = values["correct"] / values["total"]
-                st.write(f"{label}：{values['correct']} / {values['total']}（{rate:.0%}）")
         st.caption(f"保存先：{path}")
         st.caption("正解と解説は実験終了後に確認してください。")
         if EXPERIMENT_MODE and st.button("次のステップへ", type="primary", use_container_width=True):

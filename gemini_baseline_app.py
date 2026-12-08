@@ -414,12 +414,15 @@ with chat_tab:
             st.markdown(message["content"])
 
     if not data["started"]:
-        if st.button("対話を開始", type="primary", use_container_width=True):
+        start_requested = EXPERIMENT_MODE or st.button(
+            "対話を開始", type="primary", use_container_width=True
+        )
+        if start_requested:
             if not data.get("pretest_result"):
                 st.error("事前テスト結果が見つかりません。")
             else:
                 try:
-                    with st.spinner("質問を考えています…"):
+                    with st.spinner("対話を開始しています…"):
                         turn = generate_turn(data)
                     data["started"] = True
                     data["messages"].append({
@@ -434,7 +437,12 @@ with chat_tab:
     elif not data["complete"] and data.get("pending_question"):
         if answer := st.chat_input("回答を入力してください"):
             try:
-                with st.spinner("次の応答を考えています…"):
+                spinner_text = (
+                    "学習提案を生成しています…"
+                    if data.get("closing_pending")
+                    else "次の応答を考えています…"
+                )
+                with st.spinner(spinner_text):
                     accept_answer(data, answer.strip())
                 st.rerun()
             except Exception as exc:

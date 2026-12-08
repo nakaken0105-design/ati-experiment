@@ -645,7 +645,10 @@ with chat_tab:
         with st.chat_message(message["role"]):
             st.markdown(message["content"])
     if not data["started"]:
-        if st.button("学習対話を開始", type="primary", use_container_width=True):
+        start_requested = EXPERIMENT_MODE or st.button(
+            "学習対話を開始", type="primary", use_container_width=True
+        )
+        if start_requested:
             if not data.get("pretest_result"):
                 st.error("事前テストの受験記録が見つかりません。同じ参加者IDで事前テストを完了してください。")
             else:
@@ -656,7 +659,8 @@ with chat_tab:
                 )
                 add_message("assistant", opening_message)
                 try:
-                    generate_profile_turn()
+                    with st.spinner("対話を開始しています…"):
+                        generate_profile_turn()
                 except Exception as exc:
                     # 質問を生成できなかった場合に、started=True / pending=None の
                     # 操作不能な状態を残さない。開始ボタンから再試行できるように戻す。
@@ -670,7 +674,12 @@ with chat_tab:
     elif data["phase"] != "Complete" and data["pending"]:
         if answer := st.chat_input("回答を入力してください"):
             try:
-                with st.spinner("次の応答を考えています…"):
+                spinner_text = (
+                    "学習提案を生成しています…"
+                    if data["pending"].get("kind") == "closing"
+                    else "次の応答を考えています…"
+                )
+                with st.spinner(spinner_text):
                     accept_answer(answer.strip())
                 st.rerun()
             except Exception as exc:

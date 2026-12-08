@@ -73,13 +73,17 @@ def render_learning_material(
     if page == "lesson":
         st.subheader("1．学習内容の解説")
         st.markdown(lesson)
-        if st.button(
-            "解説を確認して練習問題へ",
-            type="primary",
-            use_container_width=True,
-            key=f"{key_prefix}_to_practice",
-        ):
+        lesson_columns = st.columns(2 if data["practice_submitted"] else 1)
+        if lesson_columns[0].button(
+                "練習問題へ →", type="primary", use_container_width=True,
+                key=f"{key_prefix}_to_practice"):
             data["material_page"] = "practice"
+            save_callback(data)
+            st.rerun()
+        if data["practice_submitted"] and lesson_columns[1].button(
+                "採点・解説へ →", use_container_width=True,
+                key=f"{key_prefix}_lesson_to_feedback"):
+            data["material_page"] = "feedback"
             save_callback(data)
             st.rerun()
         return
@@ -109,9 +113,44 @@ def render_learning_material(
                     key=f"{key_prefix}_answer_{question_id}",
                 )
                 st.divider()
-            submitted = st.form_submit_button(
+            form_columns = st.columns(3 if data["practice_submitted"] else 2)
+            back_to_lesson = form_columns[0].form_submit_button(
+                "← 解説へ戻る", use_container_width=True
+            )
+            submitted = form_columns[1].form_submit_button(
                 "解答を提出して採点する", type="primary", use_container_width=True
             )
+            back_to_feedback = False
+            if data["practice_submitted"]:
+                back_to_feedback = form_columns[2].form_submit_button(
+                    "採点・解説へ →", use_container_width=True
+                )
+        if back_to_lesson:
+            current_answers = {
+                key: int(value) for key, value in answers.items() if value is not None
+            }
+            data["practice_answers"].update(current_answers)
+            if data["practice_submitted"] and len(current_answers) == len(questions):
+                data["practice_score"] = sum(
+                    current_answers[str(question["id"])] == int(question["answer"])
+                    for question in questions
+                )
+            data["material_page"] = "lesson"
+            save_callback(data)
+            st.rerun()
+        if back_to_feedback:
+            current_answers = {
+                key: int(value) for key, value in answers.items() if value is not None
+            }
+            if len(current_answers) == len(questions):
+                data["practice_answers"] = current_answers
+                data["practice_score"] = sum(
+                    current_answers[str(question["id"])] == int(question["answer"])
+                    for question in questions
+                )
+            data["material_page"] = "feedback"
+            save_callback(data)
+            st.rerun()
         if submitted:
             unanswered = [
                 str(number) for number, question in enumerate(questions, 1)
@@ -144,6 +183,9 @@ def render_learning_material(
         correct = int(question["answer"])
         st.markdown(f"### 問{number}")
         st.write(question["question"])
+        st.markdown("**選択肢**")
+        for choice_number, choice in enumerate(question["choices"], 1):
+            st.markdown(f"- ({chr(64 + choice_number)}) {choice}")
         if selected == correct:
             st.success(f"正解：({chr(64 + correct)}) {question['choices'][correct - 1]}")
         else:
@@ -152,6 +194,20 @@ def render_learning_material(
             st.info(f"正解：({chr(64 + correct)}) {question['choices'][correct - 1]}")
         _show_explanation(question, guided_all.get(question_id, {}))
         st.divider()
+
+    navigation = st.columns(2)
+    if navigation[0].button(
+            "← 学習内容の解説へ", use_container_width=True,
+            key=f"{key_prefix}_feedback_to_lesson"):
+        data["material_page"] = "lesson"
+        save_callback(data)
+        st.rerun()
+    if navigation[1].button(
+            "← 練習問題へ戻る", use_container_width=True,
+            key=f"{key_prefix}_feedback_to_practice"):
+        data["material_page"] = "practice"
+        save_callback(data)
+        st.rerun()
 
     st.download_button(
         "教材をダウンロード",
