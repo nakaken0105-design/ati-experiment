@@ -14,15 +14,12 @@ import learner_graph
 import learning_material_ui
 import report
 from coaching_config import (
-    CLOSING_TURNS,
     MAX_BODY_TURNS,
     OPENING_TURNS,
-    TOTAL_DIALOGUE_TURNS,
 )
 from interview import (
     PROFILE_FIELDS,
     choose_profile_turn,
-    enforce_diagnostic_only,
     estimate_state,
     generate_turn,
     parse_frequency,
@@ -83,6 +80,7 @@ def initial_state() -> dict:
         "practice_answers": {},
         "practice_score": 0,
         "practice_submitted": False,
+        "report_generation_pending": False,
         "participant_id": "",
         "pretest_result": None,
     }
@@ -99,6 +97,7 @@ def state() -> dict:
         ("practice_reason", ""), ("practice_guided_explanations", {}),
         ("material_page", "lesson"), ("practice_answers", {}),
         ("practice_score", 0), ("practice_submitted", False),
+        ("report_generation_pending", False),
     ):
         st.session_state.coach.setdefault(key, default)
     return st.session_state.coach
@@ -131,6 +130,7 @@ def save_runtime(data: dict) -> None:
         "practice_answers": data["practice_answers"],
         "practice_score": data["practice_score"],
         "practice_submitted": data["practice_submitted"],
+        "report_generation_pending": data["report_generation_pending"],
         "reports": data["reports"],
         "participant_id": data["participant_id"],
         "pretest_result": data["pretest_result"],
@@ -405,7 +405,7 @@ def generate_body_turn() -> None:
 
 def start_closing() -> None:
     data = state()
-    data["phase"] = "Closing"
+    data["phase"] = "GeneratingReport"
     context = dialogue_context(data)
     data["latest_state"] = estimate_state(
         data["profile"], context, pretest=data.get("pretest_result")
@@ -416,22 +416,16 @@ def start_closing() -> None:
 最新の適性推定:{json.dumps(data['latest_state'], ensure_ascii=False)}
 対話中に問題、クイズ、例題、練習課題を提示しない。演習は最終レポートでのみ提示する。
 内部では既有知識、動機づけ、対話の能動性、学習制約を考慮し、対話から得た内容を一度に要約する。
-断定せず、観測できた内容と推定を区別する。確認質問はClosingのこの1回だけとする。
+断定せず、観測できた内容と推定を区別する。利用者への確認質問は行わない。
 参加者には診断の内部構造を知らせない。要約内で「既有知識」「動機づけ」「対話の能動性」「学習制約」「中核適性」「ATI」という名称を使わない。
 どの内容がどの診断項目に対応するかを示す見出しやラベルも付けず、自然な振り返りをMarkdownの箇条書きとして改行して示す。
-JSONのみ: {{"message":["項目名を付けない振り返り1","振り返り2","振り返り3","振り返り4"],
-"question":"以上のまとめで異なる点や補足したい点があれば教えてください、という確認質問"}}""")
-    closing = enforce_diagnostic_only(
-        closing,
-        "以上のまとめで異なる点や補足したい点があれば教えてください。",
-        allow_summary_confirmation=True,
-    )
+JSONのみ: {{"message":["項目名を付けない振り返り1","振り返り2","振り返り3","振り返り4"]}}""")
     message = participant_facing_closing(closing.get("message", ""))
-    question = str(closing.get("question") or "以上のまとめで異なる点や補足したい点があれば教えてください。").strip()
     if message:
         add_message("assistant", message)
-    add_message("assistant", question)
-    data["pending"] = {"kind": "closing", "question": question}
+    add_message("assistant", "対話のまとめが完了しました。\n\n学習提案を生成しています。")
+    data["pending"] = None
+    data["report_generation_pending"] = True
     save_runtime(data)
 
 
@@ -488,6 +482,7 @@ def accept_answer(answer: str) -> None:
         else:
             generate_body_turn()
     else:
+        # 更新前にClosing確認質問まで進んだセッションとの互換処理。
         utterance_id = add_utterance(data["graph"], pending["question"], answer,
                                      "Closing", "SUMMARY_CONFIRMATION")
         data["dialogue"].append({
@@ -495,14 +490,11 @@ def accept_answer(answer: str) -> None:
             "target_axis": "SUMMARY_CONFIRMATION", "utterance_id": utterance_id,
             "session_id": data["graph"]["metadata"]["session"],
         })
-        data["phase"] = "Complete"
+        data["phase"] = "GeneratingReport"
         data["pending"] = None
-        add_message(
-            "assistant",
-            "ありがとうございます。\n\n対話が終了しました。学習提案を自動で作成します。",
-        )
+        data["report_generation_pending"] = True
+        add_message("assistant", "学習提案を生成しています。")
         save_runtime(data)
-        generate_learning_report(data)
 
 
 def generate_learning_report(data: dict) -> None:
@@ -584,7 +576,7 @@ data = state()
 st.title(f"🧭 手法{PORTAL_METHOD_LABEL}")
 st.caption(
     f"事前テストの結果を踏まえて、学習状況について対話します。"
-    f"質問数は合計{TOTAL_DIALOGUE_TURNS}問です。"
+    f"質問は{OPENING_TURNS + MAX_BODY_TURNS}回で、最後にまとめを表示します。"
 )
 
 with st.sidebar:
@@ -671,6 +663,19 @@ with chat_tab:
                     st.error(f"対話を開始できませんでした: {exc}")
                 else:
                     st.rerun()
+    elif data.get("report_generation_pending"):
+        try:
+            with st.spinner("学習提案を生成しています…"):
+                generate_learning_report(data)
+            data["report_generation_pending"] = False
+            data["phase"] = "Complete"
+            save_runtime(data)
+            st.rerun()
+        except Exception as exc:
+            data["report_generation_pending"] = False
+            data["phase"] = "Complete"
+            save_runtime(data)
+            st.error(f"学習提案を生成できませんでした: {exc}")
     elif data["phase"] != "Complete" and data["pending"]:
         if answer := st.chat_input("回答を入力してください"):
             try:

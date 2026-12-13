@@ -1,9 +1,9 @@
 """GPTCoach型ATI診断の適性、文脈情報、処遇候補と対応規則。"""
 
-# 比較実験では質問内容だけを適応させ、質問数は両条件で10問にそろえる。
+# 比較実験では両条件の回答する質問を15回にそろえ、その後に回答不要のまとめを表示する。
 OPENING_TURNS = 4
-MIN_BODY_TURNS = 5
-MAX_BODY_TURNS = 5
+MIN_BODY_TURNS = 11
+MAX_BODY_TURNS = 11
 CLOSING_TURNS = 1
 TOTAL_DIALOGUE_TURNS = OPENING_TURNS + MAX_BODY_TURNS + CLOSING_TURNS
 

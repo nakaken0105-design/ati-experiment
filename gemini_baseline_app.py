@@ -27,7 +27,7 @@ from report import (
 BASE_DIR = Path(__file__).parent
 RECORDS_DIR = BASE_DIR / "gemini_baseline_records"
 INDEX_FILE = RECORDS_DIR / "index.json"
-GEMINI_DIALOGUE_TURNS = 9
+GEMINI_DIALOGUE_TURNS = 15
 GEMINI_CLOSING_TURNS = 1
 GEMINI_TOTAL_TURNS = GEMINI_DIALOGUE_TURNS + GEMINI_CLOSING_TURNS
 
@@ -51,6 +51,7 @@ def blank_state() -> dict:
         "practice_answers": {},
         "practice_score": 0,
         "practice_submitted": False,
+        "report_generation_pending": False,
         "past_diagnoses": [],
     }
 
@@ -192,32 +193,33 @@ def finish_dialogue(data: dict) -> None:
 
 
 def start_closing(data: dict) -> None:
-    """10ターン目として、通常Gemini自身による会話要約を1回だけ確認する。"""
+    """10ターン目として、回答不要の会話要約を表示する。"""
     prompt = f"""あなたは一般的なGemini学習アシスタントです。
 次のTOEIC Part 5に関する会話を簡潔に振り返り、把握した学習状況をまとめてください。
 特定の診断理論、固定された適性軸、学習者グラフ、ATI処遇規則は使用しないでください。
 観測した発言と推測を混同せず、要約の各項目はMarkdownの箇条書きとして改行してください。
-最後に内容の相違点や補足を1回だけ尋ねてください。
+内容の相違点や補足を尋ねる質問は行わず、まとめだけを提示してください。
 問題、クイズ、練習課題は提示しないでください。
 
 会話履歴:
 {json.dumps(data['dialogue'], ensure_ascii=False)}
 
 JSONのみ返してください:
-{{"message":"会話内容の簡潔な要約","question":"異なる点や補足を尋ねる確認質問"}}
+{{"message":"会話内容の簡潔な要約"}}
 """
     result = gemini_json(prompt)
     if not isinstance(result, dict):
         raise RuntimeError("GeminiのClosing応答がJSON形式ではありません。")
     message = str(result.get("message", "")).strip()
-    question = str(result.get("question", "")).strip()
-    if not question:
-        question = "以上のまとめで異なる点や補足したい点があれば教えてください。"
     if message:
         data["messages"].append({"role": "assistant", "content": message})
-    data["messages"].append({"role": "assistant", "content": question})
-    data["pending_question"] = question
-    data["closing_pending"] = True
+    data["messages"].append({
+        "role": "assistant",
+        "content": "対話のまとめが完了しました。\n\n学習提案を生成しています。",
+    })
+    data["pending_question"] = None
+    data["closing_pending"] = False
+    data["report_generation_pending"] = True
     save_state(data)
 
 
@@ -365,8 +367,7 @@ data = state()
 st.title(f"💬 手法{PORTAL_METHOD_LABEL}")
 st.caption(
     f"事前テストの結果を踏まえて、学習状況について対話します。"
-    f"対話は合計{GEMINI_TOTAL_TURNS}ターン固定"
-    f"（最後の{GEMINI_CLOSING_TURNS}ターンは要約確認）です。"
+    f"質問は{GEMINI_DIALOGUE_TURNS}回で、最後に回答不要のまとめを表示します。"
 )
 
 with st.sidebar:
@@ -434,6 +435,23 @@ with chat_tab:
                     st.rerun()
                 except Exception as exc:
                     st.error(f"対話を開始できませんでした: {exc}")
+    elif data.get("report_generation_pending"):
+        try:
+            with st.spinner("学習提案を生成しています…"):
+                generate_report(data)
+            data["report_generation_pending"] = False
+            data["complete"] = True
+            data["messages"].append({
+                "role": "assistant",
+                "content": "学習提案を作成しました。\n\n「学習提案」タブから、解説を順番に確認してください。",
+            })
+            save_state(data)
+            st.rerun()
+        except Exception as exc:
+            data["report_generation_pending"] = False
+            data["complete"] = True
+            save_state(data)
+            st.error(f"学習提案を生成できませんでした: {exc}")
     elif not data["complete"] and data.get("pending_question"):
         if answer := st.chat_input("回答を入力してください"):
             try:
