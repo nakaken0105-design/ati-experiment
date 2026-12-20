@@ -65,12 +65,6 @@ def save_response(payload: dict[str, Any]) -> bool:
     return True
 
 
-def return_to_entry() -> None:
-    st.session_state.pop("standalone_survey_participant_id", None)
-    st.session_state.pop("standalone_survey_method", None)
-    st.rerun()
-
-
 st.set_page_config(page_title=APP_TITLE, page_icon="📋", layout="wide")
 
 participant_id = str(st.session_state.get("standalone_survey_participant_id", ""))
@@ -117,9 +111,10 @@ st.write("直前に利用した学習支援について、最も近い数字を�
 st.info("1＝全くそう思わない　　4＝どちらともいえない　　7＝非常にそう思う")
 
 if existing:
-    st.success(f"手法{method_label}についてのアンケートは回答済みです。")
-    if st.button("別の手法のアンケートへ", type="primary", use_container_width=True):
-        return_to_entry()
+    st.success(
+        f"手法{method_label}についてのアンケートは回答済みです。"
+        "ご協力ありがとうございました。この画面を閉じてください。"
+    )
     st.stop()
 
 with st.form(f"standalone_method_{method_label}"):
@@ -167,13 +162,13 @@ if submitted:
             st.error(f"回答をクラウドへ保存できませんでした: {exc}")
         else:
             if cloud_saved:
-                st.success("回答を保存しました。ご協力ありがとうございました。")
+                st.success(
+                    "回答を保存しました。ご協力ありがとうございました。"
+                    "アンケートは以上です。この画面を閉じてください。"
+                )
             else:
                 st.warning(
                     "回答はローカルに保存しましたが、Supabaseが未設定のため、"
                     "ブラウザ版の永続保存は行われていません。"
                 )
-            st.balloons()
-            if st.button("別の手法のアンケートへ", use_container_width=True):
-                return_to_entry()
 
