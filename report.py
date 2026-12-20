@@ -1,14 +1,265 @@
 """Closing: GPTCoach型ATIの適性・処遇履歴から根拠付きレポートを生成する。"""
 
 import json
+import re
 from collections import Counter
 from pathlib import Path
 
 from learner_graph import GRAPH_FILE, SESSION_FILE, gemini_json, read_json, write_json
+from openai_provider import openai_json
 from extract_scordia_practice import infer_tags
 
 PRACTICE_BANK_FILE = Path(__file__).with_name("question_data") / "scordia_practice_bank.json"
 TOTAL_PROBLEM_COUNT = 10
+
+LEARNING_STRATEGY_TREATMENT_INSTRUCTIONS = {
+    "DETAILED_FEEDBACK": "理由、具体例、実行手順を省略せず、初めてでも実行できる説明量にする。",
+    "GUIDED_FEEDBACK": "要点と手がかりを先に示し、自己確認できる問いや判断基準を添える。",
+    "CONCISE_FEEDBACK": "既知の基礎説明を短縮し、判断理由、例外、自己説明を重視する。",
+    "FOUNDATION_FIRST_SEQUENCE": "前提となる基礎を先に置き、迷わない固定順序で計画する。",
+    "WEAKNESS_PRIORITY_SEQUENCE": "確認できた弱点と目標への寄与が大きい内容から計画する。",
+    "LEARNER_CONTROLLED_SEQUENCE": "重点候補と選択基準を示し、本人が順序を変更できる計画にする。",
+    "HIGH_SCAFFOLDING": "見本、細かな手順、確認基準、つまずいた場合の対応まで明示する。",
+    "GUIDED_SCAFFOLDING": "部分的な手順と確認ポイントを示し、自力で決める範囲も残す。",
+    "FADED_SCAFFOLDING": "不要な手がかりを減らし、自己判断、自己説明、弱点分析へ責任を移す。",
+    "STEPWISE_PRESENTATION": "最初に短い全体像を示し、その後に実行内容を段階的に説明する。",
+    "OVERVIEW_CHOICE_PRESENTATION": "全体像、選択肢、判断基準を中心に簡潔に示す。",
+    "RAPPORT_SUPPORT": "負担を小さくした開始方法と、達成可能な小目標を含める。",
+    "EVOKE_CHANGE_TALK": "本人が述べた目的や希望と、提案する学習行動を具体的に結び付ける。",
+    "COLLABORATIVE_PLANNING": "調整可能な箇所と選択可能な代案を示す。",
+    "SYSTEM_GUIDED_PLANNING": "判断負担を抑え、推奨案を明確に一つ示した上で変更可能にする。",
+    "SHARED_CONTROL_PLANNING": "複数案を絞って示し、本人が選ぶ箇所を明確にする。",
+    "LEARNER_LED_PLANNING": "本人の希望と提案を中心にし、システムは判断材料の補足に徹する。",
+    "CONSTRAINT_ADAPTATION": "利用可能な時間、頻度、教材の範囲に確実に収める。",
+    "VERIFY_INFERENCE": "不明な情報を断定せず、必要な部分は仮定として明記する。",
+    "DIRECT_INSTRUCTION": "取り組む順番と具体的手順を明確にする。",
+    "SOCRATIC_SCAFFOLDING": "自己確認や振り返りの問いを組み込む。",
+    "EXPERT_FADED_GUIDANCE": "基礎説明を減らし、自律的な判断を重視する。",
+}
+
+
+def selected_treatment_instructions(record: dict) -> list[dict[str, str]]:
+    """選択済みの処遇だけを、生成時に実行できる指示へ変換する。"""
+    selected = record.get("selected_treatments", [])
+    if not isinstance(selected, list):
+        return []
+    return [
+        {
+            "code": str(code),
+            "instruction": LEARNING_STRATEGY_TREATMENT_INSTRUCTIONS[str(code)],
+        }
+        for code in selected
+        if str(code) in LEARNING_STRATEGY_TREATMENT_INSTRUCTIONS
+    ]
+
+
+def generate_closing_summary(
+    record: dict,
+    generator=openai_json,
+) -> list[str]:
+    """対話終了時のClosingだけを生成する。
+
+    この段階では詳細な学習提案を生成せず、利用者が方針の修正点を
+    入力できる程度の短いまとめだけを返す。
+    """
+    dialogue = [
+        {
+            "phase": str(item.get("phase", "")),
+            "question": str(item.get("question", "")),
+            "answer": str(item.get("answer", "")),
+        }
+        for item in record.get("dialogue", [])
+        if isinstance(item, dict)
+    ]
+    prompt = f"""あなたはTOEIC学習方略を設計する対話担当です。
+15問の対話が終了したため、Closingとして方針案の短いまとめだけを作成してください。
+この段階では、詳細な学習提案、期間別ロードマップ、週間表、学習手順は生成しないでください。
+
+対話:
+{json.dumps(dialogue, ensure_ascii=False)}
+
+累積した学習者情報:
+{json.dumps(record.get('latest_state', {}), ensure_ascii=False)}
+
+内部で選択された支援方針と、その具体的な反映方法:
+{json.dumps(selected_treatment_instructions(record), ensure_ascii=False)}
+
+条件:
+- 3～5文で、目標と期限、現在の状況、利用可能な学習量、優先する内容、進め方の大枠をまとめる。
+- 利用者が修正の要否を判断できる具体性は持たせるが、詳細な学習提案にはしない。
+- 対話で確認できていない事実を作らない。不明な情報は断定しない。
+- ATI、適性、処遇、中核適性、内部状態、支援方針のコード名を書かない。
+- 利用者への質問文や「変更点を入力してください」という案内は含めない。
+- 各文を独立した配列要素にする。
+- 上記の「内部で選択された支援方針」を方針案の説明量、優先順序、本人の選択範囲へ反映する。
+- 支援方針のコード名は書かず、利用者が読める自然な表現へ変換する。
+
+JSONのみ返してください。
+{{"closing_summary":["まとめ1","まとめ2","まとめ3"]}}
+"""
+    result = generator(prompt)
+    if not isinstance(result, dict):
+        raise RuntimeError("Closingの応答形式が正しくありません。")
+    raw_summary = result.get("closing_summary", [])
+    summary = [
+        str(item).strip() for item in raw_summary
+        if item is not None and str(item).strip()
+    ][:5] if isinstance(raw_summary, list) else []
+    if not summary:
+        raise RuntimeError("Closingが空でした。")
+    return summary
+
+
+def normalize_strategy_markdown(markdown: str) -> str:
+    """手法Aの学習方略を、段落単位で読みやすいMarkdownに整える。"""
+    lines = markdown.replace("\r\n", "\n").replace("\r", "\n").split("\n")
+    blocks: list[str] = []
+    index = 0
+    list_pattern = re.compile(r"^\s*(?:[-*+] |\d+[.)] )")
+
+    while index < len(lines):
+        line = lines[index].rstrip()
+        stripped = line.strip()
+        if not stripped:
+            index += 1
+            continue
+
+        if stripped.startswith("|"):
+            table = []
+            while index < len(lines) and lines[index].strip().startswith("|"):
+                table.append(lines[index].strip())
+                index += 1
+            blocks.append("\n".join(table))
+            continue
+
+        if list_pattern.match(line):
+            items = []
+            while index < len(lines):
+                candidate = lines[index].rstrip()
+                if not candidate.strip():
+                    index += 1
+                    continue
+                if not list_pattern.match(candidate):
+                    break
+                items.append(candidate.strip())
+                index += 1
+            blocks.append("\n".join(items))
+            continue
+
+        # 見出し、区切り線、文章はそれぞれ独立したブロックにする。
+        blocks.append(stripped)
+        index += 1
+
+    return "\n\n".join(blocks).strip()
+
+
+def generate_learning_strategy_report(
+    record: dict,
+    feedback: str = "",
+    previous_report: str = "",
+    generator=openai_json,
+) -> dict:
+    """手法Aの対話結果から、TOEIC全体の学習方略レポートを生成する。
+
+    旧Part 5教材レポートとは分離し、問題や解説ではなく、目標期限までの
+    学習方略、週間計画、進捗確認、修正基準をMarkdownで返す。
+    """
+    dialogue = [
+        {
+            "phase": str(item.get("phase", "")),
+            "question": str(item.get("question", "")),
+            "answer": str(item.get("answer", "")),
+        }
+        for item in record.get("dialogue", [])
+        if isinstance(item, dict)
+    ]
+    closing_summary = record.get("closing_summary", [])
+    if not isinstance(closing_summary, list):
+        closing_summary = []
+    revision = f"""
+Closingで利用者に提示した方針案:
+{json.dumps(closing_summary, ensure_ascii=False)}
+"""
+    if feedback:
+        revision += f"""
+
+Closingに対する利用者からの変更希望:
+{feedback}
+
+変更希望を具体的に反映し、変更していない部分との整合性も保ってください。
+希望をそのまま採用すると目標や制約と矛盾する場合は、理由と実行可能な代案を示してください。
+"""
+    else:
+        revision += "\n利用者はClosingの方針案について変更なしと回答しました。\n"
+    if previous_report:
+        # 旧形式の進行中セッションを完了できるように残す。
+        revision += f"\n旧形式で先に提示済みの学習提案:\n{previous_report}\n"
+
+    prompt = f"""あなたはTOEIC学習方略を設計する専門家です。
+15問の対話と内部状態を根拠に、目標期限までの個別学習方略を作成してください。
+対象はTOEIC Listening/Readingの全Partです。
+
+対話:
+{json.dumps(dialogue, ensure_ascii=False)}
+
+累積した学習者情報:
+{json.dumps(record.get('latest_state', {}), ensure_ascii=False)}
+
+内部で選択された支援方針と、その具体的な反映方法:
+{json.dumps(selected_treatment_instructions(record), ensure_ascii=False)}
+{revision}
+
+処遇反映の必須条件:
+- 上記に列挙された選択済みの支援方針だけを、説明量、学習順序、足場かけ、提示方法、本人の選択範囲へ具体的に反映する。
+- 選択されていない相反する方針を一律に混ぜず、平均的で誰にでも同じ提案にしない。
+- 出力前に、選択済みの各支援方針が本文のどこかへ実質的に反映されているか内部で確認する。
+- コード名や内部分類は本文へ書かず、自然な学習提案として表現する。
+
+レポート条件:
+- 目標、期限、現在水準、使える時間、弱点、継続上の制約を結び付ける。
+- TOEIC全Partを均等に並べず、目標達成への寄与と本人の課題から優先順位を付ける。
+- 期間別ロードマップと、頻度・1回の時間・学習内容が分かる週間計画を示す。
+- 1回の学習手順、進捗の測定方法、計画を変更する条件を示す。
+- 方略名や行動だけを指示するBlind trainingにせず、内部では次の4点を必ず具体化する。
+  - What：何を学習するのか。優先するPart、技能、教材の種類を具体化する。
+  - When：いつ、どの頻度・時間・期間で実行するのかを具体化する。
+  - Why：なぜ本人にその方略が必要なのかを、対話で得た目標・課題・制約と結び付ける。
+  - How：教材をどの順番で使い、1回の学習をどの手順で進めるのかを具体化する。
+- Self-control trainingとして、実行後に何を記録し、どう評価し、どの条件で方略を修正するかを示す。
+- 「頑張る」「復習する」「問題を解く」だけの曖昧な指示で終わらせない。
+- 教材名を捏造しない。不明なら「公式問題集」「単語教材」など種類で示す。
+- 問題、クイズ、例題、解答解説は作らない。
+- スコア上昇を保証しない。
+- ATI、適性、処遇、中核適性、内部状態、支援方針のコード名を本文に書かない。
+- WWW&H、What、When、Why、Howという理論上の名称や英字ラベルは本文に書かない。
+- 日本語のMarkdownで、本人がそのまま実行できる具体性を持たせる。
+- 箇条書きを連続させず、現状、理由、方針はそれぞれ2～4文の短い文章で説明する。手順などは箇条書きでも構わない
+- 項目の比較や予定は必要に応じてMarkdown表にまとめ、細かな箇条書きの羅列を避ける。
+- 重要な結論を各節の最初に置き、同じ説明を別の節で繰り返さない。
+- 各見出しの前後、文章の段落間、表や箇条書きの前後には必ず空行を1行入れる。
+- 一つの段落を不必要に改行せず、意味のまとまりが変わるところで段落を分ける。
+
+本文の見出し名、節数、順序は固定しません。対話内容と提案量に応じて、
+利用者が読みやすく実行しやすい構成を選んでください。ただし、次の情報は本文中に含めてください。
+- 目標・期限と現在の状況
+- 方略を提案する理由と優先する学習内容
+- 目標期限までの期間別の進め方と、現実的な週間計画
+- 1回の学習を進める具体的な手順
+- 記録する内容、進捗の判断基準、計画を修正する条件
+- 今日または次の学習日に最初に行うこと
+- 情報不足による仮定がある場合は、その事実
+
+JSONのみ返してください。
+{{"report":"読みやすく構成したMarkdown本文"}}
+"""
+    result = generator(prompt)
+    if not isinstance(result, dict):
+        raise RuntimeError("学習方略レポートの応答形式が正しくありません。")
+    report = str(result.get("report", "")).strip()
+    if not report:
+        raise RuntimeError("学習方略レポートが空でした。")
+    report = normalize_strategy_markdown(report)
+    return {"closing_summary": closing_summary, "report": report}
 
 
 def load_practice_bank() -> list[dict]:

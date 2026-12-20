@@ -7,4 +7,6 @@ gemini_baseline_records/
 fixed_learner_records/
 reading_diagnosis_records/
 experiment_records/
+method_a_records/
+method_b_records/
 error_logs/
