@@ -222,6 +222,7 @@ def initial_state() -> dict[str, Any]:
             "weak_areas": [],
             "strengths": [],
             "current_methods": [],
+            "general_learning_methods": [],
             "vocabulary_grammar_methods": [],
             "error_handling": [],
             "review_habits": [],
@@ -246,6 +247,7 @@ def initial_state() -> dict[str, Any]:
             "利用可能な学習時間",
             "得意・苦手な技能",
             "語彙・文法の普段の学習方法",
+            "英語以外を含む普段の学習方法",
             "誤答したときの対応",
             "復習の頻度と方法",
             "理解度の確認方法",
@@ -332,6 +334,7 @@ def normalize_state(raw: Any, previous: dict[str, Any]) -> dict[str, Any]:
         "weak_areas",
         "strengths",
         "current_methods",
+        "general_learning_methods",
         "vocabulary_grammar_methods",
         "error_handling",
         "review_habits",
@@ -379,6 +382,8 @@ def estimate_learner_state(
 あなたはTOEIC学習支援研究の状態推定モジュールです。
 対話だけを根拠に、学習計画の作成に必要なプロフィールと4項目の状態を累積更新してください。
 TOEICはListening/Readingの全Partを対象とします。回答にない事実を補わないでください。
+英語以外の科目・資格・技能の学習経験も、普段の学び方を知る根拠として扱ってください。
+ただし、その経験だけからTOEICの既有知識を推定しないでください。
 
 前回までの状態:
 {json.dumps(previous, ensure_ascii=False)}
@@ -402,6 +407,7 @@ TOEICはListening/Readingの全Partを対象とします。回答にない事実
     "weak_areas": ["苦手なPart・技能・学習上の課題"],
     "strengths": ["得意なPart・技能"],
     "current_methods": ["現在または過去の学習方法"],
+    "general_learning_methods": ["英語以外も含め、理解・暗記・復習・自己確認・継続のために普段行う方法"],
     "vocabulary_grammar_methods": ["語彙や文法を普段どのように学習しているか"],
     "error_handling": ["問題を間違えたときに行っていること"],
     "review_habits": ["復習の頻度・タイミング・方法"],
@@ -518,11 +524,14 @@ def next_question(
 - Openingでは目標、期限、現在水準、利用可能時間、得意・苦手を優先する。
 - Bodyでは次の「普段の学習行動」を未確認のものから優先して尋ねる。
   1. 語彙や文法の学習方法
-  2. 問題を間違えたときの対応
-  3. 復習の頻度と方法
-  4. 理解度を確認する方法
-  5. 学習上の困りごと、継続を妨げる要因
-- 15問の中で上記5項目をそれぞれ確認し、同じ内容を言い換えて繰り返さない。
+  2. 英語以外の科目・資格・技能を学ぶときの方法
+  3. 問題を間違えたときの対応
+  4. 復習の頻度と方法
+  5. 理解度を確認する方法
+  6. 学習上の困りごと、継続を妨げる要因
+- 15問の中で上記6項目をそれぞれ確認し、同じ内容を言い換えて繰り返さない。
+- 英語以外については、大学の科目、資格勉強、プログラミング、技能習得などから、理解・暗記・復習・自己確認・継続の方法を尋ねる。経験がなければ「特になし」と答えられる質問にする。
+- 英語学習と英語以外の学習を一問でまとめて尋ねず、一度に一つの中心事項を守る。
 - 回答方法が分かりにくい質問に限り、質問文の中へ「例えば、～のように教えてください」と短い例を自然に含める。
 - 回答方法が明らかな質問には例を付けない。全質問へ機械的に例を付けない。
 - 「回答例：」「例：」という独立した見出しや、質問とは別の回答例欄を作らない。
