@@ -199,6 +199,7 @@ st.info(
 )
 
 EXPERIMENT_MODE = bool(st.session_state.get("experiment_mode"))
+STANDALONE_PRETEST_MODE = bool(st.session_state.get("standalone_pretest_mode"))
 PORTAL_PARTICIPANT_ID = str(st.session_state.get("experiment_participant_id", ""))
 
 try:
@@ -222,11 +223,15 @@ if not participant_id:
     st.stop()
 
 existing_records = participant_records(participant_id)
-if existing_records and st.session_state.get("scordia_result_participant") != participant_id:
+if existing_records and (
+    STANDALONE_PRETEST_MODE
+    or st.session_state.get("scordia_result_participant") != participant_id
+):
     latest = existing_records[0]
     st.success(f"参加者ID `{participant_id}` の事前テストは完了しています。")
     st.info("お疲れさまでした。事前テストは終了です。")
-    st.write(f"得点：{latest.get('score', 0)} / {latest.get('total', PART5_QUESTION_COUNT)}")
+    if not STANDALONE_PRETEST_MODE:
+        st.write(f"得点：{latest.get('score', 0)} / {latest.get('total', PART5_QUESTION_COUNT)}")
     st.write("重複受験を防ぐため、このIDでは再受験できません。")
     if EXPERIMENT_MODE and st.button("次のステップへ", type="primary", use_container_width=True):
         experiment_flow.advance(participant_id, "pretest")
@@ -301,38 +306,47 @@ if submitted:
         result_to_save["saved_file"] = str(saved_file)
         st.session_state.scordia_result = result_to_save
         st.session_state.scordia_result_participant = participant_id
+        if STANDALONE_PRETEST_MODE:
+            st.rerun()
 
 result = st.session_state.scordia_result
 if result:
-    st.header("診断結果")
-    st.info("お疲れさまでした。事前テストは終了です。")
-    col1, col2, col3 = st.columns(3)
-    col1.metric("正答数", f"{result['score']} / {result['total']}")
-    col2.metric("正答率", f"{result['rate']:.0%}")
-    col3.metric("到達度の目安", result["level"])
-    minutes, seconds = divmod(result["elapsed_seconds"], 60)
-    st.write(f"所要時間：{minutes}分{seconds}秒")
-    st.write(result["guidance"])
+    if STANDALONE_PRETEST_MODE:
+        st.header("事前テスト完了")
+        st.success(
+            "お疲れさまでした。事前テストは終了です。"
+            "回答は研究用データとして保存しました。この画面を閉じてください。"
+        )
+    else:
+        st.header("診断結果")
+        st.info("お疲れさまでした。事前テストは終了です。")
+        col1, col2, col3 = st.columns(3)
+        col1.metric("正答数", f"{result['score']} / {result['total']}")
+        col2.metric("正答率", f"{result['rate']:.0%}")
+        col3.metric("到達度の目安", result["level"])
+        minutes, seconds = divmod(result["elapsed_seconds"], 60)
+        st.write(f"所要時間：{minutes}分{seconds}秒")
+        st.write(result["guidance"])
 
-    st.subheader("Part 5の結果")
-    for part, values in result["part_results"].items():
-        rate = values["correct"] / values["total"]
-        st.progress(rate, text=f"{part}: {values['correct']} / {values['total']}（{rate:.0%}）")
-    st.subheader("範囲・難易度別の結果")
-    for group_label, group_key in (("分野", "category"), ("難易度", "difficulty")):
-        st.markdown(f"**{group_label}**")
-        for label, values in result["diagnostic_breakdown"][group_key].items():
+        st.subheader("Part 5の結果")
+        for part, values in result["part_results"].items():
             rate = values["correct"] / values["total"]
-            st.write(f"{label}：{values['correct']} / {values['total']}（{rate:.0%}）")
-    st.caption("正解・解説は後続の学習へ影響しないよう、実験終了まで表示しません。")
-    st.success("回答、採点結果、所要時間を参加者ID別に保存しました。")
+            st.progress(rate, text=f"{part}: {values['correct']} / {values['total']}（{rate:.0%}）")
+        st.subheader("範囲・難易度別の結果")
+        for group_label, group_key in (("分野", "category"), ("難易度", "difficulty")):
+            st.markdown(f"**{group_label}**")
+            for label, values in result["diagnostic_breakdown"][group_key].items():
+                rate = values["correct"] / values["total"]
+                st.write(f"{label}：{values['correct']} / {values['total']}（{rate:.0%}）")
+        st.caption("正解・解説は後続の学習へ影響しないよう、実験終了まで表示しません。")
+        st.success("回答、採点結果、所要時間を参加者ID別に保存しました。")
 
-    st.download_button(
-        "診断結果をCSVで保存",
-        result_csv(result),
-        "scordia_reading_diagnosis_result.csv",
-        "text/csv",
-    )
+        st.download_button(
+            "診断結果をCSVで保存",
+            result_csv(result),
+            "scordia_reading_diagnosis_result.csv",
+            "text/csv",
+        )
     if EXPERIMENT_MODE and st.button("次のステップへ", type="primary", use_container_width=True):
         experiment_flow.advance(participant_id, "pretest")
         st.rerun()

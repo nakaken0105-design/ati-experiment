@@ -12,6 +12,7 @@ BASE_DIR = Path(__file__).resolve().parent
 
 # 既存ポータルの進行状態には接続せず、事前テスト単体として動作させる。
 st.session_state["experiment_mode"] = False
+st.session_state["standalone_pretest_mode"] = True
 st.session_state.pop("experiment_participant_id", None)
 st.session_state.pop("experiment_stage", None)
 
