@@ -183,24 +183,26 @@ def result_csv(result):
     return output.getvalue()
 
 
+EXPERIMENT_MODE = bool(st.session_state.get("experiment_mode"))
+STANDALONE_PRETEST_MODE = bool(st.session_state.get("standalone_pretest_mode"))
+PORTAL_PARTICIPANT_ID = str(st.session_state.get("experiment_participant_id", ""))
+
 st.set_page_config(page_title="実験前 既有知識テスト", page_icon="📖", layout="centered")
 st.title("📖 実験前 既有知識テスト")
-st.caption(
-    "Scordia Part 5の301～400問を候補とし、"
-    "5カテゴリーと難易度を統制した20問を使用します。"
-)
-st.markdown(
-    "出典：[Scordia Part 5練習問題](https://scordia.net/listening)"
-    
-)
+if STANDALONE_PRETEST_MODE:
+    st.caption("TOEIC Part 5形式の問題20問に回答してください。")
+else:
+    st.caption(
+        "Scordia Part 5の301～400問を候補とし、"
+        "5カテゴリーと難易度を統制した20問を使用します。"
+    )
+    st.markdown(
+        "出典：[Scordia Part 5練習問題](https://scordia.net/listening)"
+    )
 st.info(
     "このテストは実験開始前の既有知識を測定するものです。"
     "結果は研究用の指標であり、公式TOEICスコアではありません。"
 )
-
-EXPERIMENT_MODE = bool(st.session_state.get("experiment_mode"))
-STANDALONE_PRETEST_MODE = bool(st.session_state.get("standalone_pretest_mode"))
-PORTAL_PARTICIPANT_ID = str(st.session_state.get("experiment_participant_id", ""))
 
 try:
     data = load_data()
